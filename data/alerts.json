@@ -486,24 +486,24 @@
     "summary": "Core Web Vitals regressed on 1 template metric(s)"
   },
   {
-    "as_of": "2026-11-28",
+    "as_of": "2026-11-30",
     "baseline_value": 0,
     "client": "nfc",
     "client_name": "NFC",
-    "current_value": -27.1,
+    "current_value": -23.1,
     "detail": [
-      "Average position moved +1.03 over the same window"
+      "Average position moved +2.83 over the same window"
     ],
     "detected_at": "2026-11-23T15:41:16+00:00",
     "hint": "No single cause stands out. Open the GSC performance view and segment by page and query.",
-    "last_seen": "2026-12-01T23:28:27+00:00",
+    "last_seen": "2026-12-03T04:35:59+00:00",
     "link": "https://search.google.com/search-console/performance/search-analytics?resource_id=https%3A%2F%2Fnfc.co.za%2F",
-    "occurrences": 9,
-    "pct_change": -27.1,
+    "occurrences": 10,
+    "pct_change": -23.1,
     "severity": "warning",
     "signal": "ctr_divergence",
     "status": "open",
-    "summary": "CTR down 27% while impressions ran +20.5% and clicks -12.2%"
+    "summary": "CTR down 23% while impressions ran +13.6% and clicks -12.6%"
   },
   {
     "as_of": "2026-11-28",
@@ -520,9 +520,11 @@
     "link": "https://search.google.com/search-console/performance/search-analytics?resource_id=https%3A%2F%2Fgreyhound.co.za%2F",
     "occurrences": 6,
     "pct_change": -20.5,
+    "resolved_at": "2026-11-30",
+    "resolved_reason": "back inside threshold",
     "severity": "warning",
     "signal": "ctr_divergence",
-    "status": "open",
+    "status": "resolved",
     "summary": "CTR down 20% while impressions ran +75.4% and clicks +39.5%"
   }
 ]
