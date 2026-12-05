@@ -2494,6 +2494,20 @@
         "impressions": 564,
         "position": 14.654255319148936
       }
+    },
+    "2026-12-02": {
+      "ga4": {
+        "conversions": 0.0,
+        "llm_sessions": 3,
+        "revenue": 0.0,
+        "sessions": 29
+      },
+      "gsc": {
+        "clicks": 14,
+        "ctr": 0.02531645569620253,
+        "impressions": 553,
+        "position": 9.52260397830018
+      }
     }
   },
   "state": {
@@ -2508,15 +2522,15 @@
             "rating": "good"
           },
           "INP": {
-            "good_pct": 93.5,
-            "p75": 104.0,
-            "poor_pct": 0.6,
+            "good_pct": 93.3,
+            "p75": 106.0,
+            "poor_pct": 0.8,
             "rating": "good"
           },
           "LCP": {
-            "good_pct": 59.9,
-            "p75": 3162.0,
-            "poor_pct": 12.6,
+            "good_pct": 60.3,
+            "p75": 3184.0,
+            "poor_pct": 12.9,
             "rating": "needs_improvement"
           }
         },
@@ -2526,21 +2540,21 @@
         "form_factor": "PHONE",
         "metrics": {
           "CLS": {
-            "good_pct": 60.4,
+            "good_pct": 59.8,
             "p75": 0.2,
-            "poor_pct": 17.0,
+            "poor_pct": 15.9,
             "rating": "needs_improvement"
           },
           "INP": {
-            "good_pct": 83.4,
-            "p75": 146.0,
-            "poor_pct": 5.4,
+            "good_pct": 81.9,
+            "p75": 152.0,
+            "poor_pct": 5.7,
             "rating": "good"
           },
           "LCP": {
-            "good_pct": 29.5,
-            "p75": 5460.0,
-            "poor_pct": 49.0,
+            "good_pct": 26.9,
+            "p75": 5653.0,
+            "poor_pct": 50.8,
             "rating": "poor"
           }
         },
@@ -2550,21 +2564,21 @@
         "form_factor": "PHONE",
         "metrics": {
           "CLS": {
-            "good_pct": 71.2,
-            "p75": 0.13,
-            "poor_pct": 10.8,
+            "good_pct": 69.7,
+            "p75": 0.16,
+            "poor_pct": 10.7,
             "rating": "needs_improvement"
           },
           "INP": {
-            "good_pct": 83.9,
-            "p75": 149.0,
-            "poor_pct": 3.8,
+            "good_pct": 83.1,
+            "p75": 153.0,
+            "poor_pct": 4.1,
             "rating": "good"
           },
           "LCP": {
-            "good_pct": 39.7,
-            "p75": 4651.0,
-            "poor_pct": 34.2,
+            "good_pct": 37.0,
+            "p75": 4858.0,
+            "poor_pct": 36.9,
             "rating": "poor"
           }
         },
@@ -2574,36 +2588,36 @@
         "form_factor": "PHONE",
         "metrics": {
           "CLS": {
-            "good_pct": 72.7,
+            "good_pct": 71.8,
             "p75": 0.1,
-            "poor_pct": 0.5,
+            "poor_pct": 0.4,
             "rating": "good"
           },
           "INP": {
-            "good_pct": 76.5,
+            "good_pct": 76.9,
             "p75": 191.0,
-            "poor_pct": 3.2,
+            "poor_pct": 3.4,
             "rating": "good"
           },
           "LCP": {
-            "good_pct": 54.8,
-            "p75": 2890.0,
-            "poor_pct": 8.0,
+            "good_pct": 55.2,
+            "p75": 2897.0,
+            "poor_pct": 8.6,
             "rating": "needs_improvement"
           }
         },
         "ok": true
       }
     },
-    "last_cwv_run": "2026-11-25",
+    "last_cwv_run": "2026-12-02",
     "last_indexed_rate": 100.0,
     "streak_dates": {
-      "core_web_vitals": "2026-12-01",
-      "ctr_divergence": "2026-12-01",
-      "indexation_priority": "2026-12-01",
-      "indexation_rate": "2026-12-01",
-      "organic_clicks": "2026-12-01",
-      "organic_impressions": "2026-12-01"
+      "core_web_vitals": "2026-12-02",
+      "ctr_divergence": "2026-12-02",
+      "indexation_priority": "2026-12-02",
+      "indexation_rate": "2026-12-02",
+      "organic_clicks": "2026-12-02",
+      "organic_impressions": "2026-12-02"
     },
     "streaks": {
       "core_web_vitals": 0,
@@ -2611,8 +2625,8 @@
       "indexation_priority": 0,
       "indexation_rate": 0,
       "organic_clicks": 0,
-      "organic_impressions": 0
+      "organic_impressions": 1
     }
   },
-  "updated_at": "2026-12-04T05:49:37.127845+00:00"
+  "updated_at": "2026-12-05T14:06:06.577303+00:00"
 }
