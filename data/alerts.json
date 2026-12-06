@@ -486,24 +486,24 @@
     "summary": "Core Web Vitals regressed on 1 template metric(s)"
   },
   {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "baseline_value": 0,
     "client": "nfc",
     "client_name": "NFC",
-    "current_value": -24.1,
+    "current_value": -24.0,
     "detail": [
-      "Average position moved +2.76 over the same window"
+      "Average position moved +2.98 over the same window"
     ],
     "detected_at": "2026-11-23T15:41:16+00:00",
     "hint": "No single cause stands out. Open the GSC performance view and segment by page and query.",
-    "last_seen": "2026-12-05T14:02:38+00:00",
+    "last_seen": "2026-12-06T14:12:33+00:00",
     "link": "https://search.google.com/search-console/performance/search-analytics?resource_id=https%3A%2F%2Fnfc.co.za%2F",
-    "occurrences": 12,
-    "pct_change": -24.1,
+    "occurrences": 13,
+    "pct_change": -24.0,
     "severity": "warning",
     "signal": "ctr_divergence",
     "status": "open",
-    "summary": "CTR down 24% while impressions ran +13.2% and clicks -14.1%"
+    "summary": "CTR down 24% while impressions ran +13.1% and clicks -14.0%"
   },
   {
     "as_of": "2026-11-28",
@@ -542,9 +542,31 @@
     "link": null,
     "occurrences": 1,
     "pct_change": null,
+    "resolved_at": "2026-12-03",
+    "resolved_reason": "back inside threshold",
     "severity": "warning",
     "signal": "core_web_vitals",
-    "status": "open",
+    "status": "resolved",
     "summary": "Core Web Vitals regressed on 1 template metric(s)"
+  },
+  {
+    "as_of": "2026-12-03",
+    "baseline_value": 0,
+    "client": "arcstore",
+    "client_name": "ArcStore",
+    "current_value": -32.5,
+    "detail": [
+      "Average position moved +1.90 over the same window"
+    ],
+    "detected_at": "2026-12-06T14:08:49+00:00",
+    "hint": "No single cause stands out. Open the GSC performance view and segment by page and query.",
+    "last_seen": "2026-12-06T14:08:49+00:00",
+    "link": "https://search.google.com/search-console/performance/search-analytics?resource_id=https%3A%2F%2Fwww.arcstore.co.za%2F",
+    "occurrences": 1,
+    "pct_change": -32.5,
+    "severity": "warning",
+    "signal": "ctr_divergence",
+    "status": "open",
+    "summary": "CTR down 32% while impressions ran +29.7% and clicks -12.5%"
   }
 ]
