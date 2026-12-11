@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "baseline_scale": 4.0,
   "cwv": {
     "booking": {
@@ -130,7 +130,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://greyhound.co.za/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-10T20:23:41Z",
+      "last_crawl": "2026-12-11T20:19:17Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://greyhound.co.za/",
@@ -140,7 +140,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://greyhound.co.za/book-tickets/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-10T19:03:14Z",
+      "last_crawl": "2026-12-11T19:10:54Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://greyhound.co.za/book-tickets/",
@@ -170,7 +170,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://greyhound.co.za/bus-tickets/johannesburg-to-cape-town/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-10T07:56:53Z",
+      "last_crawl": "2026-12-11T07:48:55Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://greyhound.co.za/bus-tickets/johannesburg-to-cape-town/",
@@ -180,7 +180,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://greyhound.co.za/bus-tickets/johannesburg-to-durban/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-10T18:24:27Z",
+      "last_crawl": "2026-12-11T07:07:46Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://greyhound.co.za/bus-tickets/johannesburg-to-durban/",
@@ -220,7 +220,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://greyhound.co.za/contact-us/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-10T13:27:38Z",
+      "last_crawl": "2026-12-11T01:58:31Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://greyhound.co.za/contact-us/",
@@ -230,7 +230,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://greyhound.co.za/premium-double-decker/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-10T00:06:04Z",
+      "last_crawl": "2026-12-11T17:20:12Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://greyhound.co.za/premium-double-decker/",
@@ -240,7 +240,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://greyhound.co.za/routes/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-10T15:45:05Z",
+      "last_crawl": "2026-12-11T08:55:46Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://greyhound.co.za/routes/",
@@ -248,14 +248,14 @@
     }
   },
   "llm_by_source": {
-    "chatgpt.com": 1834,
+    "chatgpt.com": 1846,
     "gemini.google.com": 11
   },
   "pages_baseline": {
     "https://greyhound.co.za/": {
-      "clicks": 13340,
-      "impressions": 832685,
-      "position": 6.0618253000834645
+      "clicks": 13442,
+      "impressions": 847002,
+      "position": 6.110187461186633
     },
     "https://greyhound.co.za/?gad_source=1&gad_campaignid=16859594337&gclid=Cj0KCQiAiJXYBhD_ARIsAAx2AHnIoOFl7I-yN2rk_JW_1d82b1NAjv_3pv7cF7VJVM4Vg4jBL3e4NjcaApypEALw_wcB": {
       "clicks": 0,
@@ -263,24 +263,24 @@
       "position": 4
     },
     "https://greyhound.co.za/?utm_campaign%3Dgtfs%26utm_medium%3Dagency-url%26utm_source%3Dgooglemaps": {
-      "clicks": 25,
-      "impressions": 1121,
-      "position": 2.649420160570919
+      "clicks": 26,
+      "impressions": 1124,
+      "position": 2.6494661921708182
     },
     "https://greyhound.co.za/?utm_campaign=gtfs&utm_medium=agency-url&utm_source=googlemaps": {
       "clicks": 23,
-      "impressions": 1125,
-      "position": 2.2693333333333334
+      "impressions": 1099,
+      "position": 2.2811646951774343
     },
     "https://greyhound.co.za/about-us/": {
-      "clicks": 26,
-      "impressions": 2255,
-      "position": 6.649223946784923
+      "clicks": 27,
+      "impressions": 2274,
+      "position": 6.763412489006156
     },
     "https://greyhound.co.za/app/": {
-      "clicks": 182,
-      "impressions": 30711,
-      "position": 6.420533359382632
+      "clicks": 183,
+      "impressions": 29905,
+      "position": 6.39779301120214
     },
     "https://greyhound.co.za/book-tickets": {
       "clicks": 0,
@@ -288,44 +288,39 @@
       "position": 1
     },
     "https://greyhound.co.za/book-tickets/": {
-      "clicks": 5269,
-      "impressions": 188951,
-      "position": 4.1885568216098354
+      "clicks": 5350,
+      "impressions": 192113,
+      "position": 4.257400592359705
     },
     "https://greyhound.co.za/booking-offices/": {
-      "clicks": 265,
-      "impressions": 17949,
-      "position": 5.857429383252549
+      "clicks": 262,
+      "impressions": 18058,
+      "position": 5.958744046959796
     },
     "https://greyhound.co.za/bus-tickets/bellville-to-durban/": {
-      "clicks": 42,
-      "impressions": 1182,
-      "position": 6.4450084602368864
+      "clicks": 41,
+      "impressions": 1208,
+      "position": 6.594370860927152
     },
     "https://greyhound.co.za/bus-tickets/bellville-to-johannesburg/": {
-      "clicks": 77,
-      "impressions": 4177,
-      "position": 8.432367728034475
+      "clicks": 81,
+      "impressions": 4251,
+      "position": 8.352622912255939
     },
     "https://greyhound.co.za/bus-tickets/bellville-to-pretoria/": {
       "clicks": 36,
-      "impressions": 1852,
-      "position": 7.596112311015119
-    },
-    "https://greyhound.co.za/bus-tickets/bloemfontein-to-cape-town": {
-      "clicks": 0,
-      "impressions": 1,
-      "position": 1
+      "impressions": 1883,
+      "position": 7.62453531598513
     },
     "https://greyhound.co.za/bus-tickets/bloemfontein-to-cape-town/": {
-      "clicks": 82,
+      "clicks": 84,
       "impressions": 3751,
-      "position": 4.891495601173021
+      "position": 4.890162623300453
     },
     "https://greyhound.co.za/bus-tickets/bloemfontein-to-durban/": {
-      "clicks": 173,
-      "impressions": 6749,
-      "position": 5.07808564231738
+      "clicks": 171,
+      "impressions": 6657,
+      "position": 5.087576986630614
     },
     "https://greyhound.co.za/bus-tickets/bloemfontein-to-johannesburg": {
       "clicks": 0,
@@ -333,29 +328,29 @@
       "position": 1
     },
     "https://greyhound.co.za/bus-tickets/bloemfontein-to-johannesburg/": {
-      "clicks": 200,
-      "impressions": 15666,
-      "position": 4.694752968211413
+      "clicks": 193,
+      "impressions": 15682,
+      "position": 4.7122178293585
     },
     "https://greyhound.co.za/bus-tickets/bloemfontein-to-mossel-bay/": {
-      "clicks": 38,
-      "impressions": 1264,
-      "position": 6.326740506329114
+      "clicks": 40,
+      "impressions": 1279,
+      "position": 6.347146207974981
     },
     "https://greyhound.co.za/bus-tickets/bloemfontein-to-port-elizabeth/": {
-      "clicks": 55,
-      "impressions": 3064,
-      "position": 4.293407310704961
+      "clicks": 59,
+      "impressions": 3128,
+      "position": 4.289002557544757
     },
     "https://greyhound.co.za/bus-tickets/bloemfontein-to-pretoria/": {
-      "clicks": 81,
-      "impressions": 6462,
-      "position": 5.131692974311359
+      "clicks": 82,
+      "impressions": 6429,
+      "position": 5.128480323533987
     },
     "https://greyhound.co.za/bus-tickets/butterworth-to-cape-town/": {
       "clicks": 56,
-      "impressions": 7228,
-      "position": 7.753320420586608
+      "impressions": 7474,
+      "position": 7.794086165373294
     },
     "https://greyhound.co.za/bus-tickets/cape-town-durban/": {
       "clicks": 0,
@@ -374,63 +369,63 @@
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-albertina/": {
       "clicks": 0,
-      "impressions": 410,
-      "position": 11.265853658536585
+      "impressions": 421,
+      "position": 11.035629453681711
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-bloemfontein/": {
-      "clicks": 120,
-      "impressions": 4732,
-      "position": 6.536136939983094
+      "clicks": 129,
+      "impressions": 4871,
+      "position": 6.565797577499486
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-caledon/": {
-      "clicks": 20,
-      "impressions": 2160,
-      "position": 6.573148148148148
+      "clicks": 19,
+      "impressions": 2173,
+      "position": 6.630004601932812
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-durban/": {
-      "clicks": 402,
-      "impressions": 19956,
-      "position": 7.345710563239126
+      "clicks": 421,
+      "impressions": 20362,
+      "position": 7.302966309792751
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-east-london/": {
-      "clicks": 188,
-      "impressions": 7667,
-      "position": 6.355288900482588
+      "clicks": 199,
+      "impressions": 7932,
+      "position": 6.271558245083208
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-george/": {
-      "clicks": 145,
-      "impressions": 11201,
-      "position": 6.66601196321757
+      "clicks": 142,
+      "impressions": 10545,
+      "position": 6.673968705547653
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-grahamstown/": {
-      "clicks": 25,
-      "impressions": 2336,
-      "position": 5.729880136986301
+      "clicks": 27,
+      "impressions": 2324,
+      "position": 5.895438898450947
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-heidelberg-wc/": {
       "clicks": 8,
-      "impressions": 985,
-      "position": 5.585786802030457
+      "impressions": 976,
+      "position": 5.668032786885246
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-humansdorp/": {
-      "clicks": 17,
-      "impressions": 829,
-      "position": 5.235223160434258
+      "clicks": 19,
+      "impressions": 834,
+      "position": 5.258992805755396
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-idutywa/": {
-      "clicks": 87,
-      "impressions": 7182,
-      "position": 6.073099415204679
+      "clicks": 88,
+      "impressions": 7398,
+      "position": 6.037172208705055
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-jeffreys-bay/": {
       "clicks": 23,
-      "impressions": 1898,
-      "position": 5.157534246575342
+      "impressions": 1889,
+      "position": 5.174695606140816
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-johannesburg/": {
-      "clicks": 814,
-      "impressions": 73629,
-      "position": 5.2485976992761
+      "clicks": 822,
+      "impressions": 75404,
+      "position": 5.233343058723675
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-kimberley/": {
       "clicks": 0,
@@ -439,73 +434,73 @@
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-kimberly/": {
       "clicks": 68,
-      "impressions": 2689,
-      "position": 7.238378579397546
+      "impressions": 2741,
+      "position": 7.25538124771981
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-king-williams-town/": {
-      "clicks": 178,
-      "impressions": 6842,
-      "position": 6.326074247296113
+      "clicks": 192,
+      "impressions": 7210,
+      "position": 6.287794729542302
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-knysna/": {
-      "clicks": 61,
-      "impressions": 4431,
-      "position": 6.607086436470323
+      "clicks": 60,
+      "impressions": 4500,
+      "position": 6.574666666666666
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-mthatha/": {
-      "clicks": 449,
-      "impressions": 25283,
-      "position": 4.890677530356366
+      "clicks": 472,
+      "impressions": 26264,
+      "position": 4.897806883947609
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-peddie/": {
       "clicks": 24,
-      "impressions": 1164,
-      "position": 4.736254295532646
+      "impressions": 1186,
+      "position": 4.720910623946037
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-phalaborwa/": {
-      "clicks": 6,
-      "impressions": 177,
-      "position": 9.305084745762711
+      "clicks": 7,
+      "impressions": 191,
+      "position": 9.534031413612565
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-plettenberg-bay/": {
-      "clicks": 48,
-      "impressions": 2582,
-      "position": 6.731216111541441
+      "clicks": 49,
+      "impressions": 2624,
+      "position": 6.6520579268292686
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-port-elizabeth/": {
-      "clicks": 207,
-      "impressions": 10183,
-      "position": 6.71059609152509
+      "clicks": 203,
+      "impressions": 10522,
+      "position": 6.618703668504087
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-pretoria/": {
-      "clicks": 180,
-      "impressions": 15144,
-      "position": 9.858755942947703
+      "clicks": 181,
+      "impressions": 15265,
+      "position": 9.785849983622667
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-queenstown/": {
-      "clicks": 231,
-      "impressions": 16411,
-      "position": 6.400463104015599
+      "clicks": 241,
+      "impressions": 16676,
+      "position": 6.3572799232429835
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-riversdale/": {
       "clicks": 8,
-      "impressions": 980,
-      "position": 5.51530612244898
+      "impressions": 1015,
+      "position": 5.502463054187192
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-riviersonderend/": {
       "clicks": 3,
-      "impressions": 1064,
-      "position": 6.7293233082706765
+      "impressions": 1075,
+      "position": 6.813023255813953
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-sedgefield/": {
       "clicks": 10,
-      "impressions": 443,
-      "position": 5.119638826185102
+      "impressions": 471,
+      "position": 5.078556263269639
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-storms-river/": {
       "clicks": 5,
-      "impressions": 848,
-      "position": 6.330188679245283
+      "impressions": 861,
+      "position": 6.550522648083624
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-swellendam": {
       "clicks": 0,
@@ -514,23 +509,23 @@
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-swellendam/": {
       "clicks": 33,
-      "impressions": 2629,
-      "position": 4.903004944845949
+      "impressions": 2646,
+      "position": 4.926681783824641
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-wilderness/": {
-      "clicks": 6,
-      "impressions": 476,
-      "position": 5.777310924369748
+      "clicks": 8,
+      "impressions": 490,
+      "position": 6.261224489795918
     },
     "https://greyhound.co.za/bus-tickets/cradock-to-johannesburg/": {
       "clicks": 13,
-      "impressions": 467,
-      "position": 6.006423982869379
+      "impressions": 463,
+      "position": 6.041036717062635
     },
     "https://greyhound.co.za/bus-tickets/cradock-to-pretoria/": {
       "clicks": 12,
-      "impressions": 360,
-      "position": 7.763888888888889
+      "impressions": 354,
+      "position": 7.714689265536723
     },
     "https://greyhound.co.za/bus-tickets/durban-to-bloemfontein": {
       "clicks": 0,
@@ -538,19 +533,19 @@
       "position": 1
     },
     "https://greyhound.co.za/bus-tickets/durban-to-bloemfontein/": {
-      "clicks": 81,
-      "impressions": 5391,
-      "position": 5.703394546466333
+      "clicks": 78,
+      "impressions": 5390,
+      "position": 5.693506493506494
     },
     "https://greyhound.co.za/bus-tickets/durban-to-cape-town/": {
-      "clicks": 270,
-      "impressions": 11629,
-      "position": 7.163384641843667
+      "clicks": 269,
+      "impressions": 11758,
+      "position": 7.10392923966661
     },
     "https://greyhound.co.za/bus-tickets/durban-to-east-london/": {
-      "clicks": 76,
-      "impressions": 4182,
-      "position": 8.110951697752272
+      "clicks": 78,
+      "impressions": 4152,
+      "position": 8.025770712909441
     },
     "https://greyhound.co.za/bus-tickets/durban-to-johannesburg": {
       "clicks": 0,
@@ -558,44 +553,44 @@
       "position": 1
     },
     "https://greyhound.co.za/bus-tickets/durban-to-johannesburg/": {
-      "clicks": 958,
-      "impressions": 52718,
-      "position": 4.633863196631132
+      "clicks": 949,
+      "impressions": 53258,
+      "position": 4.6351346276615715
     },
     "https://greyhound.co.za/bus-tickets/durban-to-mthatha/": {
-      "clicks": 103,
-      "impressions": 5999,
-      "position": 5.996499416569428
+      "clicks": 101,
+      "impressions": 6034,
+      "position": 5.9887305270135895
     },
     "https://greyhound.co.za/bus-tickets/durban-to-phalaborwa/": {
       "clicks": 6,
-      "impressions": 343,
-      "position": 7.664723032069971
+      "impressions": 341,
+      "position": 7.774193548387097
     },
     "https://greyhound.co.za/bus-tickets/durban-to-port-elizabeth/": {
       "clicks": 104,
-      "impressions": 5477,
-      "position": 6.6043454445864525
+      "impressions": 5439,
+      "position": 6.5300606729178154
     },
     "https://greyhound.co.za/bus-tickets/durban-to-pretoria/": {
-      "clicks": 226,
+      "clicks": 229,
       "impressions": 12956,
-      "position": 7.40128125964804
+      "position": 7.402207471441803
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-albertina/": {
       "clicks": 0,
-      "impressions": 191,
-      "position": 12.947643979057592
+      "impressions": 172,
+      "position": 12.936046511627907
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-bellville/": {
       "clicks": 21,
-      "impressions": 987,
-      "position": 17.954407294832826
+      "impressions": 1011,
+      "position": 17.494559841740852
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-caledon/": {
       "clicks": 4,
-      "impressions": 137,
-      "position": 7.021897810218978
+      "impressions": 138,
+      "position": 6.528985507246377
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-cape-town": {
       "clicks": 0,
@@ -603,84 +598,84 @@
       "position": 1
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-cape-town/": {
-      "clicks": 98,
-      "impressions": 7891,
-      "position": 6.351413002154353
+      "clicks": 96,
+      "impressions": 8049,
+      "position": 6.380295688905454
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-durban/": {
       "clicks": 101,
-      "impressions": 3881,
-      "position": 4.987889719144551
+      "impressions": 3895,
+      "position": 4.970474967907574
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-george/": {
-      "clicks": 27,
-      "impressions": 1445,
-      "position": 5.832525951557093
+      "clicks": 26,
+      "impressions": 1450,
+      "position": 5.836551724137931
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-johannesburg/": {
-      "clicks": 150,
-      "impressions": 9774,
-      "position": 4.739001432371598
+      "clicks": 148,
+      "impressions": 9863,
+      "position": 4.769948291594849
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-knysna/": {
       "clicks": 5,
-      "impressions": 603,
-      "position": 4.320066334991708
+      "impressions": 615,
+      "position": 4.411382113821139
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-mossel-bay/": {
       "clicks": 8,
-      "impressions": 768,
-      "position": 6.26953125
+      "impressions": 782,
+      "position": 6.328644501278772
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-plettenberg-bay/": {
-      "clicks": 10,
-      "impressions": 624,
-      "position": 4.977564102564102
+      "clicks": 11,
+      "impressions": 621,
+      "position": 4.950080515297906
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-port-elizabeth/": {
-      "clicks": 65,
-      "impressions": 5088,
-      "position": 4.446344339622641
+      "clicks": 67,
+      "impressions": 5151,
+      "position": 4.448456610366919
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-pretoria/": {
-      "clicks": 40,
-      "impressions": 1937,
-      "position": 7.03562209602478
+      "clicks": 38,
+      "impressions": 1924,
+      "position": 7.058212058212058
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-riversdale/": {
       "clicks": 2,
-      "impressions": 253,
-      "position": 7.988142292490118
+      "impressions": 252,
+      "position": 8.0515873015873
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-riviersonderend/": {
       "clicks": 0,
-      "impressions": 222,
-      "position": 13.4009009009009
+      "impressions": 215,
+      "position": 13.758139534883721
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-somerset-west/": {
       "clicks": 2,
-      "impressions": 350,
-      "position": 8.185714285714287
+      "impressions": 362,
+      "position": 8.408839779005525
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-swellendam/": {
       "clicks": 3,
-      "impressions": 58,
-      "position": 9.60344827586207
+      "impressions": 60,
+      "position": 9.433333333333334
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-wilderness/": {
       "clicks": 2,
-      "impressions": 231,
-      "position": 9.121212121212121
+      "impressions": 236,
+      "position": 9.063559322033898
     },
     "https://greyhound.co.za/bus-tickets/eastern-cape-to-johannesburg/": {
-      "clicks": 97,
-      "impressions": 4961,
-      "position": 9.29610965531143
+      "clicks": 101,
+      "impressions": 5009,
+      "position": 9.231782790976244
     },
     "https://greyhound.co.za/bus-tickets/george-to-johannesburg/": {
-      "clicks": 105,
-      "impressions": 7852,
-      "position": 7.030820173204279
+      "clicks": 104,
+      "impressions": 7516,
+      "position": 6.908461947844598
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-bloemfontein/": {
       "clicks": 0,
@@ -713,24 +708,24 @@
       "position": 1
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-bloemfontein/": {
-      "clicks": 184,
-      "impressions": 12740,
-      "position": 5.642307692307693
+      "clicks": 183,
+      "impressions": 12827,
+      "position": 5.681375224136587
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-butterworth/": {
-      "clicks": 107,
-      "impressions": 5975,
-      "position": 6.5598326359832635
+      "clicks": 112,
+      "impressions": 6125,
+      "position": 6.592
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-cape-town/": {
-      "clicks": 1155,
-      "impressions": 68717,
-      "position": 5.442597901538193
+      "clicks": 1160,
+      "impressions": 69485,
+      "position": 5.447118083039505
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-cradock/": {
-      "clicks": 25,
-      "impressions": 4482,
-      "position": 8.01896474788041
+      "clicks": 27,
+      "impressions": 4330,
+      "position": 7.960969976905312
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-durban": {
       "clicks": 0,
@@ -738,99 +733,99 @@
       "position": 1
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-durban/": {
-      "clicks": 1807,
-      "impressions": 133113,
-      "position": 4.067686852523796
+      "clicks": 1826,
+      "impressions": 134780,
+      "position": 4.077674729188307
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-east-london/": {
-      "clicks": 182,
-      "impressions": 10204,
-      "position": 5.179145433163465
+      "clicks": 189,
+      "impressions": 10375,
+      "position": 5.152674698795181
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-eastern-cape/": {
-      "clicks": 901,
-      "impressions": 45145,
-      "position": 6.785956362830878
+      "clicks": 923,
+      "impressions": 46459,
+      "position": 6.798424417228094
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-george/": {
-      "clicks": 237,
-      "impressions": 39726,
-      "position": 5.697225998086895
+      "clicks": 235,
+      "impressions": 40123,
+      "position": 5.61498392443237
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-kimberly/": {
-      "clicks": 135,
-      "impressions": 6652,
-      "position": 7.967227901383042
+      "clicks": 136,
+      "impressions": 6647,
+      "position": 7.897547765909433
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-kokstad/": {
-      "clicks": 50,
-      "impressions": 2347,
-      "position": 9.475074563272262
+      "clicks": 51,
+      "impressions": 2404,
+      "position": 9.311564059900167
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-matatiele/": {
-      "clicks": 186,
-      "impressions": 9536,
-      "position": 4.821203859060402
+      "clicks": 189,
+      "impressions": 9734,
+      "position": 4.81970412985412
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-mossel-bay/": {
-      "clicks": 81,
-      "impressions": 2487,
-      "position": 4.9827100924809
+      "clicks": 83,
+      "impressions": 2516,
+      "position": 4.924085850556439
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-mount-ayliff/": {
-      "clicks": 39,
-      "impressions": 2260,
-      "position": 5.044690265486726
+      "clicks": 43,
+      "impressions": 2380,
+      "position": 4.972689075630252
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-mount-frere/": {
-      "clicks": 101,
-      "impressions": 5502,
-      "position": 3.484005816066885
+      "clicks": 107,
+      "impressions": 5723,
+      "position": 3.5532063603005417
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-mthatha/": {
-      "clicks": 304,
-      "impressions": 14467,
-      "position": 4.648095665998479
+      "clicks": 313,
+      "impressions": 14893,
+      "position": 4.670382058685288
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-nelspruit/": {
-      "clicks": 196,
-      "impressions": 11102,
-      "position": 7.289227166276347
+      "clicks": 194,
+      "impressions": 11114,
+      "position": 7.315188051106713
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-phalaborwa/": {
-      "clicks": 40,
-      "impressions": 1443,
-      "position": 5.901593901593902
+      "clicks": 41,
+      "impressions": 1466,
+      "position": 5.884038199181446
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-pietermaritzburg/": {
-      "clicks": 445,
-      "impressions": 28838,
-      "position": 4.65077328524863
+      "clicks": 461,
+      "impressions": 29085,
+      "position": 4.623104693140794
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-polokwane/": {
-      "clicks": 227,
-      "impressions": 14993,
-      "position": 6.273327552858
+      "clicks": 225,
+      "impressions": 15032,
+      "position": 6.277275146354444
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-port-elizabeth/": {
-      "clicks": 291,
-      "impressions": 14931,
-      "position": 6.252695733708392
+      "clicks": 293,
+      "impressions": 15183,
+      "position": 6.24329842587104
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-port-shepstone/": {
-      "clicks": 78,
-      "impressions": 2996,
-      "position": 6.076101468624833
+      "clicks": 77,
+      "impressions": 3027,
+      "position": 6.327056491575818
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-queenstown/": {
-      "clicks": 178,
-      "impressions": 9765,
-      "position": 5.655401945724527
+      "clicks": 195,
+      "impressions": 10018,
+      "position": 5.581553204232382
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-richards-bay/": {
-      "clicks": 135,
-      "impressions": 4023,
-      "position": 7.172259507829978
+      "clicks": 136,
+      "impressions": 4047,
+      "position": 7.155423770694341
     },
     "https://greyhound.co.za/bus-tickets/johannesburg/port-elizabeth/": {
       "clicks": 0,
@@ -843,64 +838,64 @@
       "position": 1
     },
     "https://greyhound.co.za/bus-tickets/kimberley-to-cape-town/": {
-      "clicks": 52,
-      "impressions": 2286,
-      "position": 5.342957130358705
+      "clicks": 55,
+      "impressions": 2317,
+      "position": 5.357358653431161
     },
     "https://greyhound.co.za/bus-tickets/kimberley-to-johannesburg/": {
-      "clicks": 99,
-      "impressions": 3958,
-      "position": 4.706922688226377
+      "clicks": 104,
+      "impressions": 3985,
+      "position": 4.756587202007529
     },
     "https://greyhound.co.za/bus-tickets/kimberley-to-pretoria/": {
-      "clicks": 35,
-      "impressions": 1929,
-      "position": 4.237947122861586
+      "clicks": 36,
+      "impressions": 1913,
+      "position": 4.34343962362781
     },
     "https://greyhound.co.za/bus-tickets/king-williams-town-to-cape-town/": {
-      "clicks": 45,
-      "impressions": 2927,
-      "position": 5.763580457806628
+      "clicks": 44,
+      "impressions": 2980,
+      "position": 5.8231543624161075
     },
     "https://greyhound.co.za/bus-tickets/kokstad-to-johannesburg/": {
       "clicks": 21,
-      "impressions": 1423,
-      "position": 4.238229093464511
+      "impressions": 1439,
+      "position": 4.26059763724809
     },
     "https://greyhound.co.za/bus-tickets/matatiele-to-johannesburg/": {
-      "clicks": 32,
-      "impressions": 2984,
-      "position": 5.06769436997319
+      "clicks": 34,
+      "impressions": 3058,
+      "position": 5.083060824068018
     },
     "https://greyhound.co.za/bus-tickets/mossel-bay-to-bloemfontein/": {
-      "clicks": 29,
-      "impressions": 1022,
-      "position": 4.829745596868884
+      "clicks": 30,
+      "impressions": 1020,
+      "position": 4.8088235294117645
     },
     "https://greyhound.co.za/bus-tickets/mossel-bay-to-johannesburg/": {
-      "clicks": 98,
-      "impressions": 3561,
-      "position": 4.995226060095479
+      "clicks": 103,
+      "impressions": 3613,
+      "position": 4.9900359811790755
     },
     "https://greyhound.co.za/bus-tickets/mossel-bay-to-pretoria/": {
-      "clicks": 23,
-      "impressions": 1337,
-      "position": 5.5572176514584894
+      "clicks": 25,
+      "impressions": 1361,
+      "position": 5.502571638501102
     },
     "https://greyhound.co.za/bus-tickets/mount-frere-to-johannesburg/": {
-      "clicks": 28,
-      "impressions": 2871,
-      "position": 5.546499477533961
+      "clicks": 32,
+      "impressions": 2939,
+      "position": 5.605648179652944
     },
     "https://greyhound.co.za/bus-tickets/mthatha-to-cape-town/": {
       "clicks": 107,
-      "impressions": 12118,
-      "position": 7.868377620069318
+      "impressions": 12141,
+      "position": 7.803475825714521
     },
     "https://greyhound.co.za/bus-tickets/mthatha-to-durban/": {
-      "clicks": 75,
-      "impressions": 3315,
-      "position": 5.070588235294117
+      "clicks": 74,
+      "impressions": 3365,
+      "position": 5.1251114413075785
     },
     "https://greyhound.co.za/bus-tickets/mthatha-to-johannesburg": {
       "clicks": 0,
@@ -908,59 +903,59 @@
       "position": 1
     },
     "https://greyhound.co.za/bus-tickets/mthatha-to-johannesburg/": {
-      "clicks": 168,
-      "impressions": 8732,
-      "position": 5.032065964269354
+      "clicks": 166,
+      "impressions": 8754,
+      "position": 5.036783184829792
     },
     "https://greyhound.co.za/bus-tickets/mthatha-to-pretoria/": {
-      "clicks": 34,
-      "impressions": 2509,
-      "position": 5.849740932642487
+      "clicks": 35,
+      "impressions": 2511,
+      "position": 5.846674631620868
     },
     "https://greyhound.co.za/bus-tickets/nelspruit-to-johannesburg/": {
-      "clicks": 85,
-      "impressions": 4879,
-      "position": 5.0180364828858375
+      "clicks": 87,
+      "impressions": 4918,
+      "position": 5.028060187067914
     },
     "https://greyhound.co.za/bus-tickets/nothern-cape-to-pretoria/": {
       "clicks": 3,
-      "impressions": 363,
-      "position": 10.539944903581267
+      "impressions": 365,
+      "position": 10.556164383561644
     },
     "https://greyhound.co.za/bus-tickets/phalaborwa-to-cape-town/": {
       "clicks": 9,
-      "impressions": 143,
-      "position": 7.601398601398602
+      "impressions": 144,
+      "position": 7.270833333333333
     },
     "https://greyhound.co.za/bus-tickets/phalaborwa-to-durban/": {
       "clicks": 6,
-      "impressions": 382,
-      "position": 5.803664921465969
+      "impressions": 384,
+      "position": 5.747395833333333
     },
     "https://greyhound.co.za/bus-tickets/phalaborwa-to-johannesburg/": {
       "clicks": 32,
-      "impressions": 984,
-      "position": 4.334349593495935
+      "impressions": 1021,
+      "position": 4.355533790401568
     },
     "https://greyhound.co.za/bus-tickets/pietermaritzburg-to-cape-town/": {
-      "clicks": 75,
-      "impressions": 2728,
-      "position": 7.107038123167156
+      "clicks": 72,
+      "impressions": 2720,
+      "position": 7.229779411764706
     },
     "https://greyhound.co.za/bus-tickets/pietermaritzburg-to-johannesburg/": {
       "clicks": 150,
-      "impressions": 10459,
-      "position": 4.849890046849604
+      "impressions": 10545,
+      "position": 4.899668089141773
     },
     "https://greyhound.co.za/bus-tickets/polokwane-to-johannesburg/": {
-      "clicks": 144,
-      "impressions": 9565,
-      "position": 5.025718766335599
+      "clicks": 148,
+      "impressions": 9602,
+      "position": 5.032284940637367
     },
     "https://greyhound.co.za/bus-tickets/polokwane-to-pretoria/": {
       "clicks": 78,
-      "impressions": 5551,
-      "position": 4.824716267339218
+      "impressions": 5629,
+      "position": 4.798187955231835
     },
     "https://greyhound.co.za/bus-tickets/port-elizabeth-cape-town/": {
       "clicks": 0,
@@ -968,34 +963,29 @@
       "position": 1
     },
     "https://greyhound.co.za/bus-tickets/port-elizabeth-to-bloemfontein/": {
-      "clicks": 47,
-      "impressions": 2351,
-      "position": 5.253083794130157
+      "clicks": 50,
+      "impressions": 2350,
+      "position": 5.2506382978723405
     },
     "https://greyhound.co.za/bus-tickets/port-elizabeth-to-cape-town/": {
-      "clicks": 115,
-      "impressions": 7176,
-      "position": 6.7274247491638794
+      "clicks": 112,
+      "impressions": 7208,
+      "position": 6.735987791342953
     },
     "https://greyhound.co.za/bus-tickets/port-elizabeth-to-durban/": {
-      "clicks": 120,
-      "impressions": 7144,
-      "position": 5.7949328107502796
+      "clicks": 122,
+      "impressions": 7196,
+      "position": 5.774458032240133
     },
     "https://greyhound.co.za/bus-tickets/port-elizabeth-to-johannesburg/": {
       "clicks": 283,
-      "impressions": 16368,
-      "position": 4.5885874877810355
+      "impressions": 16449,
+      "position": 4.589519119703326
     },
     "https://greyhound.co.za/bus-tickets/port-elizabeth-to-pretoria/": {
-      "clicks": 55,
-      "impressions": 6313,
-      "position": 7.312371297322985
-    },
-    "https://greyhound.co.za/bus-tickets/pretoria-cape-town/": {
-      "clicks": 0,
-      "impressions": 1,
-      "position": 1
+      "clicks": 56,
+      "impressions": 6110,
+      "position": 7.399345335515548
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-bloemfontein": {
       "clicks": 0,
@@ -1003,14 +993,14 @@
       "position": 1
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-bloemfontein/": {
-      "clicks": 98,
-      "impressions": 7001,
-      "position": 5.485930581345522
+      "clicks": 97,
+      "impressions": 7129,
+      "position": 5.510169729274793
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-cape-town/": {
-      "clicks": 262,
-      "impressions": 286418,
-      "position": 1.6729500240906647
+      "clicks": 261,
+      "impressions": 310640,
+      "position": 1.6324877671903169
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-capetown/": {
       "clicks": 0,
@@ -1019,58 +1009,58 @@
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-cradock/": {
       "clicks": 10,
-      "impressions": 511,
-      "position": 8.052837573385519
+      "impressions": 505,
+      "position": 8.13069306930693
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-durban/": {
-      "clicks": 676,
-      "impressions": 36673,
-      "position": 5.417746025686473
+      "clicks": 679,
+      "impressions": 37004,
+      "position": 5.441898173170468
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-east-london/": {
-      "clicks": 48,
-      "impressions": 3120,
-      "position": 8.063141025641027
+      "clicks": 49,
+      "impressions": 3117,
+      "position": 7.986525505293551
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-kimberley/": {
-      "clicks": 56,
-      "impressions": 2506,
-      "position": 4.322825219473264
+      "clicks": 54,
+      "impressions": 2600,
+      "position": 4.273461538461539
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-mossel-bay/": {
-      "clicks": 29,
+      "clicks": 28,
       "impressions": 1237,
-      "position": 5.234438156831043
+      "position": 5.280517380759903
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-mthatha/": {
-      "clicks": 159,
-      "impressions": 8483,
-      "position": 8.400330071908524
+      "clicks": 166,
+      "impressions": 8681,
+      "position": 8.268863034212648
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-northern-cape/": {
-      "clicks": 50,
-      "impressions": 6980,
-      "position": 9.416618911174785
+      "clicks": 48,
+      "impressions": 6990,
+      "position": 9.508011444921316
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-port-elizabeth/": {
-      "clicks": 73,
-      "impressions": 4287,
-      "position": 7.082108700723117
+      "clicks": 71,
+      "impressions": 4319,
+      "position": 7.024774253299375
     },
     "https://greyhound.co.za/bus-tickets/queenstown-to-cape-town/": {
-      "clicks": 46,
-      "impressions": 3639,
-      "position": 5.7771365759824125
+      "clicks": 44,
+      "impressions": 3669,
+      "position": 5.714636140637776
     },
     "https://greyhound.co.za/bus-tickets/queenstown-to-johannesburg/": {
-      "clicks": 60,
-      "impressions": 3818,
-      "position": 4.2077003666841275
+      "clicks": 62,
+      "impressions": 3894,
+      "position": 4.286337955829481
     },
     "https://greyhound.co.za/bus-tickets/richards-bay-to-johannesburg/": {
-      "clicks": 99,
-      "impressions": 3946,
-      "position": 5.331728332488596
+      "clicks": 98,
+      "impressions": 3937,
+      "position": 5.331470662941326
     },
     "https://greyhound.co.za/bus-tickets/vereeniging-to-durban": {
       "clicks": 0,
@@ -1078,9 +1068,9 @@
       "position": 1
     },
     "https://greyhound.co.za/bus-tickets/vereeniging-to-durban/": {
-      "clicks": 121,
-      "impressions": 5605,
-      "position": 4.792863514719
+      "clicks": 120,
+      "impressions": 5623,
+      "position": 4.857905032900587
     },
     "https://greyhound.co.za/bus_tickets/cape-town-to-johannesburg/": {
       "clicks": 0,
@@ -1088,19 +1078,19 @@
       "position": 1
     },
     "https://greyhound.co.za/cancel-reservation/": {
-      "clicks": 521,
-      "impressions": 10962,
-      "position": 5.016237912789637
+      "clicks": 513,
+      "impressions": 11028,
+      "position": 5.033278926369242
     },
     "https://greyhound.co.za/capitec-pay-customers-get-5-off-every-trip/": {
-      "clicks": 62,
-      "impressions": 15928,
-      "position": 9.641825715720744
+      "clicks": 68,
+      "impressions": 17640,
+      "position": 8.68781179138322
     },
     "https://greyhound.co.za/charters/": {
-      "clicks": 76,
-      "impressions": 6541,
-      "position": 8.706619782907811
+      "clicks": 74,
+      "impressions": 6764,
+      "position": 8.71274393849793
     },
     "https://greyhound.co.za/checkout/order-received/201249/?key=wc_order_q9EP2Pu30Nkt1": {
       "clicks": 1,
@@ -1108,9 +1098,9 @@
       "position": 1
     },
     "https://greyhound.co.za/contact-us/": {
-      "clicks": 870,
-      "impressions": 52834,
-      "position": 2.036359162660408
+      "clicks": 878,
+      "impressions": 53614,
+      "position": 2.0498190771067257
     },
     "https://greyhound.co.za/contact/": {
       "clicks": 0,
@@ -1119,43 +1109,43 @@
     },
     "https://greyhound.co.za/get-onboard/": {
       "clicks": 10,
-      "impressions": 6349,
-      "position": 9.725153567490944
+      "impressions": 6274,
+      "position": 9.831686324513866
     },
     "https://greyhound.co.za/greyhound-grows-fleet-with-volvo-irizar-i6s-coaches/": {
       "clicks": 11,
-      "impressions": 1298,
-      "position": 6.51848998459168
+      "impressions": 1309,
+      "position": 6.698242933537051
     },
     "https://greyhound.co.za/greyhound-launches-durban-to-east-london-route/": {
       "clicks": 3,
-      "impressions": 731,
-      "position": 8.755129958960328
+      "impressions": 735,
+      "position": 8.741496598639456
     },
     "https://greyhound.co.za/greyhound-makes-a-hockey-stop/": {
       "clicks": 0,
-      "impressions": 11,
-      "position": 11.363636363636363
+      "impressions": 10,
+      "position": 15.6
     },
     "https://greyhound.co.za/greyhound-south-africa-launches-mobile-app-for-seamless-travel-bookings/": {
       "clicks": 8,
-      "impressions": 3762,
-      "position": 9.131047315257842
+      "impressions": 3689,
+      "position": 9.201409596096504
     },
     "https://greyhound.co.za/greyhound-south-africa-relaunches-cape-town-to-east-london-route/": {
-      "clicks": 10,
-      "impressions": 1483,
-      "position": 9.170600134861767
+      "clicks": 11,
+      "impressions": 1517,
+      "position": 9.209624258404746
     },
     "https://greyhound.co.za/inter-city-bus-company-greyhound-is-back/": {
       "clicks": 13,
       "impressions": 1008,
-      "position": 6.013888888888889
+      "position": 6.511904761904762
     },
     "https://greyhound.co.za/introducing-the-new-greyhound-luxury-single-decker-coaches/": {
-      "clicks": 16,
-      "impressions": 1562,
-      "position": 7.154929577464789
+      "clicks": 14,
+      "impressions": 1578,
+      "position": 7.26552598225602
     },
     "https://greyhound.co.za/luxury-dreamliner/": {
       "clicks": 0,
@@ -1168,826 +1158,826 @@
       "position": 5.4
     },
     "https://greyhound.co.za/premium-double-decker/": {
-      "clicks": 1014,
-      "impressions": 22929,
-      "position": 5.191198918400279
+      "clicks": 1024,
+      "impressions": 23291,
+      "position": 5.379459877205788
     },
     "https://greyhound.co.za/press-media/": {
       "clicks": 4,
-      "impressions": 1505,
-      "position": 9.721594684385382
+      "impressions": 1543,
+      "position": 9.901490602721971
     },
     "https://greyhound.co.za/privacy-policy/": {
       "clicks": 1,
-      "impressions": 328,
-      "position": 9.692073170731707
+      "impressions": 345,
+      "position": 10.107246376811593
     },
     "https://greyhound.co.za/product-category/uncategorised/": {
       "clicks": 0,
-      "impressions": 42,
-      "position": 49.57142857142857
+      "impressions": 39,
+      "position": 50.51282051282051
     },
     "https://greyhound.co.za/provinces/eastern-cape/": {
       "clicks": 1,
-      "impressions": 292,
-      "position": 10.143835616438356
+      "impressions": 304,
+      "position": 9.9375
     },
     "https://greyhound.co.za/provinces/free-state/": {
       "clicks": 0,
-      "impressions": 108,
-      "position": 10.018518518518519
+      "impressions": 112,
+      "position": 10.330357142857142
     },
     "https://greyhound.co.za/provinces/gauteng/": {
       "clicks": 0,
-      "impressions": 250,
-      "position": 11.936
+      "impressions": 253,
+      "position": 12.446640316205533
     },
     "https://greyhound.co.za/provinces/kwazulu-natal/": {
       "clicks": 0,
-      "impressions": 778,
-      "position": 9.399742930591259
+      "impressions": 764,
+      "position": 9.485602094240837
     },
     "https://greyhound.co.za/provinces/limpopo/": {
       "clicks": 2,
       "impressions": 226,
-      "position": 9.38495575221239
+      "position": 9.4070796460177
     },
     "https://greyhound.co.za/provinces/mpumalanga/": {
       "clicks": 6,
-      "impressions": 852,
-      "position": 7.911971830985915
+      "impressions": 865,
+      "position": 7.932947976878613
     },
     "https://greyhound.co.za/provinces/northern-cape/": {
       "clicks": 0,
-      "impressions": 80,
-      "position": 18.0625
+      "impressions": 79,
+      "position": 18.29113924050633
     },
     "https://greyhound.co.za/provinces/western-cape/": {
       "clicks": 1,
-      "impressions": 2237,
-      "position": 10.938757264193116
+      "impressions": 2166,
+      "position": 10.89196675900277
     },
     "https://greyhound.co.za/route-sitemap/": {
-      "clicks": 69,
-      "impressions": 9550,
-      "position": 8.350366492146597
+      "clicks": 70,
+      "impressions": 9669,
+      "position": 8.382459406350192
     },
     "https://greyhound.co.za/routes/": {
-      "clicks": 809,
-      "impressions": 123435,
-      "position": 5.345931056831531
+      "clicks": 806,
+      "impressions": 121812,
+      "position": 5.340647883623945
     },
     "https://greyhound.co.za/shop/": {
       "clicks": 4,
-      "impressions": 277,
-      "position": 15.913357400722022
+      "impressions": 284,
+      "position": 16.161971830985916
     },
     "https://greyhound.co.za/single-decker/": {
-      "clicks": 39,
-      "impressions": 8462,
-      "position": 6.016780902859844
+      "clicks": 37,
+      "impressions": 9217,
+      "position": 6.017359227514375
     },
     "https://greyhound.co.za/student-registration/": {
-      "clicks": 324,
-      "impressions": 4247,
-      "position": 4.819872851424535
+      "clicks": 305,
+      "impressions": 4091,
+      "position": 4.840381324859448
     },
     "https://greyhound.co.za/ticket-details/": {
-      "clicks": 269,
-      "impressions": 38566,
-      "position": 2.1250583415443653
+      "clicks": 271,
+      "impressions": 39305,
+      "position": 2.216766314718229
     },
     "https://greyhound.co.za/travel-terms-conditions/": {
-      "clicks": 413,
-      "impressions": 19941,
-      "position": 5.5864299684068
+      "clicks": 414,
+      "impressions": 20233,
+      "position": 5.617654327089409
     },
     "https://greyhound.co.za/wp-admin/*": {
-      "clicks": 68,
-      "impressions": 1123,
-      "position": 5.07479964381122
+      "clicks": 66,
+      "impressions": 1116,
+      "position": 5.062724014336918
     },
     "https://greyhound.co.za/wp-content/uploads/2022/06/Greyhound-Terms-and-Conditions-1.pdf": {
-      "clicks": 32,
-      "impressions": 4043,
-      "position": 6.155824882512985
+      "clicks": 35,
+      "impressions": 4114,
+      "position": 6.162615459406903
     }
   },
   "pages_current": {
     "https://greyhound.co.za/": {
-      "clicks": 4100,
-      "impressions": 252229,
-      "position": 6.516296698634971
+      "clicks": 4118,
+      "impressions": 247776,
+      "position": 6.374834527960739
     },
     "https://greyhound.co.za/?utm_campaign%3Dgtfs%26utm_medium%3Dagency-url%26utm_source%3Dgooglemaps": {
-      "clicks": 5,
-      "impressions": 319,
-      "position": 2.460815047021944
+      "clicks": 4,
+      "impressions": 334,
+      "position": 2.374251497005988
     },
     "https://greyhound.co.za/?utm_campaign=gtfs&utm_medium=agency-url&utm_source=googlemaps": {
-      "clicks": 4,
-      "impressions": 195,
-      "position": 2.194871794871795
+      "clicks": 5,
+      "impressions": 200,
+      "position": 2.1100000000000003
     },
     "https://greyhound.co.za/about-us/": {
       "clicks": 2,
-      "impressions": 595,
-      "position": 8.389915966386555
+      "impressions": 578,
+      "position": 8.100346020761247
     },
     "https://greyhound.co.za/app/": {
-      "clicks": 43,
-      "impressions": 4277,
-      "position": 5.725976151508067
+      "clicks": 44,
+      "impressions": 4474,
+      "position": 5.725972284309343
     },
     "https://greyhound.co.za/book-tickets/": {
-      "clicks": 1506,
-      "impressions": 54152,
-      "position": 5.418765696557837
+      "clicks": 1493,
+      "impressions": 53199,
+      "position": 5.299855260437226
     },
     "https://greyhound.co.za/booking-offices/": {
-      "clicks": 68,
-      "impressions": 4671,
-      "position": 7.691928923142796
+      "clicks": 63,
+      "impressions": 4534,
+      "position": 7.564402293780327
     },
     "https://greyhound.co.za/bus-tickets/bellville-to-durban/": {
-      "clicks": 5,
-      "impressions": 393,
-      "position": 10.529262086513995
+      "clicks": 7,
+      "impressions": 383,
+      "position": 10.621409921671018
     },
     "https://greyhound.co.za/bus-tickets/bellville-to-johannesburg/": {
-      "clicks": 27,
-      "impressions": 1274,
-      "position": 7.8061224489795915
+      "clicks": 24,
+      "impressions": 1200,
+      "position": 8.155000000000001
     },
     "https://greyhound.co.za/bus-tickets/bellville-to-pretoria/": {
-      "clicks": 5,
-      "impressions": 732,
-      "position": 7.64344262295082
+      "clicks": 6,
+      "impressions": 715,
+      "position": 7.868531468531469
     },
     "https://greyhound.co.za/bus-tickets/bloemfontein-to-cape-town/": {
-      "clicks": 28,
-      "impressions": 1067,
-      "position": 7.175257731958763
+      "clicks": 30,
+      "impressions": 1075,
+      "position": 7.32
     },
     "https://greyhound.co.za/bus-tickets/bloemfontein-to-durban/": {
-      "clicks": 33,
-      "impressions": 1522,
-      "position": 6.246386333771354
+      "clicks": 34,
+      "impressions": 1549,
+      "position": 6.2278889606197545
     },
     "https://greyhound.co.za/bus-tickets/bloemfontein-to-johannesburg/": {
-      "clicks": 36,
-      "impressions": 3669,
-      "position": 5.088307440719542
+      "clicks": 38,
+      "impressions": 3608,
+      "position": 5.057095343680709
     },
     "https://greyhound.co.za/bus-tickets/bloemfontein-to-mossel-bay/": {
-      "clicks": 10,
-      "impressions": 409,
-      "position": 7.8508557457212715
+      "clicks": 6,
+      "impressions": 413,
+      "position": 7.857142857142857
     },
     "https://greyhound.co.za/bus-tickets/bloemfontein-to-port-elizabeth/": {
-      "clicks": 24,
-      "impressions": 901,
-      "position": 5.234184239733629
+      "clicks": 19,
+      "impressions": 964,
+      "position": 5.367219917012448
     },
     "https://greyhound.co.za/bus-tickets/bloemfontein-to-pretoria/": {
-      "clicks": 17,
-      "impressions": 1484,
-      "position": 5.692048517520216
+      "clicks": 18,
+      "impressions": 1481,
+      "position": 5.684672518568535
     },
     "https://greyhound.co.za/bus-tickets/butterworth-to-cape-town/": {
-      "clicks": 24,
-      "impressions": 2517,
-      "position": 7.6503774334525225
+      "clicks": 26,
+      "impressions": 2451,
+      "position": 7.528355773153815
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-albertina/": {
       "clicks": 1,
-      "impressions": 139,
-      "position": 7.517985611510792
+      "impressions": 132,
+      "position": 7.871212121212121
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-bloemfontein/": {
-      "clicks": 55,
-      "impressions": 1805,
-      "position": 8.336842105263159
+      "clicks": 57,
+      "impressions": 1818,
+      "position": 8.25027502750275
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-caledon/": {
       "clicks": 3,
-      "impressions": 598,
-      "position": 6.607023411371237
+      "impressions": 595,
+      "position": 6.472268907563025
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-durban/": {
-      "clicks": 136,
-      "impressions": 5972,
-      "position": 7.575351640991292
+      "clicks": 124,
+      "impressions": 5638,
+      "position": 7.712309329549486
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-east-london/": {
-      "clicks": 70,
-      "impressions": 2768,
-      "position": 5.779985549132948
+      "clicks": 63,
+      "impressions": 2656,
+      "position": 5.693147590361446
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-george/": {
-      "clicks": 29,
-      "impressions": 1739,
-      "position": 6.298447383553767
+      "clicks": 28,
+      "impressions": 1614,
+      "position": 6.462205700123916
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-grahamstown/": {
-      "clicks": 9,
-      "impressions": 906,
-      "position": 9.056291390728477
+      "clicks": 6,
+      "impressions": 1069,
+      "position": 8.675397567820394
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-heidelberg-wc/": {
-      "clicks": 2,
-      "impressions": 273,
-      "position": 6.831501831501831
+      "clicks": 4,
+      "impressions": 279,
+      "position": 6.763440860215054
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-humansdorp/": {
       "clicks": 6,
-      "impressions": 244,
-      "position": 6.229508196721311
+      "impressions": 242,
+      "position": 5.909090909090909
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-idutywa/": {
-      "clicks": 42,
-      "impressions": 2419,
-      "position": 5.8925175692434895
+      "clicks": 44,
+      "impressions": 2382,
+      "position": 5.894206549118388
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-jeffreys-bay/": {
       "clicks": 8,
-      "impressions": 499,
-      "position": 5.354709418837675
+      "impressions": 510,
+      "position": 5.37843137254902
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-johannesburg/": {
-      "clicks": 263,
-      "impressions": 24380,
-      "position": 6.060336341263331
+      "clicks": 260,
+      "impressions": 23662,
+      "position": 6.155608148085538
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-kimberly/": {
-      "clicks": 19,
-      "impressions": 1004,
-      "position": 7.562749003984064
+      "clicks": 21,
+      "impressions": 1001,
+      "position": 7.161838161838162
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-king-williams-town/": {
-      "clicks": 92,
-      "impressions": 2723,
-      "position": 5.632023503488799
+      "clicks": 80,
+      "impressions": 2540,
+      "position": 5.427952755905512
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-knysna/": {
-      "clicks": 18,
-      "impressions": 1329,
-      "position": 8.170052671181338
+      "clicks": 21,
+      "impressions": 1284,
+      "position": 8.105140186915888
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-mthatha/": {
-      "clicks": 171,
-      "impressions": 10186,
-      "position": 5.6017082269782055
+      "clicks": 160,
+      "impressions": 9978,
+      "position": 5.647524554018841
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-peddie/": {
       "clicks": 5,
-      "impressions": 426,
-      "position": 5.068075117370892
+      "impressions": 421,
+      "position": 5.026128266033254
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-phalaborwa/": {
-      "clicks": 1,
-      "impressions": 70,
-      "position": 11.271428571428572
+      "clicks": 0,
+      "impressions": 59,
+      "position": 10.59322033898305
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-plettenberg-bay/": {
-      "clicks": 13,
-      "impressions": 717,
-      "position": 6.631799163179917
+      "clicks": 15,
+      "impressions": 743,
+      "position": 6.503364737550471
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-port-elizabeth/": {
-      "clicks": 60,
-      "impressions": 4041,
-      "position": 6.4073249195743625
+      "clicks": 69,
+      "impressions": 3985,
+      "position": 6.405269761606022
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-pretoria/": {
-      "clicks": 56,
-      "impressions": 4233,
-      "position": 10.269076305220883
+      "clicks": 58,
+      "impressions": 4161,
+      "position": 10.32059601057438
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-queenstown/": {
-      "clicks": 84,
-      "impressions": 4408,
-      "position": 6.00521778584392
+      "clicks": 87,
+      "impressions": 4252,
+      "position": 5.925211665098777
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-riversdale/": {
-      "clicks": 6,
+      "clicks": 7,
       "impressions": 342,
-      "position": 5.5321637426900585
+      "position": 5.637426900584796
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-riviersonderend/": {
       "clicks": 0,
-      "impressions": 335,
-      "position": 7.405970149253731
+      "impressions": 321,
+      "position": 7.149532710280374
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-sedgefield/": {
-      "clicks": 2,
-      "impressions": 201,
-      "position": 5.343283582089552
+      "clicks": 4,
+      "impressions": 190,
+      "position": 5.478947368421053
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-storms-river/": {
-      "clicks": 1,
-      "impressions": 239,
-      "position": 8.539748953974895
+      "clicks": 2,
+      "impressions": 244,
+      "position": 7.565573770491803
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-swellendam/": {
-      "clicks": 7,
-      "impressions": 694,
-      "position": 5.68299711815562
+      "clicks": 10,
+      "impressions": 720,
+      "position": 5.4944444444444445
     },
     "https://greyhound.co.za/bus-tickets/cape-town-to-wilderness/": {
-      "clicks": 5,
-      "impressions": 168,
-      "position": 9.05952380952381
+      "clicks": 3,
+      "impressions": 157,
+      "position": 7.993630573248407
     },
     "https://greyhound.co.za/bus-tickets/cradock-to-johannesburg/": {
-      "clicks": 2,
-      "impressions": 133,
-      "position": 8.86466165413534
+      "clicks": 3,
+      "impressions": 130,
+      "position": 8.938461538461539
     },
     "https://greyhound.co.za/bus-tickets/cradock-to-pretoria/": {
       "clicks": 2,
-      "impressions": 99,
-      "position": 7.484848484848484
+      "impressions": 89,
+      "position": 8.438202247191011
     },
     "https://greyhound.co.za/bus-tickets/durban-to-bloemfontein/": {
-      "clicks": 16,
-      "impressions": 1488,
-      "position": 6.835349462365591
+      "clicks": 18,
+      "impressions": 1444,
+      "position": 6.9051246537396125
     },
     "https://greyhound.co.za/bus-tickets/durban-to-cape-town/": {
-      "clicks": 64,
-      "impressions": 3182,
-      "position": 8.83218101822753
+      "clicks": 61,
+      "impressions": 3085,
+      "position": 9.242139384116694
     },
     "https://greyhound.co.za/bus-tickets/durban-to-east-london/": {
-      "clicks": 22,
-      "impressions": 838,
-      "position": 7.721957040572792
+      "clicks": 20,
+      "impressions": 834,
+      "position": 7.770983213429257
     },
     "https://greyhound.co.za/bus-tickets/durban-to-johannesburg/": {
-      "clicks": 221,
-      "impressions": 15702,
-      "position": 4.9596866641192205
+      "clicks": 225,
+      "impressions": 15379,
+      "position": 4.953768125365759
     },
     "https://greyhound.co.za/bus-tickets/durban-to-mthatha/": {
-      "clicks": 24,
-      "impressions": 1939,
-      "position": 7.055698813821557
+      "clicks": 26,
+      "impressions": 1985,
+      "position": 7.081108312342569
     },
     "https://greyhound.co.za/bus-tickets/durban-to-phalaborwa/": {
-      "clicks": 1,
-      "impressions": 94,
-      "position": 9.48936170212766
+      "clicks": 2,
+      "impressions": 100,
+      "position": 9.59
     },
     "https://greyhound.co.za/bus-tickets/durban-to-port-elizabeth/": {
-      "clicks": 21,
-      "impressions": 1254,
-      "position": 7.832535885167464
+      "clicks": 22,
+      "impressions": 1221,
+      "position": 7.881244881244881
     },
     "https://greyhound.co.za/bus-tickets/durban-to-pretoria/": {
       "clicks": 44,
-      "impressions": 3685,
-      "position": 8.127272727272727
+      "impressions": 3699,
+      "position": 8.16734252500676
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-albertina/": {
       "clicks": 0,
-      "impressions": 32,
-      "position": 21.125
+      "impressions": 33,
+      "position": 20.060606060606062
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-bellville/": {
-      "clicks": 2,
-      "impressions": 378,
-      "position": 9.984126984126984
+      "clicks": 3,
+      "impressions": 401,
+      "position": 9.975062344139651
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-caledon/": {
       "clicks": 3,
-      "impressions": 44,
-      "position": 9.886363636363637
+      "impressions": 45,
+      "position": 9.355555555555556
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-cape-town/": {
-      "clicks": 38,
-      "impressions": 2708,
-      "position": 7.774002954209749
+      "clicks": 39,
+      "impressions": 2753,
+      "position": 7.698510715583001
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-durban/": {
-      "clicks": 27,
-      "impressions": 1164,
-      "position": 6.75085910652921
+      "clicks": 26,
+      "impressions": 1143,
+      "position": 6.741907261592301
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-george/": {
-      "clicks": 5,
-      "impressions": 481,
-      "position": 8.592515592515593
+      "clicks": 7,
+      "impressions": 509,
+      "position": 8.854616895874264
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-johannesburg/": {
-      "clicks": 35,
-      "impressions": 2518,
-      "position": 5.058776806989674
+      "clicks": 34,
+      "impressions": 2520,
+      "position": 4.857539682539683
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-knysna/": {
-      "clicks": 0,
-      "impressions": 178,
-      "position": 4.735955056179775
+      "clicks": 1,
+      "impressions": 175,
+      "position": 4.502857142857143
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-mossel-bay/": {
       "clicks": 0,
-      "impressions": 202,
-      "position": 8.39108910891089
+      "impressions": 188,
+      "position": 8.542553191489361
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-plettenberg-bay/": {
-      "clicks": 2,
-      "impressions": 193,
-      "position": 6.341968911917099
+      "clicks": 1,
+      "impressions": 202,
+      "position": 6.569306930693069
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-port-elizabeth/": {
-      "clicks": 19,
-      "impressions": 1501,
-      "position": 5.519653564290473
+      "clicks": 17,
+      "impressions": 1485,
+      "position": 5.617508417508417
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-pretoria/": {
-      "clicks": 9,
-      "impressions": 544,
-      "position": 6.8088235294117645
+      "clicks": 10,
+      "impressions": 534,
+      "position": 6.891385767790262
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-riversdale/": {
       "clicks": 0,
       "impressions": 54,
-      "position": 12.444444444444445
+      "position": 11.814814814814815
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-riviersonderend/": {
       "clicks": 0,
-      "impressions": 29,
-      "position": 11.620689655172415
+      "impressions": 30,
+      "position": 12.233333333333333
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-somerset-west/": {
       "clicks": 1,
-      "impressions": 75,
-      "position": 8.986666666666666
+      "impressions": 73,
+      "position": 8.027397260273972
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-swellendam/": {
       "clicks": 0,
-      "impressions": 16,
-      "position": 5.0625
+      "impressions": 17,
+      "position": 4.647058823529411
     },
     "https://greyhound.co.za/bus-tickets/east-london-to-wilderness/": {
       "clicks": 0,
-      "impressions": 85,
-      "position": 8.388235294117647
+      "impressions": 86,
+      "position": 8.104651162790699
     },
     "https://greyhound.co.za/bus-tickets/eastern-cape-to-johannesburg/": {
-      "clicks": 25,
-      "impressions": 1645,
-      "position": 9.466261398176291
+      "clicks": 24,
+      "impressions": 1731,
+      "position": 9.482380127094165
     },
     "https://greyhound.co.za/bus-tickets/george-to-johannesburg/": {
-      "clicks": 44,
-      "impressions": 1650,
-      "position": 6.459393939393939
+      "clicks": 53,
+      "impressions": 1745,
+      "position": 6.303151862464183
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-bloemfontein/": {
-      "clicks": 38,
-      "impressions": 3706,
-      "position": 6.607123583378305
+      "clicks": 40,
+      "impressions": 3853,
+      "position": 6.49104593822995
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-butterworth/": {
-      "clicks": 34,
-      "impressions": 1827,
-      "position": 7.268746579091407
+      "clicks": 30,
+      "impressions": 2009,
+      "position": 7.402687904430064
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-cape-town/": {
-      "clicks": 315,
-      "impressions": 18677,
-      "position": 6.595545323124699
+      "clicks": 310,
+      "impressions": 18170,
+      "position": 6.61937259218492
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-cradock/": {
-      "clicks": 14,
-      "impressions": 1291,
-      "position": 9.821068938807127
+      "clicks": 15,
+      "impressions": 1433,
+      "position": 9.18632240055827
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-durban/": {
-      "clicks": 461,
-      "impressions": 36352,
-      "position": 4.248211927816902
+      "clicks": 433,
+      "impressions": 35822,
+      "position": 4.24898107308358
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-east-london/": {
-      "clicks": 52,
-      "impressions": 3210,
-      "position": 5.488473520249221
+      "clicks": 46,
+      "impressions": 3192,
+      "position": 5.556390977443609
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-eastern-cape/": {
-      "clicks": 336,
-      "impressions": 16662,
-      "position": 7.2446284959788745
+      "clicks": 342,
+      "impressions": 16334,
+      "position": 7.184706746663402
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-george/": {
-      "clicks": 47,
-      "impressions": 9777,
-      "position": 5.25692952848522
+      "clicks": 49,
+      "impressions": 9394,
+      "position": 5.476900149031296
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-kimberly/": {
-      "clicks": 41,
-      "impressions": 1922,
-      "position": 7.873569198751301
+      "clicks": 43,
+      "impressions": 1991,
+      "position": 7.664992466097439
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-kokstad/": {
-      "clicks": 17,
-      "impressions": 869,
-      "position": 8.98849252013809
+      "clicks": 19,
+      "impressions": 862,
+      "position": 9.05800464037123
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-matatiele/": {
-      "clicks": 58,
-      "impressions": 3097,
-      "position": 5.195027445915402
+      "clicks": 61,
+      "impressions": 3095,
+      "position": 5.14248788368336
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-mossel-bay/": {
-      "clicks": 24,
-      "impressions": 772,
-      "position": 6.028497409326425
+      "clicks": 23,
+      "impressions": 783,
+      "position": 6.085568326947637
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-mount-ayliff/": {
-      "clicks": 18,
-      "impressions": 891,
-      "position": 5.50280583613917
+      "clicks": 15,
+      "impressions": 837,
+      "position": 5.724014336917563
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-mount-frere/": {
-      "clicks": 41,
-      "impressions": 2080,
-      "position": 4.475480769230769
+      "clicks": 40,
+      "impressions": 2078,
+      "position": 4.410972088546679
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-mthatha/": {
-      "clicks": 88,
-      "impressions": 4795,
-      "position": 5.655683003128258
+      "clicks": 91,
+      "impressions": 4626,
+      "position": 5.691309987029832
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-nelspruit/": {
-      "clicks": 45,
-      "impressions": 2738,
-      "position": 9.24945215485756
+      "clicks": 44,
+      "impressions": 2790,
+      "position": 9.060573476702508
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-phalaborwa/": {
-      "clicks": 12,
-      "impressions": 520,
-      "position": 7.2846153846153845
+      "clicks": 11,
+      "impressions": 539,
+      "position": 7.083487940630798
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-pietermaritzburg/": {
-      "clicks": 179,
-      "impressions": 7927,
-      "position": 4.700517219629116
+      "clicks": 167,
+      "impressions": 7882,
+      "position": 4.825171276325806
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-polokwane/": {
-      "clicks": 39,
-      "impressions": 3872,
-      "position": 6.892561983471074
+      "clicks": 38,
+      "impressions": 3804,
+      "position": 6.825446898002103
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-port-elizabeth/": {
-      "clicks": 95,
-      "impressions": 4925,
-      "position": 6.33238578680203
+      "clicks": 99,
+      "impressions": 4966,
+      "position": 6.282521143777688
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-port-shepstone/": {
-      "clicks": 15,
-      "impressions": 916,
-      "position": 7.591703056768559
+      "clicks": 19,
+      "impressions": 930,
+      "position": 6.754838709677419
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-queenstown/": {
-      "clicks": 79,
-      "impressions": 3463,
-      "position": 5.601790355183367
+      "clicks": 76,
+      "impressions": 3408,
+      "position": 5.691901408450704
     },
     "https://greyhound.co.za/bus-tickets/johannesburg-to-richards-bay/": {
-      "clicks": 34,
-      "impressions": 1246,
-      "position": 8.713483146067416
+      "clicks": 37,
+      "impressions": 1256,
+      "position": 8.495222929936306
     },
     "https://greyhound.co.za/bus-tickets/kimberley-to-cape-town/": {
-      "clicks": 16,
-      "impressions": 618,
-      "position": 6.009708737864078
+      "clicks": 12,
+      "impressions": 584,
+      "position": 5.9743150684931505
     },
     "https://greyhound.co.za/bus-tickets/kimberley-to-johannesburg/": {
-      "clicks": 23,
-      "impressions": 1067,
-      "position": 5.627928772258669
+      "clicks": 18,
+      "impressions": 1091,
+      "position": 5.707607699358387
     },
     "https://greyhound.co.za/bus-tickets/kimberley-to-pretoria/": {
       "clicks": 8,
-      "impressions": 539,
-      "position": 5.189239332096475
+      "impressions": 534,
+      "position": 5.078651685393258
     },
     "https://greyhound.co.za/bus-tickets/king-williams-town-to-cape-town/": {
-      "clicks": 8,
-      "impressions": 990,
-      "position": 7.955555555555556
+      "clicks": 9,
+      "impressions": 962,
+      "position": 7.911642411642411
     },
     "https://greyhound.co.za/bus-tickets/kokstad-to-johannesburg/": {
       "clicks": 5,
-      "impressions": 486,
-      "position": 4.969135802469136
+      "impressions": 488,
+      "position": 4.9016393442622945
     },
     "https://greyhound.co.za/bus-tickets/matatiele-to-johannesburg/": {
-      "clicks": 8,
-      "impressions": 745,
-      "position": 6.220134228187919
+      "clicks": 6,
+      "impressions": 660,
+      "position": 6.442424242424242
     },
     "https://greyhound.co.za/bus-tickets/mossel-bay-to-bloemfontein/": {
-      "clicks": 8,
-      "impressions": 358,
-      "position": 6.329608938547486
+      "clicks": 9,
+      "impressions": 373,
+      "position": 6.343163538873995
     },
     "https://greyhound.co.za/bus-tickets/mossel-bay-to-johannesburg/": {
       "clicks": 35,
-      "impressions": 1198,
-      "position": 5.325542570951586
+      "impressions": 1226,
+      "position": 5.238172920065253
     },
     "https://greyhound.co.za/bus-tickets/mossel-bay-to-pretoria/": {
       "clicks": 8,
-      "impressions": 469,
-      "position": 5.486140724946695
+      "impressions": 475,
+      "position": 5.787368421052632
     },
     "https://greyhound.co.za/bus-tickets/mount-frere-to-johannesburg/": {
-      "clicks": 9,
-      "impressions": 986,
-      "position": 6.723123732251521
+      "clicks": 7,
+      "impressions": 966,
+      "position": 6.729813664596273
     },
     "https://greyhound.co.za/bus-tickets/mthatha-to-cape-town/": {
-      "clicks": 32,
-      "impressions": 3033,
-      "position": 7.114737883283877
+      "clicks": 33,
+      "impressions": 2974,
+      "position": 7.253866845998655
     },
     "https://greyhound.co.za/bus-tickets/mthatha-to-durban/": {
-      "clicks": 14,
-      "impressions": 998,
-      "position": 7.56312625250501
+      "clicks": 21,
+      "impressions": 1022,
+      "position": 7.228962818003914
     },
     "https://greyhound.co.za/bus-tickets/mthatha-to-johannesburg/": {
-      "clicks": 30,
-      "impressions": 2285,
-      "position": 5.659518599562364
+      "clicks": 36,
+      "impressions": 2252,
+      "position": 5.661634103019538
     },
     "https://greyhound.co.za/bus-tickets/mthatha-to-pretoria/": {
-      "clicks": 10,
-      "impressions": 630,
-      "position": 6.26984126984127
+      "clicks": 9,
+      "impressions": 648,
+      "position": 6.452160493827161
     },
     "https://greyhound.co.za/bus-tickets/nelspruit-to-johannesburg/": {
-      "clicks": 15,
-      "impressions": 1369,
-      "position": 6.157048940832724
+      "clicks": 16,
+      "impressions": 1371,
+      "position": 6.191830780452225
     },
     "https://greyhound.co.za/bus-tickets/nothern-cape-to-pretoria/": {
       "clicks": 0,
-      "impressions": 78,
-      "position": 11.756410256410257
+      "impressions": 72,
+      "position": 11.041666666666666
     },
     "https://greyhound.co.za/bus-tickets/phalaborwa-to-cape-town/": {
       "clicks": 0,
-      "impressions": 31,
-      "position": 5
+      "impressions": 35,
+      "position": 4.828571428571429
     },
     "https://greyhound.co.za/bus-tickets/phalaborwa-to-durban/": {
       "clicks": 0,
-      "impressions": 74,
-      "position": 6.864864864864865
+      "impressions": 81,
+      "position": 6.703703703703703
     },
     "https://greyhound.co.za/bus-tickets/phalaborwa-to-johannesburg/": {
       "clicks": 6,
-      "impressions": 316,
-      "position": 4.4335443037974684
+      "impressions": 292,
+      "position": 4.345890410958904
     },
     "https://greyhound.co.za/bus-tickets/pietermaritzburg-to-cape-town/": {
-      "clicks": 15,
-      "impressions": 739,
-      "position": 10.070365358592692
+      "clicks": 17,
+      "impressions": 766,
+      "position": 9.859007832898172
     },
     "https://greyhound.co.za/bus-tickets/pietermaritzburg-to-johannesburg/": {
-      "clicks": 47,
-      "impressions": 3123,
-      "position": 5.909382004482869
+      "clicks": 46,
+      "impressions": 3078,
+      "position": 5.862897985705003
     },
     "https://greyhound.co.za/bus-tickets/polokwane-to-johannesburg/": {
       "clicks": 28,
-      "impressions": 2574,
-      "position": 5.463092463092463
+      "impressions": 2524,
+      "position": 5.463153724247227
     },
     "https://greyhound.co.za/bus-tickets/polokwane-to-pretoria/": {
-      "clicks": 17,
-      "impressions": 1487,
-      "position": 5.5635507733692
+      "clicks": 20,
+      "impressions": 1430,
+      "position": 5.71958041958042
     },
     "https://greyhound.co.za/bus-tickets/port-elizabeth-to-bloemfontein/": {
-      "clicks": 19,
-      "impressions": 812,
-      "position": 6.320197044334975
+      "clicks": 18,
+      "impressions": 846,
+      "position": 6.171394799054373
     },
     "https://greyhound.co.za/bus-tickets/port-elizabeth-to-cape-town/": {
       "clicks": 24,
-      "impressions": 1938,
-      "position": 7.506707946336429
+      "impressions": 1953,
+      "position": 7.369687660010241
     },
     "https://greyhound.co.za/bus-tickets/port-elizabeth-to-durban/": {
-      "clicks": 35,
-      "impressions": 1934,
-      "position": 6.46277145811789
+      "clicks": 32,
+      "impressions": 1887,
+      "position": 6.537360890302066
     },
     "https://greyhound.co.za/bus-tickets/port-elizabeth-to-johannesburg/": {
-      "clicks": 73,
-      "impressions": 4546,
-      "position": 4.800923889133304
+      "clicks": 70,
+      "impressions": 4525,
+      "position": 4.82121546961326
     },
     "https://greyhound.co.za/bus-tickets/port-elizabeth-to-pretoria/": {
-      "clicks": 10,
-      "impressions": 1625,
-      "position": 7.0830769230769235
+      "clicks": 14,
+      "impressions": 1680,
+      "position": 6.877380952380952
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-bloemfontein/": {
-      "clicks": 32,
-      "impressions": 2176,
-      "position": 6.435661764705882
+      "clicks": 29,
+      "impressions": 2189,
+      "position": 6.389675650982183
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-cape-town/": {
       "clicks": 60,
-      "impressions": 179424,
-      "position": 1.128628277153558
+      "impressions": 185499,
+      "position": 1.1040706418902528
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-cradock/": {
       "clicks": 4,
-      "impressions": 152,
-      "position": 10.657894736842104
+      "impressions": 144,
+      "position": 11.006944444444445
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-durban/": {
-      "clicks": 178,
-      "impressions": 11280,
-      "position": 5.835815602836879
+      "clicks": 174,
+      "impressions": 11307,
+      "position": 5.832139382683294
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-east-london/": {
       "clicks": 14,
-      "impressions": 674,
-      "position": 8.194362017804155
+      "impressions": 681,
+      "position": 8.25697503671072
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-kimberley/": {
-      "clicks": 8,
-      "impressions": 873,
-      "position": 5
+      "clicks": 11,
+      "impressions": 832,
+      "position": 5.224759615384615
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-mossel-bay/": {
-      "clicks": 11,
-      "impressions": 390,
-      "position": 6.17948717948718
+      "clicks": 10,
+      "impressions": 397,
+      "position": 6.413098236775818
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-mthatha/": {
-      "clicks": 42,
-      "impressions": 3239,
-      "position": 6.796542142636616
+      "clicks": 37,
+      "impressions": 3258,
+      "position": 6.849294045426642
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-northern-cape/": {
-      "clicks": 9,
-      "impressions": 2099,
-      "position": 10.417341591233921
+      "clicks": 10,
+      "impressions": 2070,
+      "position": 10.201449275362318
     },
     "https://greyhound.co.za/bus-tickets/pretoria-to-port-elizabeth/": {
-      "clicks": 11,
-      "impressions": 1097,
-      "position": 7.061987237921604
+      "clicks": 15,
+      "impressions": 1238,
+      "position": 6.702746365105008
     },
     "https://greyhound.co.za/bus-tickets/queenstown-to-cape-town/": {
-      "clicks": 11,
-      "impressions": 1018,
-      "position": 6.954813359528488
+      "clicks": 14,
+      "impressions": 982,
+      "position": 7.155804480651732
     },
     "https://greyhound.co.za/bus-tickets/queenstown-to-johannesburg/": {
-      "clicks": 13,
-      "impressions": 1113,
-      "position": 5.898472596585804
+      "clicks": 14,
+      "impressions": 1140,
+      "position": 5.780701754385965
     },
     "https://greyhound.co.za/bus-tickets/richards-bay-to-johannesburg/": {
       "clicks": 24,
-      "impressions": 1091,
-      "position": 6.3886342804766265
+      "impressions": 1131,
+      "position": 6.504862953138815
     },
     "https://greyhound.co.za/bus-tickets/vereeniging-to-durban/": {
-      "clicks": 23,
-      "impressions": 1504,
-      "position": 6.662898936170213
+      "clicks": 20,
+      "impressions": 1475,
+      "position": 6.658305084745763
     },
     "https://greyhound.co.za/cancel-reservation/": {
-      "clicks": 136,
-      "impressions": 3190,
-      "position": 5.624137931034483
+      "clicks": 120,
+      "impressions": 3144,
+      "position": 5.700063613231552
     },
     "https://greyhound.co.za/capitec-pay-customers-get-5-off-every-trip/": {
-      "clicks": 18,
-      "impressions": 4487,
-      "position": 6.825273010920437
+      "clicks": 12,
+      "impressions": 2438,
+      "position": 7.314191960623462
     },
     "https://greyhound.co.za/charters/": {
       "clicks": 16,
-      "impressions": 1764,
-      "position": 9.616780045351474
+      "impressions": 1501,
+      "position": 9.77348434377082
     },
     "https://greyhound.co.za/contact-us/": {
-      "clicks": 224,
-      "impressions": 13048,
-      "position": 2.109518700183936
+      "clicks": 221,
+      "impressions": 12359,
+      "position": 2.0891657901124687
     },
     "https://greyhound.co.za/contact/": {
       "clicks": 0,
@@ -1996,43 +1986,43 @@
     },
     "https://greyhound.co.za/get-onboard/": {
       "clicks": 7,
-      "impressions": 1032,
-      "position": 15.255813953488373
+      "impressions": 1019,
+      "position": 15.13738959764475
     },
     "https://greyhound.co.za/greyhound-grows-fleet-with-volvo-irizar-i6s-coaches/": {
-      "clicks": 3,
-      "impressions": 335,
-      "position": 9.397014925373135
+      "clicks": 2,
+      "impressions": 330,
+      "position": 8.624242424242425
     },
     "https://greyhound.co.za/greyhound-launches-durban-to-east-london-route/": {
-      "clicks": 0,
+      "clicks": 1,
       "impressions": 168,
-      "position": 12.714285714285714
+      "position": 12.773809523809524
     },
     "https://greyhound.co.za/greyhound-makes-a-hockey-stop/": {
       "clicks": 0,
       "impressions": 2,
-      "position": 32.5
+      "position": 11
     },
     "https://greyhound.co.za/greyhound-south-africa-launches-mobile-app-for-seamless-travel-bookings/": {
       "clicks": 0,
-      "impressions": 872,
-      "position": 11.386467889908257
+      "impressions": 1076,
+      "position": 11.016728624535316
     },
     "https://greyhound.co.za/greyhound-south-africa-relaunches-cape-town-to-east-london-route/": {
-      "clicks": 7,
-      "impressions": 605,
-      "position": 10.753719008264463
+      "clicks": 5,
+      "impressions": 630,
+      "position": 10.376190476190477
     },
     "https://greyhound.co.za/inter-city-bus-company-greyhound-is-back/": {
-      "clicks": 2,
-      "impressions": 250,
-      "position": 12.244
+      "clicks": 3,
+      "impressions": 246,
+      "position": 10.272357723577235
     },
     "https://greyhound.co.za/introducing-the-new-greyhound-luxury-single-decker-coaches/": {
       "clicks": 3,
-      "impressions": 318,
-      "position": 11.534591194968554
+      "impressions": 309,
+      "position": 11.042071197411003
     },
     "https://greyhound.co.za/maintenance/": {
       "clicks": 0,
@@ -2040,19 +2030,19 @@
       "position": 6
     },
     "https://greyhound.co.za/premium-double-decker/": {
-      "clicks": 229,
-      "impressions": 6200,
-      "position": 8.456290322580646
+      "clicks": 228,
+      "impressions": 6032,
+      "position": 7.946618037135279
     },
     "https://greyhound.co.za/press-media/": {
       "clicks": 0,
-      "impressions": 471,
-      "position": 12.581740976645435
+      "impressions": 439,
+      "position": 12.23234624145786
     },
     "https://greyhound.co.za/privacy-policy/": {
       "clicks": 0,
-      "impressions": 87,
-      "position": 11.367816091954023
+      "impressions": 68,
+      "position": 8.911764705882353
     },
     "https://greyhound.co.za/product-category/uncategorised/": {
       "clicks": 0,
@@ -2061,88 +2051,88 @@
     },
     "https://greyhound.co.za/provinces/eastern-cape/": {
       "clicks": 0,
-      "impressions": 112,
-      "position": 11.017857142857142
+      "impressions": 113,
+      "position": 10.557522123893806
     },
     "https://greyhound.co.za/provinces/free-state/": {
       "clicks": 0,
       "impressions": 15,
-      "position": 11.133333333333333
+      "position": 7.933333333333334
     },
     "https://greyhound.co.za/provinces/gauteng/": {
       "clicks": 0,
       "impressions": 57,
-      "position": 19.94736842105263
+      "position": 18.350877192982455
     },
     "https://greyhound.co.za/provinces/kwazulu-natal/": {
       "clicks": 0,
-      "impressions": 272,
-      "position": 11.507352941176471
+      "impressions": 301,
+      "position": 10.996677740863788
     },
     "https://greyhound.co.za/provinces/limpopo/": {
       "clicks": 1,
-      "impressions": 51,
-      "position": 8.117647058823529
+      "impressions": 54,
+      "position": 7.7592592592592595
     },
     "https://greyhound.co.za/provinces/mpumalanga/": {
       "clicks": 1,
-      "impressions": 226,
-      "position": 8.314159292035399
+      "impressions": 222,
+      "position": 8.247747747747749
     },
     "https://greyhound.co.za/provinces/northern-cape/": {
       "clicks": 0,
       "impressions": 27,
-      "position": 17.185185185185187
+      "position": 20.333333333333332
     },
     "https://greyhound.co.za/provinces/western-cape/": {
       "clicks": 0,
-      "impressions": 114,
-      "position": 18.56140350877193
+      "impressions": 96,
+      "position": 19.71875
     },
     "https://greyhound.co.za/route-sitemap/": {
-      "clicks": 20,
-      "impressions": 2760,
-      "position": 9.21231884057971
+      "clicks": 22,
+      "impressions": 2720,
+      "position": 9.177573529411765
     },
     "https://greyhound.co.za/routes/": {
-      "clicks": 198,
-      "impressions": 28524,
-      "position": 5.578670593184687
+      "clicks": 199,
+      "impressions": 27878,
+      "position": 5.560585407848483
     },
     "https://greyhound.co.za/shop/": {
-      "clicks": 1,
-      "impressions": 89,
-      "position": 19.471910112359552
+      "clicks": 2,
+      "impressions": 87,
+      "position": 18.54022988505747
     },
     "https://greyhound.co.za/single-decker/": {
-      "clicks": 12,
-      "impressions": 3156,
-      "position": 8.04847908745247
+      "clicks": 13,
+      "impressions": 2543,
+      "position": 8.632324026740072
     },
     "https://greyhound.co.za/student-registration/": {
       "clicks": 0,
-      "impressions": 4,
-      "position": 2.5
+      "impressions": 3,
+      "position": 3
     },
     "https://greyhound.co.za/ticket-details/": {
       "clicks": 69,
-      "impressions": 10310,
-      "position": 3.142870999030068
+      "impressions": 9728,
+      "position": 2.9793379934210527
     },
     "https://greyhound.co.za/travel-terms-conditions/": {
-      "clicks": 101,
-      "impressions": 6611,
-      "position": 6.282105581606413
+      "clicks": 96,
+      "impressions": 6544,
+      "position": 6.2718520782396086
     },
     "https://greyhound.co.za/wp-admin/*": {
       "clicks": 8,
-      "impressions": 115,
-      "position": 5.695652173913044
+      "impressions": 111,
+      "position": 5.657657657657658
     },
     "https://greyhound.co.za/wp-content/uploads/2022/06/Greyhound-Terms-and-Conditions-1.pdf": {
-      "clicks": 8,
-      "impressions": 1118,
-      "position": 6.76654740608229
+      "clicks": 5,
+      "impressions": 1050,
+      "position": 6.769523809523809
     }
   },
   "source_status": {

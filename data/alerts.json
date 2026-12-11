@@ -500,9 +500,11 @@
     "link": "https://search.google.com/search-console/performance/search-analytics?resource_id=https%3A%2F%2Fnfc.co.za%2F",
     "occurrences": 17,
     "pct_change": -23.4,
+    "resolved_at": "2026-12-08",
+    "resolved_reason": "back inside threshold",
     "severity": "warning",
     "signal": "ctr_divergence",
-    "status": "open",
+    "status": "resolved",
     "summary": "CTR down 23% while impressions ran +16.0% and clicks -11.2%"
   },
   {
