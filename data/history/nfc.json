@@ -2604,6 +2604,20 @@
         "impressions": 5091,
         "position": 11.540561775682576
       }
+    },
+    "2026-12-09": {
+      "ga4": {
+        "conversions": 31.0,
+        "llm_sessions": 13,
+        "revenue": 0.0,
+        "sessions": 215
+      },
+      "gsc": {
+        "clicks": 155,
+        "ctr": 0.032157676348547715,
+        "impressions": 4820,
+        "position": 12.151244813278009
+      }
     }
   },
   "state": {
@@ -2612,21 +2626,21 @@
         "form_factor": "PHONE",
         "metrics": {
           "CLS": {
-            "good_pct": 53.8,
+            "good_pct": 53.9,
             "p75": 0.65,
             "poor_pct": 45.9,
             "rating": "poor"
           },
           "INP": {
-            "good_pct": 56.3,
-            "p75": 287.0,
-            "poor_pct": 9.6,
+            "good_pct": 54.4,
+            "p75": 297.0,
+            "poor_pct": 10.4,
             "rating": "needs_improvement"
           },
           "LCP": {
-            "good_pct": 71.4,
-            "p75": 2673.0,
-            "poor_pct": 11.0,
+            "good_pct": 70.6,
+            "p75": 2710.0,
+            "poor_pct": 11.8,
             "rating": "needs_improvement"
           }
         },
@@ -2642,15 +2656,15 @@
             "rating": "good"
           },
           "INP": {
-            "good_pct": 61.5,
-            "p75": 258.0,
-            "poor_pct": 6.4,
+            "good_pct": 56.3,
+            "p75": 278.0,
+            "poor_pct": 8.0,
             "rating": "needs_improvement"
           },
           "LCP": {
-            "good_pct": 87.7,
-            "p75": 1674.0,
-            "poor_pct": 5.2,
+            "good_pct": 87.4,
+            "p75": 1695.0,
+            "poor_pct": 5.3,
             "rating": "good"
           }
         },
@@ -2660,21 +2674,21 @@
         "form_factor": "PHONE",
         "metrics": {
           "CLS": {
-            "good_pct": 86.5,
+            "good_pct": 85.3,
             "p75": 0.0,
             "poor_pct": 1.6,
             "rating": "good"
           },
           "INP": {
-            "good_pct": 67.5,
-            "p75": 227.0,
-            "poor_pct": 7.9,
+            "good_pct": 60.7,
+            "p75": 255.0,
+            "poor_pct": 7.5,
             "rating": "needs_improvement"
           },
           "LCP": {
-            "good_pct": 82.0,
-            "p75": 2081.0,
-            "poor_pct": 6.8,
+            "good_pct": 80.9,
+            "p75": 2171.0,
+            "poor_pct": 7.4,
             "rating": "good"
           }
         },
@@ -2684,37 +2698,37 @@
         "form_factor": "PHONE",
         "metrics": {
           "CLS": {
-            "good_pct": 91.4,
+            "good_pct": 91.1,
             "p75": 0.0,
-            "poor_pct": 6.4,
+            "poor_pct": 6.7,
             "rating": "good"
           },
           "INP": {
-            "good_pct": 62.3,
-            "p75": 268.0,
-            "poor_pct": 8.2,
+            "good_pct": 58.8,
+            "p75": 285.0,
+            "poor_pct": 9.3,
             "rating": "needs_improvement"
           },
           "LCP": {
             "good_pct": 83.3,
-            "p75": 1978.0,
-            "poor_pct": 7.1,
+            "p75": 1989.0,
+            "poor_pct": 7.0,
             "rating": "good"
           }
         },
         "ok": true
       }
     },
-    "last_cwv_run": "2026-12-02",
+    "last_cwv_run": "2026-12-09",
     "last_indexed_rate": 100.0,
     "streak_dates": {
-      "core_web_vitals": "2026-12-08",
-      "ctr_divergence": "2026-12-08",
-      "indexation_priority": "2026-12-08",
-      "indexation_rate": "2026-12-08",
+      "core_web_vitals": "2026-12-09",
+      "ctr_divergence": "2026-12-09",
+      "indexation_priority": "2026-12-09",
+      "indexation_rate": "2026-12-09",
       "llm_referrals": "2026-10-06",
-      "organic_clicks": "2026-12-08",
-      "organic_impressions": "2026-12-08"
+      "organic_clicks": "2026-12-09",
+      "organic_impressions": "2026-12-09"
     },
     "streaks": {
       "core_web_vitals": 0,
@@ -2726,5 +2740,5 @@
       "organic_impressions": 0
     }
   },
-  "updated_at": "2026-12-11T21:43:08.599805+00:00"
+  "updated_at": "2026-12-12T20:25:30.814365+00:00"
 }
