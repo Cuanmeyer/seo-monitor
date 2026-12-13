@@ -610,9 +610,31 @@
     "link": null,
     "occurrences": 1,
     "pct_change": null,
+    "resolved_at": "2026-12-10",
+    "resolved_reason": "back inside threshold",
     "severity": "warning",
     "signal": "core_web_vitals",
-    "status": "open",
+    "status": "resolved",
     "summary": "Core Web Vitals regressed on 1 template metric(s)"
+  },
+  {
+    "as_of": "2026-12-10",
+    "baseline_value": 0,
+    "client": "greyhound",
+    "client_name": "Greyhound",
+    "current_value": -21.1,
+    "detail": [
+      "Average position moved -0.32 over the same window"
+    ],
+    "detected_at": "2026-12-13T19:43:14+00:00",
+    "hint": "Impressions expanded without clicks following, which usually means new exposure on lower-relevance queries rather than a genuine gain.",
+    "last_seen": "2026-12-13T19:43:14+00:00",
+    "link": "https://search.google.com/search-console/performance/search-analytics?resource_id=https%3A%2F%2Fgreyhound.co.za%2F",
+    "occurrences": 1,
+    "pct_change": -21.1,
+    "severity": "warning",
+    "signal": "ctr_divergence",
+    "status": "open",
+    "summary": "CTR down 21% while impressions ran +34.6% and clicks +6.2%"
   }
 ]
