@@ -1,26 +1,26 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "baseline_scale": 4.0,
   "cwv": {
     "fleet": {
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 98.9,
+          "good_pct": 99.1,
           "p75": 0.0,
-          "poor_pct": 0.5,
+          "poor_pct": 0.4,
           "rating": "good"
         },
         "INP": {
-          "good_pct": 50.9,
-          "p75": 385.0,
-          "poor_pct": 18.4,
+          "good_pct": 57.3,
+          "p75": 326.0,
+          "poor_pct": 14.0,
           "rating": "needs_improvement"
         },
         "LCP": {
-          "good_pct": 27.7,
-          "p75": 5832.0,
-          "poor_pct": 50.2,
+          "good_pct": 32.3,
+          "p75": 5420.0,
+          "poor_pct": 43.1,
           "rating": "poor"
         }
       },
@@ -30,22 +30,22 @@
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 57.8,
-          "p75": 0.27,
-          "poor_pct": 32.5,
+          "good_pct": 60.5,
+          "p75": 0.28,
+          "poor_pct": 30.6,
           "rating": "poor"
         },
         "INP": {
-          "good_pct": 67.8,
-          "p75": 231.0,
-          "poor_pct": 7.2,
+          "good_pct": 72.6,
+          "p75": 212.0,
+          "poor_pct": 5.1,
           "rating": "needs_improvement"
         },
         "LCP": {
-          "good_pct": 46.3,
-          "p75": 4065.0,
-          "poor_pct": 26.2,
-          "rating": "poor"
+          "good_pct": 51.6,
+          "p75": 3803.0,
+          "poor_pct": 21.6,
+          "rating": "needs_improvement"
         }
       },
       "ok": true
@@ -54,21 +54,21 @@
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 93.1,
+          "good_pct": 92.9,
           "p75": 0.0,
-          "poor_pct": 3.1,
+          "poor_pct": 3.3,
           "rating": "good"
         },
         "INP": {
-          "good_pct": 58.1,
-          "p75": 309.0,
-          "poor_pct": 13.6,
+          "good_pct": 64.2,
+          "p75": 266.0,
+          "poor_pct": 10.1,
           "rating": "needs_improvement"
         },
         "LCP": {
-          "good_pct": 41.7,
-          "p75": 4826.0,
-          "poor_pct": 34.8,
+          "good_pct": 48.1,
+          "p75": 4322.0,
+          "poor_pct": 28.7,
           "rating": "poor"
         }
       },
@@ -82,7 +82,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://www.britz.co.za/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-18T09:43:53Z",
+      "last_crawl": "2026-12-19T06:30:17Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://www.britz.co.za/",
@@ -182,7 +182,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://www.britz.co.za/self-driving-travel-info/zimbabwe/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-13T04:13:42Z",
+      "last_crawl": "2026-12-16T03:43:06Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://www.britz.co.za/self-driving-travel-info/zimbabwe/",
@@ -190,194 +190,194 @@
     }
   },
   "llm_by_source": {
-    "chatgpt.com": 337,
+    "chatgpt.com": 326,
     "gemini.google.com": 13
   },
   "pages_baseline": {
     "https://www.britz.co.za/": {
-      "clicks": 801,
-      "impressions": 29868,
-      "position": 8.709957144770323
+      "clicks": 808,
+      "impressions": 28410,
+      "position": 8.736782822949666
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-cape-town/": {
       "clicks": 14,
-      "impressions": 931,
-      "position": 15.200859291084855
+      "impressions": 909,
+      "position": 15.247524752475247
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-durban-airport/": {
-      "clicks": 8,
-      "impressions": 496,
-      "position": 19.862903225806452
+      "clicks": 7,
+      "impressions": 446,
+      "position": 20.80493273542601
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-east-london-airport/": {
       "clicks": 3,
-      "impressions": 64,
-      "position": 36.453125
+      "impressions": 61,
+      "position": 37.295081967213115
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-gaborone-airport/": {
       "clicks": 4,
-      "impressions": 259,
-      "position": 27.42084942084942
+      "impressions": 237,
+      "position": 27.936708860759495
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-george-airport/": {
-      "clicks": 7,
-      "impressions": 123,
-      "position": 20.682926829268293
+      "clicks": 6,
+      "impressions": 119,
+      "position": 20.49579831932773
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-johannesburg/": {
       "clicks": 20,
-      "impressions": 1841,
-      "position": 9.940249864204237
+      "impressions": 1802,
+      "position": 9.789678135405106
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-kasane-botswana/": {
-      "clicks": 12,
-      "impressions": 626,
-      "position": 16.905750798722046
+      "clicks": 13,
+      "impressions": 592,
+      "position": 17.33783783783784
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-maputo-vilanculous/": {
-      "clicks": 21,
-      "impressions": 703,
-      "position": 13.499288762446657
+      "clicks": 22,
+      "impressions": 645,
+      "position": 13.894573643410853
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-maun-botswana/": {
-      "clicks": 34,
-      "impressions": 1336,
-      "position": 16.843562874251496
+      "clicks": 33,
+      "impressions": 1281,
+      "position": 16.595628415300546
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-nelspruit-airport/": {
       "clicks": 7,
-      "impressions": 162,
-      "position": 24.09259259259259
+      "impressions": 157,
+      "position": 23.203821656050955
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-port-elizabeth-airport/": {
       "clicks": 7,
-      "impressions": 177,
-      "position": 25.10734463276836
+      "impressions": 178,
+      "position": 23.93820224719101
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-swakopmund-airport/": {
       "clicks": 0,
-      "impressions": 25,
-      "position": 11.92
+      "impressions": 22,
+      "position": 12.636363636363637
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-vic-falls-airport/": {
-      "clicks": 7,
-      "impressions": 112,
-      "position": 39.535714285714285
+      "clicks": 6,
+      "impressions": 102,
+      "position": 40.911764705882355
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-walvis-bay-airport/": {
       "clicks": 8,
-      "impressions": 574,
-      "position": 16.803135888501743
+      "impressions": 525,
+      "position": 17.323809523809523
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-windhoek-airport/": {
       "clicks": 32,
-      "impressions": 1346,
-      "position": 10.015601783060921
+      "impressions": 1326,
+      "position": 10.202111613876319
     },
     "https://www.britz.co.za/4x4-vehicle-rental/": {
-      "clicks": 25,
-      "impressions": 5865,
-      "position": 19.10690537084399
+      "clicks": 27,
+      "impressions": 5640,
+      "position": 19.018617021276597
     },
     "https://www.britz.co.za/4x4-vehicle-rental/suzuki-jimny-unequipped/": {
       "clicks": 5,
-      "impressions": 216,
-      "position": 30.162037037037038
+      "impressions": 208,
+      "position": 30.125
     },
     "https://www.britz.co.za/4x4-vehicle-rental/suzuki-jimny/": {
-      "clicks": 101,
-      "impressions": 2909,
-      "position": 10.470264695771743
+      "clicks": 104,
+      "impressions": 2857,
+      "position": 10.189359467973398
     },
     "https://www.britz.co.za/4x4-vehicle-rental/toyota-double-cab-unequipped/": {
-      "clicks": 16,
-      "impressions": 453,
-      "position": 15.812362030905078
+      "clicks": 17,
+      "impressions": 446,
+      "position": 15.426008968609866
     },
     "https://www.britz.co.za/4x4-vehicle-rental/toyota-double-cab/": {
       "clicks": 5,
-      "impressions": 556,
-      "position": 17.865107913669064
+      "impressions": 524,
+      "position": 17.549618320610687
     },
     "https://www.britz.co.za/4x4-vehicle-rental/toyota-fortuner-suv/": {
       "clicks": 36,
-      "impressions": 1240,
-      "position": 10.973387096774193
+      "impressions": 1245,
+      "position": 10.80562248995984
     },
     "https://www.britz.co.za/4x4-vehicle-rental/toyota-land-cruiser/": {
-      "clicks": 24,
-      "impressions": 538,
-      "position": 11.405204460966543
+      "clicks": 25,
+      "impressions": 530,
+      "position": 11.08867924528302
     },
     "https://www.britz.co.za/4x4-vehicle-rental/toyota-navi/": {
-      "clicks": 36,
-      "impressions": 1118,
-      "position": 13.79964221824687
+      "clicks": 35,
+      "impressions": 1110,
+      "position": 13.367567567567567
     },
     "https://www.britz.co.za/4x4-vehicle-rental/toyota-single-cab-unequipped/": {
       "clicks": 3,
-      "impressions": 51,
-      "position": 25.92156862745098
+      "impressions": 49,
+      "position": 26.79591836734694
     },
     "https://www.britz.co.za/4x4-vehicle-rental/toyota-single-cab/": {
       "clicks": 22,
-      "impressions": 1010,
-      "position": 14.396039603960396
+      "impressions": 973,
+      "position": 14.251798561151078
     },
     "https://www.britz.co.za/branches/": {
-      "clicks": 16,
-      "impressions": 1907,
-      "position": 8.02884111169376
+      "clicks": 14,
+      "impressions": 1833,
+      "position": 7.98417894162575
     },
     "https://www.britz.co.za/contact/": {
       "clicks": 5,
-      "impressions": 1058,
-      "position": 11.694706994328923
+      "impressions": 1076,
+      "position": 11.87267657992565
     },
     "https://www.britz.co.za/enquire/": {
       "clicks": 0,
-      "impressions": 151,
-      "position": 20.05298013245033
+      "impressions": 135,
+      "position": 20.992592592592594
     },
     "https://www.britz.co.za/faqs/": {
       "clicks": 12,
-      "impressions": 1048,
-      "position": 13.59732824427481
+      "impressions": 1013,
+      "position": 13.06416584402764
     },
     "https://www.britz.co.za/locations/": {
       "clicks": 0,
-      "impressions": 124,
-      "position": 17.18548387096774
+      "impressions": 125,
+      "position": 17.112
     },
     "https://www.britz.co.za/privacy-policy/": {
       "clicks": 0,
-      "impressions": 5,
-      "position": 54.6
+      "impressions": 8,
+      "position": 49.625
     },
     "https://www.britz.co.za/province/branches/": {
       "clicks": 0,
-      "impressions": 48,
-      "position": 25.979166666666668
+      "impressions": 50,
+      "position": 26.38
     },
     "https://www.britz.co.za/province/pick-up-points/": {
       "clicks": 1,
-      "impressions": 5,
-      "position": 5
+      "impressions": 6,
+      "position": 4.666666666666666
     },
     "https://www.britz.co.za/search-results/": {
       "clicks": 0,
-      "impressions": 88,
-      "position": 23.681818181818183
+      "impressions": 80,
+      "position": 21.9625
     },
     "https://www.britz.co.za/self-driving-travel-info/": {
       "clicks": 0,
-      "impressions": 658,
-      "position": 14.474164133738602
+      "impressions": 594,
+      "position": 14.861952861952862
     },
     "https://www.britz.co.za/self-driving-travel-info/botswana/": {
       "clicks": 6,
-      "impressions": 2469,
-      "position": 22.5803969218307
+      "impressions": 2372,
+      "position": 22.49283305227656
     },
     "https://www.britz.co.za/self-driving-travel-info/botswana/okavango-delta/": {
       "clicks": 0,
@@ -386,8 +386,8 @@
     },
     "https://www.britz.co.za/self-driving-travel-info/eswatini/": {
       "clicks": 2,
-      "impressions": 233,
-      "position": 14.429184549356224
+      "impressions": 201,
+      "position": 15.606965174129353
     },
     "https://www.britz.co.za/self-driving-travel-info/eswatini/mbabane/": {
       "clicks": 0,
@@ -395,129 +395,124 @@
       "position": 15.25
     },
     "https://www.britz.co.za/self-driving-travel-info/kruger-national-park/": {
-      "clicks": 5,
-      "impressions": 243,
-      "position": 19.938271604938272
+      "clicks": 4,
+      "impressions": 235,
+      "position": 20.251063829787235
     },
     "https://www.britz.co.za/self-driving-travel-info/lesotho/": {
       "clicks": 0,
-      "impressions": 35,
-      "position": 10.457142857142857
+      "impressions": 37,
+      "position": 9.945945945945946
     },
     "https://www.britz.co.za/self-driving-travel-info/lesotho/maseru/": {
       "clicks": 0,
-      "impressions": 83,
-      "position": 11.168674698795181
+      "impressions": 85,
+      "position": 12.294117647058824
     },
     "https://www.britz.co.za/self-driving-travel-info/lesotho/sani-pass/": {
       "clicks": 9,
-      "impressions": 247,
-      "position": 7.506072874493927
+      "impressions": 244,
+      "position": 7.508196721311475
     },
     "https://www.britz.co.za/self-driving-travel-info/mozambique/": {
       "clicks": 3,
-      "impressions": 888,
-      "position": 21.618243243243242
+      "impressions": 775,
+      "position": 22.811612903225807
     },
     "https://www.britz.co.za/self-driving-travel-info/mozambique/maputo/": {
       "clicks": 2,
-      "impressions": 110,
-      "position": 14.49090909090909
+      "impressions": 96,
+      "position": 15.645833333333334
     },
     "https://www.britz.co.za/self-driving-travel-info/mozambique/ponta-do-ouro/": {
       "clicks": 3,
-      "impressions": 197,
-      "position": 6.659898477157361
+      "impressions": 189,
+      "position": 6.761904761904762
     },
     "https://www.britz.co.za/self-driving-travel-info/mozambique/vilanculos/": {
       "clicks": 2,
-      "impressions": 65,
-      "position": 9.246153846153845
+      "impressions": 68,
+      "position": 9.102941176470589
     },
     "https://www.britz.co.za/self-driving-travel-info/namibia/": {
-      "clicks": 37,
-      "impressions": 5111,
-      "position": 10.98219526511446
+      "clicks": 39,
+      "impressions": 4862,
+      "position": 11.078157136980666
     },
     "https://www.britz.co.za/self-driving-travel-info/namibia/sossusvlei/": {
       "clicks": 0,
-      "impressions": 53,
-      "position": 9.867924528301886
+      "impressions": 54,
+      "position": 9.703703703703704
     },
     "https://www.britz.co.za/self-driving-travel-info/namibia/swakopmund/": {
-      "clicks": 2,
-      "impressions": 64,
-      "position": 7.9375
+      "clicks": 3,
+      "impressions": 63,
+      "position": 7.238095238095238
     },
     "https://www.britz.co.za/self-driving-travel-info/namibia/walvis-bay/": {
       "clicks": 2,
-      "impressions": 78,
-      "position": 10.14102564102564
+      "impressions": 69,
+      "position": 10.492753623188406
     },
     "https://www.britz.co.za/self-driving-travel-info/namibia/windhoek/": {
-      "clicks": 2,
-      "impressions": 264,
-      "position": 6.556818181818182
+      "clicks": 1,
+      "impressions": 251,
+      "position": 6.717131474103586
     },
     "https://www.britz.co.za/self-driving-travel-info/south-africa/": {
       "clicks": 1,
-      "impressions": 972,
-      "position": 20.16872427983539
+      "impressions": 987,
+      "position": 20.193515704154002
     },
     "https://www.britz.co.za/self-driving-travel-info/south-africa/cape-winelands/": {
       "clicks": 0,
-      "impressions": 36,
-      "position": 26.916666666666668
+      "impressions": 37,
+      "position": 26.486486486486488
     },
     "https://www.britz.co.za/self-driving-travel-info/south-africa/drakensberg/": {
       "clicks": 0,
-      "impressions": 109,
-      "position": 11.1651376146789
+      "impressions": 117,
+      "position": 10.794871794871796
     },
     "https://www.britz.co.za/self-driving-travel-info/south-africa/garden-route/": {
       "clicks": 0,
-      "impressions": 94,
-      "position": 11.382978723404255
+      "impressions": 91,
+      "position": 11.384615384615385
     },
     "https://www.britz.co.za/self-driving-travel-info/south-africa/panorama-route/": {
       "clicks": 1,
-      "impressions": 77,
-      "position": 9.272727272727273
+      "impressions": 79,
+      "position": 9.240506329113924
     },
     "https://www.britz.co.za/self-driving-travel-info/south-africa/wild-coast/": {
       "clicks": 1,
-      "impressions": 118,
-      "position": 8.754237288135593
+      "impressions": 127,
+      "position": 8.677165354330707
     },
     "https://www.britz.co.za/self-driving-travel-info/zimbabwe/": {
       "clicks": 16,
-      "impressions": 2306,
-      "position": 11.26626192541197
+      "impressions": 2050,
+      "position": 11.54048780487805
     },
     "https://www.britz.co.za/self-driving-travel-info/zimbabwe/bulawayo/": {
       "clicks": 1,
-      "impressions": 53,
-      "position": 9.11320754716981
+      "impressions": 54,
+      "position": 9.055555555555555
     },
     "https://www.britz.co.za/self-driving-travel-info/zimbabwe/victoria-falls/": {
-      "clicks": 1,
-      "impressions": 56,
-      "position": 19.553571428571427
-    },
-    "https://www.britz.co.za/vehicle/toyota-single-cab": {
       "clicks": 0,
-      "impressions": 1,
-      "position": 1
+      "impressions": 50,
+      "position": 16.66
     },
     "https://www.britz.co.za/waiver-options/": {
-      "clicks": 2,
-      "impressions": 111,
-      "position": 23.2972972972973
+      "clicks": 4,
+      "impressions": 117,
+      "position": 21.495726495726494
     },
     "https://www.britz.co.za/wp-content/uploads/2026/08/Maui_Britz-Terms-and-Conditions-26082026.pdf": {
-      "clicks": 11,
-      "impressions": 174,
-      "position": 5.885057471264368
+      "clicks": 10,
+      "impressions": 170,
+      "position": 6.158823529411765
     },
     "https://www.britz.co.za/wp-content/uploads/2026/08/Maui_Britz-Terms-and-Conditions-26082026.pdf#page=11": {
       "clicks": 0,
@@ -547,64 +542,64 @@
   },
   "pages_current": {
     "https://www.britz.co.za/": {
-      "clicks": 202,
-      "impressions": 6156,
-      "position": 8.291585445094217
+      "clicks": 186,
+      "impressions": 6089,
+      "position": 7.977828871735917
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-cape-town/": {
       "clicks": 1,
       "impressions": 161,
-      "position": 15.273291925465838
+      "position": 14.130434782608695
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-durban-airport/": {
       "clicks": 2,
-      "impressions": 120,
-      "position": 15.108333333333333
+      "impressions": 117,
+      "position": 15.205128205128204
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-east-london-airport/": {
       "clicks": 0,
-      "impressions": 11,
-      "position": 20.545454545454547
+      "impressions": 10,
+      "position": 10
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-gaborone-airport/": {
-      "clicks": 5,
+      "clicks": 4,
       "impressions": 68,
-      "position": 18.63235294117647
+      "position": 19.014705882352942
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-george-airport/": {
       "clicks": 3,
-      "impressions": 38,
-      "position": 23.236842105263158
+      "impressions": 35,
+      "position": 22.057142857142857
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-johannesburg/": {
       "clicks": 2,
-      "impressions": 397,
-      "position": 9.634760705289672
+      "impressions": 368,
+      "position": 9.478260869565217
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-kasane-botswana/": {
-      "clicks": 3,
-      "impressions": 165,
-      "position": 11.896969696969697
+      "clicks": 2,
+      "impressions": 158,
+      "position": 10.582278481012658
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-maputo-vilanculous/": {
-      "clicks": 5,
-      "impressions": 167,
-      "position": 13.023952095808383
+      "clicks": 4,
+      "impressions": 170,
+      "position": 12.047058823529412
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-maun-botswana/": {
-      "clicks": 7,
-      "impressions": 358,
-      "position": 14.494413407821229
+      "clicks": 8,
+      "impressions": 348,
+      "position": 13.916666666666666
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-nelspruit-airport/": {
       "clicks": 3,
-      "impressions": 34,
-      "position": 9.823529411764707
+      "impressions": 30,
+      "position": 6.4
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-port-elizabeth-airport/": {
-      "clicks": 2,
-      "impressions": 32,
-      "position": 8.59375
+      "clicks": 3,
+      "impressions": 29,
+      "position": 6.310344827586207
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-swakopmund-airport/": {
       "clicks": 0,
@@ -613,58 +608,58 @@
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-vic-falls-airport/": {
       "clicks": 1,
-      "impressions": 20,
-      "position": 27.45
+      "impressions": 21,
+      "position": 20.80952380952381
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-walvis-bay-airport/": {
       "clicks": 2,
-      "impressions": 110,
-      "position": 15.463636363636363
+      "impressions": 111,
+      "position": 14.621621621621621
     },
     "https://www.britz.co.za/4x4-rental-pick-up-locations-windhoek-airport/": {
       "clicks": 14,
-      "impressions": 272,
-      "position": 11.316176470588236
+      "impressions": 255,
+      "position": 9.64313725490196
     },
     "https://www.britz.co.za/4x4-vehicle-rental/": {
-      "clicks": 12,
-      "impressions": 1172,
-      "position": 17.265358361774744
+      "clicks": 10,
+      "impressions": 1141,
+      "position": 16.765118317265557
     },
     "https://www.britz.co.za/4x4-vehicle-rental/suzuki-jimny-unequipped/": {
       "clicks": 0,
-      "impressions": 38,
-      "position": 16.078947368421055
+      "impressions": 31,
+      "position": 13
     },
     "https://www.britz.co.za/4x4-vehicle-rental/suzuki-jimny/": {
-      "clicks": 23,
-      "impressions": 605,
-      "position": 8.583471074380165
+      "clicks": 21,
+      "impressions": 587,
+      "position": 7.952299829642249
     },
     "https://www.britz.co.za/4x4-vehicle-rental/toyota-double-cab-unequipped/": {
       "clicks": 4,
-      "impressions": 70,
-      "position": 9.8
+      "impressions": 63,
+      "position": 10.396825396825397
     },
     "https://www.britz.co.za/4x4-vehicle-rental/toyota-double-cab/": {
       "clicks": 2,
-      "impressions": 100,
-      "position": 10.3
+      "impressions": 110,
+      "position": 9.663636363636364
     },
     "https://www.britz.co.za/4x4-vehicle-rental/toyota-fortuner-suv/": {
-      "clicks": 9,
-      "impressions": 324,
-      "position": 6.08641975308642
+      "clicks": 12,
+      "impressions": 353,
+      "position": 5.589235127478753
     },
     "https://www.britz.co.za/4x4-vehicle-rental/toyota-land-cruiser/": {
-      "clicks": 5,
-      "impressions": 97,
-      "position": 9.22680412371134
+      "clicks": 3,
+      "impressions": 90,
+      "position": 8.922222222222222
     },
     "https://www.britz.co.za/4x4-vehicle-rental/toyota-navi/": {
-      "clicks": 9,
-      "impressions": 307,
-      "position": 29.478827361563518
+      "clicks": 10,
+      "impressions": 286,
+      "position": 30.646853146853147
     },
     "https://www.britz.co.za/4x4-vehicle-rental/toyota-single-cab-unequipped/": {
       "clicks": 1,
@@ -672,202 +667,196 @@
       "position": 36.91304347826087
     },
     "https://www.britz.co.za/4x4-vehicle-rental/toyota-single-cab/": {
-      "clicks": 7,
+      "clicks": 6,
       "impressions": 220,
-      "position": 10.181818181818182
+      "position": 10.177272727272728
     },
     "https://www.britz.co.za/branches/": {
       "clicks": 2,
-      "impressions": 380,
-      "position": 10.042105263157895
+      "impressions": 357,
+      "position": 9.677871148459383
     },
     "https://www.britz.co.za/contact/": {
       "clicks": 0,
-      "impressions": 244,
-      "position": 14.647540983606557
+      "impressions": 227,
+      "position": 12.167400881057269
     },
     "https://www.britz.co.za/enquire/": {
       "clicks": 1,
-      "impressions": 29,
-      "position": 14.517241379310345
+      "impressions": 25,
+      "position": 10.88
     },
     "https://www.britz.co.za/faqs/": {
-      "clicks": 7,
-      "impressions": 226,
-      "position": 11.712389380530974
+      "clicks": 6,
+      "impressions": 221,
+      "position": 11.529411764705882
     },
     "https://www.britz.co.za/locations/": {
       "clicks": 0,
-      "impressions": 25,
-      "position": 11.84
-    },
-    "https://www.britz.co.za/privacy-policy/": {
-      "clicks": 0,
-      "impressions": 3,
-      "position": 41.333333333333336
+      "impressions": 23,
+      "position": 9.565217391304348
     },
     "https://www.britz.co.za/province/branches/": {
       "clicks": 0,
-      "impressions": 19,
-      "position": 14.473684210526315
-    },
-    "https://www.britz.co.za/province/pick-up-points/": {
-      "clicks": 0,
-      "impressions": 1,
-      "position": 3
+      "impressions": 16,
+      "position": 11.75
     },
     "https://www.britz.co.za/search-results/": {
       "clicks": 0,
-      "impressions": 18,
-      "position": 8.833333333333332
+      "impressions": 19,
+      "position": 9
     },
     "https://www.britz.co.za/self-driving-travel-info/": {
       "clicks": 0,
-      "impressions": 115,
-      "position": 15.608695652173912
+      "impressions": 104,
+      "position": 15.548076923076923
     },
     "https://www.britz.co.za/self-driving-travel-info/botswana/": {
       "clicks": 0,
-      "impressions": 479,
-      "position": 23.465553235908143
+      "impressions": 470,
+      "position": 24.2531914893617
     },
     "https://www.britz.co.za/self-driving-travel-info/botswana/okavango-delta/": {
       "clicks": 0,
-      "impressions": 16,
-      "position": 18.5
+      "impressions": 18,
+      "position": 16.833333333333336
     },
     "https://www.britz.co.za/self-driving-travel-info/eswatini/": {
       "clicks": 0,
-      "impressions": 28,
-      "position": 17.392857142857142
+      "impressions": 30,
+      "position": 16.8
     },
     "https://www.britz.co.za/self-driving-travel-info/eswatini/mbabane/": {
       "clicks": 0,
-      "impressions": 6,
-      "position": 8.166666666666668
+      "impressions": 9,
+      "position": 9.333333333333334
     },
     "https://www.britz.co.za/self-driving-travel-info/kruger-national-park/": {
       "clicks": 3,
-      "impressions": 28,
-      "position": 21.392857142857142
+      "impressions": 25,
+      "position": 21.76
     },
     "https://www.britz.co.za/self-driving-travel-info/lesotho/": {
       "clicks": 0,
-      "impressions": 10,
-      "position": 5.8
+      "impressions": 8,
+      "position": 7
     },
     "https://www.britz.co.za/self-driving-travel-info/lesotho/maseru/": {
       "clicks": 0,
-      "impressions": 24,
-      "position": 15.041666666666666
+      "impressions": 22,
+      "position": 10.818181818181818
     },
     "https://www.britz.co.za/self-driving-travel-info/lesotho/sani-pass/": {
-      "clicks": 2,
-      "impressions": 47,
-      "position": 7.702127659574468
+      "clicks": 3,
+      "impressions": 52,
+      "position": 7.596153846153846
     },
     "https://www.britz.co.za/self-driving-travel-info/mozambique/": {
       "clicks": 0,
-      "impressions": 152,
-      "position": 24.342105263157894
+      "impressions": 151,
+      "position": 23.71523178807947
     },
     "https://www.britz.co.za/self-driving-travel-info/mozambique/maputo/": {
       "clicks": 0,
-      "impressions": 19,
-      "position": 16.05263157894737
+      "impressions": 20,
+      "position": 15.6
     },
     "https://www.britz.co.za/self-driving-travel-info/mozambique/ponta-do-ouro/": {
       "clicks": 1,
-      "impressions": 69,
-      "position": 8.26086956521739
+      "impressions": 72,
+      "position": 8.027777777777779
     },
     "https://www.britz.co.za/self-driving-travel-info/mozambique/vilanculos/": {
-      "clicks": 1,
-      "impressions": 33,
-      "position": 7.878787878787879
+      "clicks": 2,
+      "impressions": 37,
+      "position": 7.216216216216216
     },
     "https://www.britz.co.za/self-driving-travel-info/namibia/": {
-      "clicks": 11,
-      "impressions": 1003,
-      "position": 11.688933200398804
+      "clicks": 8,
+      "impressions": 948,
+      "position": 11.379746835443038
     },
     "https://www.britz.co.za/self-driving-travel-info/namibia/sossusvlei/": {
       "clicks": 0,
       "impressions": 13,
-      "position": 5.538461538461538
+      "position": 6.153846153846154
     },
     "https://www.britz.co.za/self-driving-travel-info/namibia/swakopmund/": {
-      "clicks": 1,
-      "impressions": 19,
-      "position": 9.947368421052632
+      "clicks": 0,
+      "impressions": 18,
+      "position": 10.61111111111111
     },
     "https://www.britz.co.za/self-driving-travel-info/namibia/walvis-bay/": {
       "clicks": 0,
-      "impressions": 12,
-      "position": 7.416666666666667
+      "impressions": 11,
+      "position": 7.818181818181818
     },
     "https://www.britz.co.za/self-driving-travel-info/namibia/windhoek/": {
       "clicks": 0,
-      "impressions": 48,
-      "position": 6.229166666666667
+      "impressions": 54,
+      "position": 6.111111111111111
     },
     "https://www.britz.co.za/self-driving-travel-info/south-africa/": {
       "clicks": 0,
-      "impressions": 265,
-      "position": 18.332075471698115
+      "impressions": 240,
+      "position": 21.045833333333334
     },
     "https://www.britz.co.za/self-driving-travel-info/south-africa/cape-winelands/": {
       "clicks": 0,
-      "impressions": 3,
-      "position": 6.333333333333333
+      "impressions": 2,
+      "position": 4
     },
     "https://www.britz.co.za/self-driving-travel-info/south-africa/drakensberg/": {
       "clicks": 1,
-      "impressions": 41,
-      "position": 7.487804878048781
+      "impressions": 32,
+      "position": 7.90625
     },
     "https://www.britz.co.za/self-driving-travel-info/south-africa/garden-route/": {
       "clicks": 0,
-      "impressions": 5,
-      "position": 2.6
+      "impressions": 7,
+      "position": 4.142857142857142
     },
     "https://www.britz.co.za/self-driving-travel-info/south-africa/panorama-route/": {
       "clicks": 0,
-      "impressions": 27,
-      "position": 7.185185185185185
+      "impressions": 30,
+      "position": 6.766666666666667
     },
     "https://www.britz.co.za/self-driving-travel-info/south-africa/wild-coast/": {
       "clicks": 0,
-      "impressions": 30,
-      "position": 8.433333333333334
+      "impressions": 25,
+      "position": 9.04
     },
     "https://www.britz.co.za/self-driving-travel-info/zimbabwe/": {
-      "clicks": 2,
-      "impressions": 419,
-      "position": 10.680190930787589
+      "clicks": 3,
+      "impressions": 423,
+      "position": 10.90307328605201
     },
     "https://www.britz.co.za/self-driving-travel-info/zimbabwe/bulawayo/": {
       "clicks": 0,
-      "impressions": 4,
-      "position": 8.75
+      "impressions": 3,
+      "position": 9.666666666666666
     },
     "https://www.britz.co.za/self-driving-travel-info/zimbabwe/victoria-falls/": {
       "clicks": 0,
-      "impressions": 12,
-      "position": 9.666666666666666
+      "impressions": 13,
+      "position": 9
     },
     "https://www.britz.co.za/waiver-options/": {
-      "clicks": 5,
-      "impressions": 42,
-      "position": 16.214285714285715
+      "clicks": 3,
+      "impressions": 37,
+      "position": 18.405405405405407
     },
     "https://www.britz.co.za/wp-content/uploads/2026/08/Maui_Britz-Terms-and-Conditions-26082026.pdf": {
       "clicks": 0,
-      "impressions": 40,
-      "position": 8.575
+      "impressions": 36,
+      "position": 7.388888888888889
     }
   },
   "source_status": {
+    "crux": {
+      "ok": true,
+      "targets": 3
+    },
     "ga4": {
       "days_pulled": 43,
       "ok": true

@@ -640,7 +640,7 @@
     "summary": "CTR down 20% while impressions ran +33.7% and clicks +6.9%"
   },
   {
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "baseline_value": 0,
     "client": "travelstar",
     "client_name": "Travelstar Motorhomes",
@@ -651,13 +651,33 @@
     ],
     "detected_at": "2026-12-14T22:00:54+00:00",
     "hint": "Indexation changed in the same run. Check coverage before looking anywhere else.",
-    "last_seen": "2026-12-18T11:00:26+00:00",
+    "last_seen": "2026-12-19T10:31:53+00:00",
     "link": "https://search.google.com/search-console/index?resource_id=https%3A%2F%2Ftravelstar.co.za%2F",
-    "occurrences": 5,
+    "occurrences": 6,
     "pct_change": null,
     "severity": "critical",
     "signal": "indexation_priority",
     "status": "open",
     "summary": "2 priority URL(s) not indexed as expected"
+  },
+  {
+    "as_of": "2026-12-16",
+    "baseline_value": 0,
+    "client": "m5armour",
+    "client_name": "M5 Armour",
+    "current_value": 1,
+    "detail": [
+      "listing INP: good -> needs improvement (p75 205.0)"
+    ],
+    "detected_at": "2026-12-19T10:35:01+00:00",
+    "hint": "CrUX is a 28-day trailing window, so the underlying change started earlier than today.",
+    "last_seen": "2026-12-19T10:35:01+00:00",
+    "link": null,
+    "occurrences": 1,
+    "pct_change": null,
+    "severity": "warning",
+    "signal": "core_web_vitals",
+    "status": "open",
+    "summary": "Core Web Vitals regressed on 1 template metric(s)"
   }
 ]

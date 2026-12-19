@@ -1,26 +1,26 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "baseline_scale": 4.0,
   "cwv": {
     "fleet": {
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 99.8,
-          "p75": 0.0,
+          "good_pct": 99.9,
+          "p75": 0.01,
           "poor_pct": 0.1,
           "rating": "good"
         },
         "INP": {
-          "good_pct": 69.9,
-          "p75": 215.0,
-          "poor_pct": 2.1,
+          "good_pct": 69.6,
+          "p75": 218.0,
+          "poor_pct": 2.6,
           "rating": "needs_improvement"
         },
         "LCP": {
-          "good_pct": 50.2,
-          "p75": 3110.0,
-          "poor_pct": 11.8,
+          "good_pct": 57.1,
+          "p75": 2977.0,
+          "poor_pct": 11.2,
           "rating": "needs_improvement"
         }
       },
@@ -30,21 +30,21 @@
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 40.8,
-          "p75": 0.29,
-          "poor_pct": 45.1,
+          "good_pct": 42.4,
+          "p75": 0.32,
+          "poor_pct": 46.6,
           "rating": "poor"
         },
         "INP": {
-          "good_pct": 56.2,
-          "p75": 322.0,
-          "poor_pct": 13.5,
+          "good_pct": 60.0,
+          "p75": 290.0,
+          "poor_pct": 10.9,
           "rating": "needs_improvement"
         },
         "LCP": {
-          "good_pct": 18.0,
-          "p75": 6353.0,
-          "poor_pct": 65.8,
+          "good_pct": 21.5,
+          "p75": 5915.0,
+          "poor_pct": 58.4,
           "rating": "poor"
         }
       },
@@ -54,21 +54,21 @@
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 65.3,
-          "p75": 0.25,
-          "poor_pct": 26.2,
+          "good_pct": 68.9,
+          "p75": 0.24,
+          "poor_pct": 24.6,
           "rating": "needs_improvement"
         },
         "INP": {
-          "good_pct": 64.9,
-          "p75": 257.0,
-          "poor_pct": 9.2,
+          "good_pct": 68.0,
+          "p75": 236.0,
+          "poor_pct": 7.3,
           "rating": "needs_improvement"
         },
         "LCP": {
-          "good_pct": 21.3,
-          "p75": 5473.0,
-          "poor_pct": 51.1,
+          "good_pct": 26.0,
+          "p75": 5056.0,
+          "poor_pct": 42.9,
           "rating": "poor"
         }
       },
@@ -82,7 +82,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://sanivanrental.co.za/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-17T17:50:28Z",
+      "last_crawl": "2026-12-19T03:42:17Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://sanivanrental.co.za/",
@@ -142,7 +142,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://sanivanrental.co.za/our-vehicles/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-18T09:04:47Z",
+      "last_crawl": "2026-12-19T10:31:49Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://sanivanrental.co.za/our-vehicles/",
@@ -160,23 +160,23 @@
     }
   },
   "llm_by_source": {
-    "chatgpt.com": 41
+    "chatgpt.com": 40
   },
   "pages_baseline": {
     "https://sanivanrental.co.za/": {
       "clicks": 102,
-      "impressions": 11012,
-      "position": 9.839992735197965
+      "impressions": 10901,
+      "position": 10.016145307769929
     },
     "https://sanivanrental.co.za/4x4-hire/": {
       "clicks": 3,
-      "impressions": 38,
-      "position": 5.526315789473684
+      "impressions": 44,
+      "position": 5.340909090909091
     },
     "https://sanivanrental.co.za/4x4-vehicle-hire/": {
-      "clicks": 9,
-      "impressions": 773,
-      "position": 19.679172056921086
+      "clicks": 8,
+      "impressions": 752,
+      "position": 19.75
     },
     "https://sanivanrental.co.za/?gad_source=1&gad_campaignid=16569993049&gbraid=0AAAAACl2SPZotbV8Ii96-qTqawEsB7QwM&gclid=EAIaIQobChMI_6H9r625mAMVhYpQBh0zdxWtEAAYASAAEgJImvD_BwE": {
       "clicks": 0,
@@ -185,38 +185,38 @@
     },
     "https://sanivanrental.co.za/about-sani-van-rental/": {
       "clicks": 0,
-      "impressions": 363,
-      "position": 10.402203856749312
+      "impressions": 347,
+      "position": 10.6657060518732
     },
     "https://sanivanrental.co.za/bakkie-hire/": {
       "clicks": 0,
-      "impressions": 33,
-      "position": 11.545454545454545
+      "impressions": 31,
+      "position": 11.838709677419354
     },
     "https://sanivanrental.co.za/branches/": {
-      "clicks": 9,
-      "impressions": 1640,
-      "position": 6.360975609756098
+      "clicks": 8,
+      "impressions": 1667,
+      "position": 6.568686262747451
     },
     "https://sanivanrental.co.za/contact/": {
       "clicks": 9,
-      "impressions": 2654,
-      "position": 6.503767897513188
+      "impressions": 2651,
+      "position": 6.686533383628819
     },
     "https://sanivanrental.co.za/cross-border-form/": {
       "clicks": 1,
-      "impressions": 111,
-      "position": 11.414414414414415
+      "impressions": 110,
+      "position": 11.336363636363636
     },
     "https://sanivanrental.co.za/cross-border-vehicle-rental/": {
       "clicks": 0,
       "impressions": 15,
-      "position": 5.933333333333334
+      "position": 6.6
     },
     "https://sanivanrental.co.za/double-cab-bakkie-hire/": {
       "clicks": 4,
-      "impressions": 174,
-      "position": 7.195402298850575
+      "impressions": 180,
+      "position": 7.227777777777778
     },
     "https://sanivanrental.co.za/double-cab-hire/": {
       "clicks": 0,
@@ -225,78 +225,78 @@
     },
     "https://sanivanrental.co.za/east-london/": {
       "clicks": 1,
-      "impressions": 118,
-      "position": 7.432203389830509
+      "impressions": 111,
+      "position": 7.378378378378378
     },
     "https://sanivanrental.co.za/frequently-asked-questions/": {
       "clicks": 0,
-      "impressions": 168,
-      "position": 6.214285714285714
+      "impressions": 160,
+      "position": 6.2625
     },
     "https://sanivanrental.co.za/johannesburg/": {
       "clicks": 1,
-      "impressions": 124,
-      "position": 6.07258064516129
+      "impressions": 118,
+      "position": 6.110169491525424
     },
     "https://sanivanrental.co.za/long-term-commercial-vehicle-rental/": {
       "clicks": 0,
-      "impressions": 15,
-      "position": 8.8
+      "impressions": 18,
+      "position": 9.055555555555555
     },
     "https://sanivanrental.co.za/monthly-rentals/": {
       "clicks": 7,
-      "impressions": 996,
-      "position": 6.375502008032129
+      "impressions": 995,
+      "position": 6.420100502512563
     },
     "https://sanivanrental.co.za/our-vehicles/": {
-      "clicks": 14,
-      "impressions": 2513,
-      "position": 9.263430163151611
+      "clicks": 15,
+      "impressions": 2535,
+      "position": 9.273767258382643
     },
     "https://sanivanrental.co.za/our-vehicles/fiat-doblo-lwb/": {
-      "clicks": 1,
-      "impressions": 74,
-      "position": 5.472972972972973
+      "clicks": 2,
+      "impressions": 77,
+      "position": 5.259740259740259
     },
     "https://sanivanrental.co.za/our-vehicles/gwm-steed-diesel-or-similar/": {
       "clicks": 0,
-      "impressions": 46,
-      "position": 8.804347826086957
+      "impressions": 47,
+      "position": 8.936170212765958
     },
     "https://sanivanrental.co.za/our-vehicles/isuzu-d-max-single-cab-4x4-or-similar/": {
       "clicks": 4,
       "impressions": 95,
-      "position": 8.410526315789474
+      "position": 9.147368421052631
     },
     "https://sanivanrental.co.za/our-vehicles/mahindra-pikup-double-cab-4x4/": {
       "clicks": 5,
-      "impressions": 177,
-      "position": 7.875706214689266
+      "impressions": 174,
+      "position": 8.097701149425287
     },
     "https://sanivanrental.co.za/our-vehicles/mahindra-pikup-single-cab-4x2-plain/": {
       "clicks": 0,
-      "impressions": 21,
-      "position": 7
+      "impressions": 22,
+      "position": 6.7727272727272725
     },
     "https://sanivanrental.co.za/our-vehicles/mahindra-pikup-single-cab-4x4/": {
       "clicks": 1,
-      "impressions": 39,
-      "position": 3.717948717948718
+      "impressions": 38,
+      "position": 3.526315789473684
     },
     "https://sanivanrental.co.za/our-vehicles/toyota-hilux-double-cab-a-t-4x4-or-similar/": {
       "clicks": 0,
-      "impressions": 81,
-      "position": 22.469135802469136
+      "impressions": 82,
+      "position": 22.20731707317073
     },
     "https://sanivanrental.co.za/our-vehicles/toyota-hilux-double-cab-m-t-4x4-or-similar/": {
       "clicks": 0,
-      "impressions": 171,
-      "position": 18.64327485380117
+      "impressions": 176,
+      "position": 17.926136363636363
     },
     "https://sanivanrental.co.za/our-vehicles/toyota-hilux-single-cab-vvti/": {
       "clicks": 2,
-      "impressions": 180,
-      "position": 13.755555555555556
+      "impressions": 174,
+      "position": 14.224137931034482
     },
     "https://sanivanrental.co.za/pinetown/": {
       "clicks": 0,
@@ -310,140 +310,140 @@
     },
     "https://sanivanrental.co.za/request-a-quote/": {
       "clicks": 0,
-      "impressions": 178,
-      "position": 13.117977528089888
+      "impressions": 185,
+      "position": 12.518918918918919
     },
     "https://sanivanrental.co.za/search-results/": {
       "clicks": 0,
-      "impressions": 129,
-      "position": 8.992248062015504
+      "impressions": 132,
+      "position": 9.43939393939394
     },
     "https://sanivanrental.co.za/single-cab-bakkie-hire/": {
       "clicks": 0,
-      "impressions": 83,
-      "position": 6.9879518072289155
+      "impressions": 80,
+      "position": 7.0625
     },
     "https://sanivanrental.co.za/toyota-hilux-hire-johannesburg/": {
       "clicks": 3,
       "impressions": 197,
-      "position": 9.48730964467005
+      "position": 9.751269035532994
     },
     "https://sanivanrental.co.za/toyota-hilux-hire/": {
       "clicks": 10,
-      "impressions": 301,
-      "position": 6.255813953488372
+      "impressions": 294,
+      "position": 6.299319727891157
     },
     "https://sanivanrental.co.za/wp-content/uploads/2025/10/SANI-Van-Rental-Standard-Ts-Cs-02_10_2025.pdf": {
       "clicks": 5,
-      "impressions": 552,
-      "position": 6.983695652173913
+      "impressions": 547,
+      "position": 7.043875685557587
     }
   },
   "pages_current": {
     "https://sanivanrental.co.za/": {
-      "clicks": 18,
-      "impressions": 2560,
-      "position": 9.95
+      "clicks": 16,
+      "impressions": 2413,
+      "position": 9.379610443431414
     },
     "https://sanivanrental.co.za/4x4-hire/": {
       "clicks": 0,
-      "impressions": 14,
-      "position": 5.428571428571429
+      "impressions": 9,
+      "position": 6.777777777777778
     },
     "https://sanivanrental.co.za/4x4-vehicle-hire/": {
       "clicks": 5,
-      "impressions": 237,
-      "position": 14.29957805907173
+      "impressions": 248,
+      "position": 14.205645161290322
     },
     "https://sanivanrental.co.za/about-sani-van-rental/": {
       "clicks": 0,
       "impressions": 58,
-      "position": 9.672413793103448
+      "position": 9.379310344827585
     },
     "https://sanivanrental.co.za/bakkie-hire/": {
       "clicks": 0,
-      "impressions": 13,
-      "position": 8.846153846153847
+      "impressions": 15,
+      "position": 12.266666666666667
     },
     "https://sanivanrental.co.za/branches/": {
       "clicks": 1,
-      "impressions": 390,
-      "position": 9.005128205128205
+      "impressions": 359,
+      "position": 8.562674094707521
     },
     "https://sanivanrental.co.za/contact/": {
-      "clicks": 1,
-      "impressions": 738,
-      "position": 7.670731707317073
+      "clicks": 2,
+      "impressions": 678,
+      "position": 7.002949852507375
     },
     "https://sanivanrental.co.za/cross-border-form/": {
       "clicks": 2,
-      "impressions": 30,
-      "position": 8.566666666666666
+      "impressions": 25,
+      "position": 9
     },
     "https://sanivanrental.co.za/cross-border-vehicle-rental/": {
       "clicks": 1,
       "impressions": 5,
-      "position": 3.6
+      "position": 3
     },
     "https://sanivanrental.co.za/double-cab-bakkie-hire/": {
       "clicks": 1,
-      "impressions": 28,
-      "position": 8.107142857142858
+      "impressions": 22,
+      "position": 8.40909090909091
     },
     "https://sanivanrental.co.za/east-london/": {
       "clicks": 1,
-      "impressions": 241,
-      "position": 7.796680497925311
+      "impressions": 269,
+      "position": 7.691449814126394
     },
     "https://sanivanrental.co.za/frequently-asked-questions/": {
       "clicks": 0,
-      "impressions": 21,
-      "position": 6
+      "impressions": 16,
+      "position": 6.1875
     },
     "https://sanivanrental.co.za/johannesburg/": {
       "clicks": 0,
-      "impressions": 9,
-      "position": 5.666666666666667
+      "impressions": 13,
+      "position": 5.153846153846154
     },
     "https://sanivanrental.co.za/long-term-commercial-vehicle-rental/": {
       "clicks": 0,
-      "impressions": 7,
-      "position": 9
+      "impressions": 4,
+      "position": 7.5
     },
     "https://sanivanrental.co.za/monthly-rentals/": {
-      "clicks": 1,
-      "impressions": 203,
-      "position": 6.773399014778325
+      "clicks": 2,
+      "impressions": 204,
+      "position": 6.598039215686274
     },
     "https://sanivanrental.co.za/our-vehicles/": {
-      "clicks": 3,
-      "impressions": 582,
-      "position": 7.737113402061856
+      "clicks": 2,
+      "impressions": 551,
+      "position": 7.4773139745916515
     },
     "https://sanivanrental.co.za/our-vehicles/fiat-doblo-lwb/": {
-      "clicks": 1,
-      "impressions": 14,
-      "position": 3.142857142857143
+      "clicks": 0,
+      "impressions": 12,
+      "position": 4.25
     },
     "https://sanivanrental.co.za/our-vehicles/gwm-steed-diesel-or-similar/": {
       "clicks": 0,
-      "impressions": 7,
-      "position": 6.142857142857143
+      "impressions": 5,
+      "position": 6
     },
     "https://sanivanrental.co.za/our-vehicles/isuzu-d-max-single-cab-4x4-or-similar/": {
       "clicks": 0,
       "impressions": 22,
-      "position": 9.227272727272727
+      "position": 6.2272727272727275
     },
     "https://sanivanrental.co.za/our-vehicles/mahindra-pikup-double-cab-4x4/": {
       "clicks": 1,
-      "impressions": 33,
-      "position": 6.424242424242424
+      "impressions": 30,
+      "position": 6.066666666666666
     },
     "https://sanivanrental.co.za/our-vehicles/mahindra-pikup-single-cab-4x2-plain/": {
       "clicks": 0,
-      "impressions": 7,
-      "position": 5.285714285714286
+      "impressions": 6,
+      "position": 5.833333333333333
     },
     "https://sanivanrental.co.za/our-vehicles/mahindra-pikup-single-cab-4x4/": {
       "clicks": 0,
@@ -452,18 +452,18 @@
     },
     "https://sanivanrental.co.za/our-vehicles/toyota-hilux-double-cab-a-t-4x4-or-similar/": {
       "clicks": 1,
-      "impressions": 32,
-      "position": 5.375
+      "impressions": 30,
+      "position": 5.333333333333333
     },
     "https://sanivanrental.co.za/our-vehicles/toyota-hilux-double-cab-m-t-4x4-or-similar/": {
       "clicks": 0,
-      "impressions": 35,
-      "position": 13.028571428571428
+      "impressions": 28,
+      "position": 14.321428571428571
     },
     "https://sanivanrental.co.za/our-vehicles/toyota-hilux-single-cab-vvti/": {
       "clicks": 0,
-      "impressions": 29,
-      "position": 6.896551724137931
+      "impressions": 26,
+      "position": 5.615384615384615
     },
     "https://sanivanrental.co.za/pinetown/": {
       "clicks": 0,
@@ -472,36 +472,40 @@
     },
     "https://sanivanrental.co.za/request-a-quote/": {
       "clicks": 0,
-      "impressions": 48,
-      "position": 7.145833333333333
+      "impressions": 38,
+      "position": 6.2105263157894735
     },
     "https://sanivanrental.co.za/search-results/": {
       "clicks": 0,
-      "impressions": 29,
-      "position": 8.344827586206897
+      "impressions": 34,
+      "position": 6.647058823529412
     },
     "https://sanivanrental.co.za/single-cab-bakkie-hire/": {
       "clicks": 0,
-      "impressions": 18,
-      "position": 7.388888888888889
+      "impressions": 19,
+      "position": 7.421052631578948
     },
     "https://sanivanrental.co.za/toyota-hilux-hire-johannesburg/": {
       "clicks": 0,
-      "impressions": 41,
-      "position": 9.707317073170731
+      "impressions": 43,
+      "position": 6.348837209302325
     },
     "https://sanivanrental.co.za/toyota-hilux-hire/": {
-      "clicks": 1,
-      "impressions": 108,
-      "position": 7.37037037037037
+      "clicks": 3,
+      "impressions": 117,
+      "position": 7.452991452991453
     },
     "https://sanivanrental.co.za/wp-content/uploads/2025/10/SANI-Van-Rental-Standard-Ts-Cs-02_10_2025.pdf": {
       "clicks": 0,
-      "impressions": 159,
-      "position": 7.062893081761007
+      "impressions": 160,
+      "position": 6.95
     }
   },
   "source_status": {
+    "crux": {
+      "ok": true,
+      "targets": 3
+    },
     "ga4": {
       "days_pulled": 43,
       "ok": true
