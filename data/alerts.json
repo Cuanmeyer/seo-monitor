@@ -640,20 +640,20 @@
     "summary": "CTR down 20% while impressions ran +33.7% and clicks +6.9%"
   },
   {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "baseline_value": 0,
     "client": "travelstar",
     "client_name": "Travelstar Motorhomes",
     "current_value": 2,
     "detail": [
-      "https://travelstar.co.za/contact-lifestyle-motorhomes-boksburg/ -> canonical mismatch",
+      "https://travelstar.co.za/contact-lifestyle-motorhomes-boksburg/ -> Page with redirect",
       "https://travelstar.co.za/contact-lifestyle-motorhomes-cape-town/ -> Page with redirect"
     ],
     "detected_at": "2026-12-14T22:00:54+00:00",
     "hint": "Indexation changed in the same run. Check coverage before looking anywhere else.",
-    "last_seen": "2026-12-20T10:37:54+00:00",
+    "last_seen": "2026-12-21T12:37:32+00:00",
     "link": "https://search.google.com/search-console/index?resource_id=https%3A%2F%2Ftravelstar.co.za%2F",
-    "occurrences": 7,
+    "occurrences": 8,
     "pct_change": null,
     "severity": "critical",
     "signal": "indexation_priority",
@@ -681,5 +681,23 @@
     "signal": "core_web_vitals",
     "status": "resolved",
     "summary": "Core Web Vitals regressed on 1 template metric(s)"
+  },
+  {
+    "as_of": "2026-12-18",
+    "baseline_value": 90.0,
+    "client": "travelstar",
+    "client_name": "Travelstar Motorhomes",
+    "current_value": 80.0,
+    "detail": [],
+    "detected_at": "2026-12-21T12:37:32+00:00",
+    "hint": "Indexation changed in the same run. Check coverage before looking anywhere else.",
+    "last_seen": "2026-12-21T12:37:32+00:00",
+    "link": "https://search.google.com/search-console/index?resource_id=https%3A%2F%2Ftravelstar.co.za%2F",
+    "occurrences": 1,
+    "pct_change": -11.1,
+    "severity": "warning",
+    "signal": "indexation_rate",
+    "status": "open",
+    "summary": "Indexed rate on the sample fell 10.0 points to 80.0%"
   }
 ]
