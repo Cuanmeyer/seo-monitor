@@ -640,7 +640,7 @@
     "summary": "CTR down 20% while impressions ran +33.7% and clicks +6.9%"
   },
   {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "baseline_value": 0,
     "client": "travelstar",
     "client_name": "Travelstar Motorhomes",
@@ -651,9 +651,9 @@
     ],
     "detected_at": "2026-12-14T22:00:54+00:00",
     "hint": "Indexation changed in the same run. Check coverage before looking anywhere else.",
-    "last_seen": "2026-12-25T12:00:14+00:00",
+    "last_seen": "2026-12-26T11:29:50+00:00",
     "link": "https://search.google.com/search-console/index?resource_id=https%3A%2F%2Ftravelstar.co.za%2F",
-    "occurrences": 12,
+    "occurrences": 13,
     "pct_change": null,
     "severity": "critical",
     "signal": "indexation_priority",
@@ -701,5 +701,29 @@
     "signal": "indexation_rate",
     "status": "resolved",
     "summary": "Indexed rate on the sample fell 10.0 points to 80.0%"
+  },
+  {
+    "as_of": "2026-12-23",
+    "baseline_value": 11535,
+    "client": "greyhound",
+    "client_name": "Greyhound",
+    "current_value": 7755,
+    "detail": [
+      "/: 4006 -> 2968 (-26%)",
+      "/book-tickets/: 1555 -> 847 (-46%)",
+      "/bus-tickets/johannesburg-to-durban/: 448 -> 313 (-30%)",
+      "/bus-tickets/johannesburg-to-cape-town/: 308 -> 182 (-41%)",
+      "/bus-tickets/durban-to-johannesburg/: 228 -> 105 (-54%)"
+    ],
+    "detected_at": "2026-12-26T11:26:23+00:00",
+    "hint": "Clicks and impressions fell together, which is visibility loss rather than a CTR problem. Check indexation and rankings on the affected pages.",
+    "last_seen": "2026-12-26T11:26:23+00:00",
+    "link": "https://search.google.com/search-console/performance/search-analytics?resource_id=https%3A%2F%2Fgreyhound.co.za%2F",
+    "occurrences": 1,
+    "pct_change": -32.8,
+    "severity": "warning",
+    "signal": "organic_clicks",
+    "status": "open",
+    "summary": "Organic clicks -32.8% against a 28-day baseline"
   }
 ]

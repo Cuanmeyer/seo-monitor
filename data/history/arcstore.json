@@ -2861,7 +2861,7 @@
       "ga4": {
         "conversions": 1249.0,
         "llm_sessions": 58,
-        "revenue": 186954.00000700005,
+        "revenue": 186954.00000700008,
         "sessions": 4373
       },
       "gsc": {
@@ -2898,6 +2898,20 @@
         "impressions": 107895,
         "position": 5.433476991519533
       }
+    },
+    "2026-12-23": {
+      "ga4": {
+        "conversions": 1078.0,
+        "llm_sessions": 56,
+        "revenue": 93227.199991,
+        "sessions": 4330
+      },
+      "gsc": {
+        "clicks": 4175,
+        "ctr": 0.04044876328511776,
+        "impressions": 103217,
+        "position": 5.639206719823285
+      }
     }
   },
   "state": {
@@ -2906,21 +2920,21 @@
         "form_factor": "PHONE",
         "metrics": {
           "CLS": {
-            "good_pct": 70.7,
-            "p75": 0.28,
-            "poor_pct": 26.0,
-            "rating": "poor"
+            "good_pct": 72.6,
+            "p75": 0.22,
+            "poor_pct": 24.2,
+            "rating": "needs_improvement"
           },
           "INP": {
-            "good_pct": 59.6,
-            "p75": 287.0,
-            "poor_pct": 9.0,
+            "good_pct": 58.8,
+            "p75": 296.0,
+            "poor_pct": 9.8,
             "rating": "needs_improvement"
           },
           "LCP": {
-            "good_pct": 65.6,
-            "p75": 2915.0,
-            "poor_pct": 10.1,
+            "good_pct": 62.0,
+            "p75": 3039.0,
+            "poor_pct": 11.4,
             "rating": "needs_improvement"
           }
         },
@@ -2930,21 +2944,21 @@
         "form_factor": "PHONE",
         "metrics": {
           "CLS": {
-            "good_pct": 57.3,
+            "good_pct": 56.6,
             "p75": 0.4,
-            "poor_pct": 40.1,
+            "poor_pct": 40.6,
             "rating": "poor"
           },
           "INP": {
-            "good_pct": 46.0,
-            "p75": 393.0,
-            "poor_pct": 17.1,
+            "good_pct": 44.3,
+            "p75": 403.0,
+            "poor_pct": 18.2,
             "rating": "needs_improvement"
           },
           "LCP": {
-            "good_pct": 82.9,
-            "p75": 2113.0,
-            "poor_pct": 5.4,
+            "good_pct": 80.8,
+            "p75": 2220.0,
+            "poor_pct": 6.3,
             "rating": "good"
           }
         },
@@ -2954,21 +2968,21 @@
         "form_factor": "PHONE",
         "metrics": {
           "CLS": {
-            "good_pct": 70.0,
-            "p75": 0.15,
-            "poor_pct": 12.6,
+            "good_pct": 71.7,
+            "p75": 0.13,
+            "poor_pct": 11.8,
             "rating": "needs_improvement"
           },
           "INP": {
-            "good_pct": 78.7,
-            "p75": 183.0,
-            "poor_pct": 3.1,
+            "good_pct": 76.7,
+            "p75": 191.0,
+            "poor_pct": 3.2,
             "rating": "good"
           },
           "LCP": {
-            "good_pct": 84.4,
-            "p75": 2101.0,
-            "poor_pct": 4.6,
+            "good_pct": 81.1,
+            "p75": 2249.0,
+            "poor_pct": 5.1,
             "rating": "good"
           }
         },
@@ -2978,21 +2992,21 @@
         "form_factor": "PHONE",
         "metrics": {
           "CLS": {
-            "good_pct": 83.4,
+            "good_pct": 83.7,
             "p75": 0.03,
-            "poor_pct": 11.6,
+            "poor_pct": 11.2,
             "rating": "good"
           },
           "INP": {
-            "good_pct": 68.1,
-            "p75": 231.0,
-            "poor_pct": 5.6,
+            "good_pct": 66.0,
+            "p75": 242.0,
+            "poor_pct": 6.4,
             "rating": "needs_improvement"
           },
           "LCP": {
-            "good_pct": 70.7,
-            "p75": 2692.0,
-            "poor_pct": 9.6,
+            "good_pct": 70.0,
+            "p75": 2705.0,
+            "poor_pct": 9.5,
             "rating": "needs_improvement"
           }
         },
@@ -3002,37 +3016,37 @@
         "form_factor": "PHONE",
         "metrics": {
           "CLS": {
-            "good_pct": 95.7,
+            "good_pct": 95.3,
             "p75": 0.01,
-            "poor_pct": 2.5,
+            "poor_pct": 2.9,
             "rating": "good"
           },
           "INP": {
-            "good_pct": 61.9,
-            "p75": 239.0,
-            "poor_pct": 4.2,
+            "good_pct": 59.7,
+            "p75": 253.0,
+            "poor_pct": 5.5,
             "rating": "needs_improvement"
           },
           "LCP": {
-            "good_pct": 84.2,
-            "p75": 2148.0,
-            "poor_pct": 3.5,
+            "good_pct": 81.3,
+            "p75": 2239.0,
+            "poor_pct": 4.7,
             "rating": "good"
           }
         },
         "ok": true
       }
     },
-    "last_cwv_run": "2026-12-16",
+    "last_cwv_run": "2026-12-23",
     "last_indexed_rate": 100.0,
     "streak_dates": {
-      "core_web_vitals": "2026-12-22",
-      "ctr_divergence": "2026-12-22",
-      "indexation_priority": "2026-12-22",
-      "indexation_rate": "2026-12-22",
-      "llm_referrals": "2026-12-22",
-      "organic_clicks": "2026-12-22",
-      "organic_impressions": "2026-12-22"
+      "core_web_vitals": "2026-12-23",
+      "ctr_divergence": "2026-12-23",
+      "indexation_priority": "2026-12-23",
+      "indexation_rate": "2026-12-23",
+      "llm_referrals": "2026-12-23",
+      "organic_clicks": "2026-12-23",
+      "organic_impressions": "2026-12-23"
     },
     "streaks": {
       "core_web_vitals": 0,
@@ -3044,5 +3058,5 @@
       "organic_impressions": 0
     }
   },
-  "updated_at": "2026-12-25T11:55:29.096077+00:00"
+  "updated_at": "2026-12-26T11:25:03.327984+00:00"
 }

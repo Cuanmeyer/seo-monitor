@@ -1,26 +1,26 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "baseline_scale": 4.0,
   "cwv": {
     "airport": {
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 98.2,
+          "good_pct": 97.6,
           "p75": 0.01,
           "poor_pct": 0.8,
           "rating": "good"
         },
         "INP": {
-          "good_pct": 69.5,
-          "p75": 223.0,
-          "poor_pct": 5.6,
+          "good_pct": 68.8,
+          "p75": 222.0,
+          "poor_pct": 4.9,
           "rating": "needs_improvement"
         },
         "LCP": {
-          "good_pct": 57.6,
-          "p75": 3511.0,
-          "poor_pct": 17.2,
+          "good_pct": 59.0,
+          "p75": 3473.0,
+          "poor_pct": 16.8,
           "rating": "needs_improvement"
         }
       },
@@ -36,16 +36,16 @@
           "rating": "good"
         },
         "INP": {
-          "good_pct": 54.3,
-          "p75": 288.0,
-          "poor_pct": 9.6,
+          "good_pct": 52.8,
+          "p75": 295.0,
+          "poor_pct": 10.2,
           "rating": "needs_improvement"
         },
         "LCP": {
-          "good_pct": 41.9,
-          "p75": 4231.0,
-          "poor_pct": 28.3,
-          "rating": "poor"
+          "good_pct": 45.8,
+          "p75": 3997.0,
+          "poor_pct": 24.9,
+          "rating": "needs_improvement"
         }
       },
       "ok": true
@@ -54,15 +54,21 @@
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 99.1,
+          "good_pct": 99.5,
           "p75": 0.01,
-          "poor_pct": 0.9,
+          "poor_pct": 0.5,
           "rating": "good"
         },
+        "INP": {
+          "good_pct": 61.8,
+          "p75": 254.0,
+          "poor_pct": 5.6,
+          "rating": "needs_improvement"
+        },
         "LCP": {
-          "good_pct": 49.1,
-          "p75": 3917.0,
-          "poor_pct": 23.7,
+          "good_pct": 50.0,
+          "p75": 3808.0,
+          "poor_pct": 22.3,
           "rating": "needs_improvement"
         }
       },
@@ -72,22 +78,22 @@
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 98.4,
-          "p75": 0.02,
-          "poor_pct": 1.0,
+          "good_pct": 98.3,
+          "p75": 0.01,
+          "poor_pct": 1.1,
           "rating": "good"
         },
         "INP": {
-          "good_pct": 57.3,
-          "p75": 278.0,
-          "poor_pct": 9.2,
+          "good_pct": 56.1,
+          "p75": 285.0,
+          "poor_pct": 9.5,
           "rating": "needs_improvement"
         },
         "LCP": {
-          "good_pct": 45.7,
-          "p75": 4051.0,
-          "poor_pct": 25.8,
-          "rating": "poor"
+          "good_pct": 49.5,
+          "p75": 3856.0,
+          "poor_pct": 23.1,
+          "rating": "needs_improvement"
         }
       },
       "ok": true
@@ -96,22 +102,22 @@
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 98.9,
+          "good_pct": 99.2,
           "p75": 0.02,
-          "poor_pct": 1.1,
+          "poor_pct": 0.7,
           "rating": "good"
         },
         "INP": {
-          "good_pct": 51.7,
+          "good_pct": 51.8,
           "p75": 295.0,
-          "poor_pct": 9.6,
+          "poor_pct": 9.7,
           "rating": "needs_improvement"
         },
         "LCP": {
-          "good_pct": 36.0,
-          "p75": 4136.0,
-          "poor_pct": 28.0,
-          "rating": "poor"
+          "good_pct": 36.4,
+          "p75": 3908.0,
+          "poor_pct": 22.9,
+          "rating": "needs_improvement"
         }
       },
       "ok": true
@@ -124,7 +130,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://sani.co.za/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-25T07:54:54Z",
+      "last_crawl": "2026-12-26T11:14:54Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://sani.co.za/",
@@ -134,7 +140,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://sani.co.za/car-rental/cape-town-int-airport/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-25T06:41:09Z",
+      "last_crawl": "2026-12-26T09:42:15Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://sani.co.za/car-rental/cape-town-int-airport/",
@@ -144,7 +150,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://sani.co.za/car-rental/centurion/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-25T01:11:11Z",
+      "last_crawl": "2026-12-25T13:42:09Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://sani.co.za/car-rental/centurion/",
@@ -154,7 +160,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://sani.co.za/car-rental/durban-airport-int-king-shaka/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-25T05:56:45Z",
+      "last_crawl": "2026-12-26T07:51:49Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://sani.co.za/car-rental/durban-airport-int-king-shaka/",
@@ -174,7 +180,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://sani.co.za/car-rental/johannesburg-int-airport-or-tambo/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-25T09:16:14Z",
+      "last_crawl": "2026-12-26T09:12:15Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://sani.co.za/car-rental/johannesburg-int-airport-or-tambo/",
@@ -184,7 +190,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://sani.co.za/car-rental/nelspruit-airport-kruger-mpumalanga/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-25T09:34:54Z",
+      "last_crawl": "2026-12-26T08:13:20Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://sani.co.za/car-rental/nelspruit-airport-kruger-mpumalanga/",
@@ -204,7 +210,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://sani.co.za/car-rental/randburg-johannesburg/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-25T00:37:53Z",
+      "last_crawl": "2026-12-26T10:57:24Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://sani.co.za/car-rental/randburg-johannesburg/",
@@ -214,7 +220,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://sani.co.za/monthly-mobility/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-23T14:27:18Z",
+      "last_crawl": "2026-12-26T01:21:36Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://sani.co.za/monthly-mobility/",
@@ -224,7 +230,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://sani.co.za/our-vehicles/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-24T21:42:04Z",
+      "last_crawl": "2026-12-26T05:13:13Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://sani.co.za/our-vehicles/",
@@ -234,7 +240,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://sani.co.za/sani-premium/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-24T05:34:53Z",
+      "last_crawl": "2026-12-26T04:53:54Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://sani.co.za/sani-premium/",
@@ -242,14 +248,14 @@
     }
   },
   "llm_by_source": {
-    "chatgpt.com": 2749,
-    "gemini.google.com": 45
+    "chatgpt.com": 2782,
+    "gemini.google.com": 43
   },
   "pages_baseline": {
     "http://sani.co.za/": {
       "clicks": 1,
-      "impressions": 24,
-      "position": 2.416666666666667
+      "impressions": 25,
+      "position": 2.44
     },
     "https://helpdesk.sani.co.za/support/solutions/151000113924": {
       "clicks": 0,
@@ -258,73 +264,73 @@
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046300-can-i-cancel-my-reservation-": {
       "clicks": 2,
-      "impressions": 196,
-      "position": 6.122448979591836
+      "impressions": 199,
+      "position": 6.130653266331659
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046301-how-old-do-i-need-to-be-in-order-to-rent-a-car-from-sani-car-rental-": {
       "clicks": 1,
       "impressions": 655,
-      "position": 8.468702290076337
+      "position": 8.485496183206106
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046303-what-are-the-additional-rental-costs-": {
       "clicks": 6,
-      "impressions": 297,
-      "position": 5.851851851851852
+      "impressions": 288,
+      "position": 5.833333333333333
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046304-what-deposit-do-i-need-to-pay-in-order-to-secure-my-car-rental-": {
       "clicks": 3,
-      "impressions": 427,
-      "position": 8.744730679156909
+      "impressions": 415,
+      "position": 8.74698795180723
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046305-what-payment-methods-do-you-accept-": {
       "clicks": 9,
-      "impressions": 298,
-      "position": 4.996644295302014
+      "impressions": 300,
+      "position": 4.8533333333333335
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046306-what-procedure-must-i-follow-if-i-have-an-accident-with-my-sani-rental-vehicle-": {
-      "clicks": 7,
+      "clicks": 6,
       "impressions": 147,
-      "position": 9.170068027210885
+      "position": 9.156462585034014
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046307-what-type-of-driver-s-licence-do-i-need-": {
       "clicks": 5,
-      "impressions": 6283,
-      "position": 7.170619130988381
+      "impressions": 6136,
+      "position": 7.1742177314211215
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046310-what-is-a-sponsored-rental-": {
       "clicks": 19,
-      "impressions": 192,
-      "position": 8.213541666666668
+      "impressions": 190,
+      "position": 7.747368421052632
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046311-how-long-does-it-take-to-receive-my-deposit-after-returning-the-rental-vehicle-": {
       "clicks": 3,
-      "impressions": 740,
-      "position": 6.447297297297298
+      "impressions": 738,
+      "position": 6.403794037940379
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046314-how-do-i-extend-my-rental-": {
       "clicks": 7,
-      "impressions": 151,
-      "position": 6
+      "impressions": 143,
+      "position": 6.06993006993007
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046315-why-do-i-have-to-pay-for-an-airport-surcharge-fee-": {
       "clicks": 0,
-      "impressions": 36,
-      "position": 9.722222222222221
+      "impressions": 29,
+      "position": 10.96551724137931
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046317-what-is-your-refuelling-policy-": {
       "clicks": 2,
       "impressions": 130,
-      "position": 6.2384615384615385
+      "position": 6.230769230769231
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046318-why-do-i-need-to-return-the-vehicle-full-of-fuel-": {
       "clicks": 0,
-      "impressions": 100,
-      "position": 7.23
+      "impressions": 102,
+      "position": 7.294117647058823
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046320-when-would-i-pay-a-valet-charge-": {
       "clicks": 0,
-      "impressions": 41,
-      "position": 3.8292682926829267
+      "impressions": 43,
+      "position": 3.7674418604651163
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046322-why-do-i-have-to-pay-value-added-tax-": {
       "clicks": 0,
@@ -332,19 +338,19 @@
       "position": 11
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046324-what-will-i-need-when-collecting-my-vehicle-": {
-      "clicks": 5,
-      "impressions": 265,
-      "position": 6.309433962264151
+      "clicks": 4,
+      "impressions": 264,
+      "position": 6.234848484848484
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000182220-why-do-i-need-to-return-the-vehicle-full-of-fuel-": {
       "clicks": 0,
-      "impressions": 104,
-      "position": 6.894230769230769
+      "impressions": 107,
+      "position": 6.88785046728972
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000182221-what-is-a-bank-authorisation-": {
       "clicks": 1,
-      "impressions": 110,
-      "position": 5.927272727272728
+      "impressions": 107,
+      "position": 6.02803738317757
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000242885-what-is-pre-authorization-hold": {
       "clicks": 0,
@@ -368,8 +374,8 @@
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000242890-how-long-does-a-refund-take-": {
       "clicks": 2,
-      "impressions": 46,
-      "position": 4.3478260869565215
+      "impressions": 48,
+      "position": 4.520833333333334
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000242891-how-does-one-get-a-hold-of-sani-": {
       "clicks": 0,
@@ -393,13 +399,13 @@
     },
     "https://helpdesk.sani.co.za/support/solutions/folders/151000285234": {
       "clicks": 0,
-      "impressions": 102,
-      "position": 9.392156862745098
+      "impressions": 95,
+      "position": 9.473684210526315
     },
     "https://metric.sani.co.za/ns.html?id=GTM-PVH8GDC": {
       "clicks": 0,
-      "impressions": 103,
-      "position": 59.10679611650485
+      "impressions": 109,
+      "position": 56.60550458715596
     },
     "https://mta-sts.sani.co.za/": {
       "clicks": 0,
@@ -407,34 +413,34 @@
       "position": 9.875
     },
     "https://sani.co.za/": {
-      "clicks": 3505,
-      "impressions": 110723,
-      "position": 11.729360656774112
+      "clicks": 3520,
+      "impressions": 110775,
+      "position": 11.713319792371925
     },
     "https://sani.co.za/about-sani-sixt-rent-a-car/": {
-      "clicks": 25,
-      "impressions": 1713,
-      "position": 12.771161704611792
+      "clicks": 23,
+      "impressions": 1676,
+      "position": 12.695704057279237
     },
     "https://sani.co.za/black-economic-empowerment/": {
       "clicks": 12,
-      "impressions": 507,
-      "position": 10.759368836291912
+      "impressions": 478,
+      "position": 10.803347280334728
     },
     "https://sani.co.za/blog-category/eastern-cape/": {
       "clicks": 0,
-      "impressions": 65,
-      "position": 37.76923076923077
+      "impressions": 61,
+      "position": 39.40983606557377
     },
     "https://sani.co.za/blog-category/free-state/": {
       "clicks": 0,
-      "impressions": 139,
-      "position": 22.12230215827338
+      "impressions": 138,
+      "position": 21.920289855072465
     },
     "https://sani.co.za/blog-category/gauteng/": {
       "clicks": 0,
-      "impressions": 286,
-      "position": 14.657342657342657
+      "impressions": 282,
+      "position": 14.698581560283689
     },
     "https://sani.co.za/blog-category/kwazulu-natal/": {
       "clicks": 0,
@@ -443,38 +449,38 @@
     },
     "https://sani.co.za/blog-category/limpopo/": {
       "clicks": 0,
-      "impressions": 10,
-      "position": 30.9
+      "impressions": 11,
+      "position": 29.09090909090909
     },
     "https://sani.co.za/blog-category/mpumalanga/": {
       "clicks": 0,
-      "impressions": 15,
-      "position": 40.333333333333336
+      "impressions": 14,
+      "position": 37.5
     },
     "https://sani.co.za/blog-category/western-cape/": {
       "clicks": 0,
-      "impressions": 95,
-      "position": 19.294736842105262
+      "impressions": 97,
+      "position": 19.04123711340206
     },
     "https://sani.co.za/blog/": {
       "clicks": 0,
       "impressions": 95,
-      "position": 66.97894736842105
+      "position": 66.34736842105264
     },
     "https://sani.co.za/blog/a-first-timers-guide-to-kruger-national-park-by-self-drive/": {
       "clicks": 2,
-      "impressions": 208,
-      "position": 11.932692307692308
+      "impressions": 206,
+      "position": 11.864077669902912
     },
     "https://sani.co.za/blog/a-guide-to-addo-elephant-national-park/": {
       "clicks": 0,
-      "impressions": 39,
-      "position": 22.05128205128205
+      "impressions": 34,
+      "position": 24.11764705882353
     },
     "https://sani.co.za/blog/a-guide-to-exploring-the-midlands-meander-route-with-sani-car-rental/": {
       "clicks": 0,
-      "impressions": 86,
-      "position": 20.96511627906977
+      "impressions": 88,
+      "position": 20.613636363636363
     },
     "https://sani.co.za/blog/a-guide-to-the-cape-point-nature-reserve/": {
       "clicks": 0,
@@ -483,43 +489,43 @@
     },
     "https://sani.co.za/blog/a-guide-to-the-cradle-of-humankind-world-heritage-site/": {
       "clicks": 0,
-      "impressions": 120,
-      "position": 38.38333333333333
+      "impressions": 117,
+      "position": 38.77777777777778
     },
     "https://sani.co.za/blog/a-guide-to-the-durban-beachfront/": {
       "clicks": 0,
-      "impressions": 488,
-      "position": 10.66188524590164
+      "impressions": 486,
+      "position": 10.7119341563786
     },
     "https://sani.co.za/blog/a-guide-to-the-golden-gate-highlands-national-park-in-the-free-state/": {
       "clicks": 1,
-      "impressions": 469,
-      "position": 14.865671641791044
+      "impressions": 460,
+      "position": 14.641304347826088
     },
     "https://sani.co.za/blog/a-guide-to-the-maboneng-precinct-in-johannesburg/": {
       "clicks": 0,
-      "impressions": 60,
-      "position": 21.033333333333335
+      "impressions": 58,
+      "position": 21.29310344827586
     },
     "https://sani.co.za/blog/a-guide-to-the-soweto-township/": {
       "clicks": 1,
-      "impressions": 7130,
-      "position": 5.111360448807854
+      "impressions": 6964,
+      "position": 5.096209075244112
     },
     "https://sani.co.za/blog/a-recommended-road-trip-exploring-the-drakensberg-mountains/": {
       "clicks": 3,
-      "impressions": 399,
-      "position": 12.701754385964913
+      "impressions": 385,
+      "position": 12.761038961038961
     },
     "https://sani.co.za/blog/a-road-trip-through-the-winelands-of-the-western-cape/": {
       "clicks": 0,
-      "impressions": 20,
-      "position": 27
+      "impressions": 18,
+      "position": 26.5
     },
     "https://sani.co.za/blog/a-road-trip-to-baviaanskloof-nature-reserve/": {
       "clicks": 1,
-      "impressions": 280,
-      "position": 8.3
+      "impressions": 274,
+      "position": 8.474452554744525
     },
     "https://sani.co.za/blog/a-road-trip-to-the-west-coast-national-park-in-the-western-cape/": {
       "clicks": 0,
@@ -528,23 +534,23 @@
     },
     "https://sani.co.za/blog/a-scenic-drive-through-cape-towns-most-breathtaking-routes-where-to-go-with-a-rental-car/": {
       "clicks": 0,
-      "impressions": 220,
-      "position": 25.068181818181817
+      "impressions": 222,
+      "position": 25.256756756756758
     },
     "https://sani.co.za/blog/a-self-drive-city-safari-exploring-johannesburg-with-a-rental-car/": {
       "clicks": 0,
-      "impressions": 312,
-      "position": 14.586538461538462
+      "impressions": 313,
+      "position": 14.594249201277956
     },
     "https://sani.co.za/blog/a-self-drive-guide-to-the-waterberg-limpopos-malaria-free-big-5-safari/": {
       "clicks": 2,
-      "impressions": 307,
-      "position": 8.908794788273616
+      "impressions": 303,
+      "position": 8.93069306930693
     },
     "https://sani.co.za/blog/a-weekend-in-dullstroom-fly-fishing-and-fireside-charm-in-the-mpumalanga-highlands/": {
       "clicks": 0,
       "impressions": 83,
-      "position": 16.313253012048193
+      "position": 16.50602409638554
     },
     "https://sani.co.za/blog/a-weekend-in-paternoster-coastal-charm-and-self-drive-freedom-with-sani-sixt/": {
       "clicks": 0,
@@ -553,68 +559,68 @@
     },
     "https://sani.co.za/blog/adventure-activities-in-ceres-zip-lining-quad-biking-and-more/": {
       "clicks": 0,
-      "impressions": 181,
-      "position": 12.403314917127071
+      "impressions": 179,
+      "position": 12.418994413407821
     },
     "https://sani.co.za/blog/adventures-on-the-tugela-river-white-water-rafting-and-canoeing-expeditions/": {
       "clicks": 0,
-      "impressions": 130,
-      "position": 18.53846153846154
+      "impressions": 129,
+      "position": 18.356589147286822
     },
     "https://sani.co.za/blog/african-craft-market-in-rosebank-explore-the-vibrant-african-craft-market-for-unique-souvenirs/": {
       "clicks": 0,
-      "impressions": 221,
-      "position": 20.190045248868778
+      "impressions": 224,
+      "position": 19.857142857142858
     },
     "https://sani.co.za/blog/african-market-shopping-craft-markets-flea-markets-and-artisanal-goods/": {
       "clicks": 2,
-      "impressions": 426,
-      "position": 22.507042253521128
+      "impressions": 420,
+      "position": 22.695238095238096
     },
     "https://sani.co.za/blog/art-and-culture-in-johannesburg-a-self-drive-tour-of-local-galleries/": {
       "clicks": 0,
-      "impressions": 30,
-      "position": 28.6
+      "impressions": 29,
+      "position": 29.17241379310345
     },
     "https://sani.co.za/blog/art-in-motion-a-self-drive-tour-of-gautengs-street-murals-and-public-art-spaces/": {
       "clicks": 0,
-      "impressions": 95,
-      "position": 12.294736842105262
+      "impressions": 94,
+      "position": 12.393617021276595
     },
     "https://sani.co.za/blog/best-outdoor-activities-in-the-western-cape/": {
       "clicks": 0,
-      "impressions": 13,
-      "position": 23.46153846153846
+      "impressions": 12,
+      "position": 24.583333333333332
     },
     "https://sani.co.za/blog/best-shopping-destinations-in-gauteng/": {
       "clicks": 0,
-      "impressions": 30,
-      "position": 17.133333333333333
+      "impressions": 27,
+      "position": 18.14814814814815
     },
     "https://sani.co.za/blog/best-surfing-spots-on-the-western-cape-coast/": {
       "clicks": 0,
-      "impressions": 56,
-      "position": 85.53571428571429
+      "impressions": 58,
+      "position": 87.55172413793103
     },
     "https://sani.co.za/blog/beyond-the-prison-walls-discover-the-history-of-the-famous-robben-island/": {
       "clicks": 0,
-      "impressions": 203,
-      "position": 19.97536945812808
+      "impressions": 197,
+      "position": 20.497461928934012
     },
     "https://sani.co.za/blog/beyond-the-winelands-a-self-drive-to-the-cederbergs-secret-swimming-spots/": {
       "clicks": 2,
-      "impressions": 171,
-      "position": 10.818713450292398
+      "impressions": 168,
+      "position": 10.845238095238095
     },
     "https://sani.co.za/blog/bird-watching-at-west-coast-national-park-exposing-the-birding-hotspots-and-seasonal-migrations/": {
       "clicks": 0,
-      "impressions": 32,
-      "position": 27
+      "impressions": 30,
+      "position": 26.5
     },
     "https://sani.co.za/blog/bohemian-vibes-in-johannesburg-explore-the-artsy-and-eclectic-neighbourhood-of-melville-in-johannesburg/": {
       "clicks": 0,
       "impressions": 4143,
-      "position": 11.830316195993241
+      "position": 11.820661356504948
     },
     "https://sani.co.za/blog/boulders-beach-and-the-cape-peninsula-a-family-day-trip-guide/": {
       "clicks": 0,
@@ -623,23 +629,23 @@
     },
     "https://sani.co.za/blog/budget-friendly-car-rentals-top-money-saving-strategies-for-travelers-in-south-africa/": {
       "clicks": 0,
-      "impressions": 128,
-      "position": 14.453125
+      "impressions": 123,
+      "position": 14.300813008130081
     },
     "https://sani.co.za/blog/business-travel-made-simple-sani-sixts-smart-mobility-solutions-for-south-african-professionals/": {
       "clicks": 0,
-      "impressions": 397,
-      "position": 11.841309823677582
+      "impressions": 393,
+      "position": 11.921119592875318
     },
     "https://sani.co.za/blog/cape-towns-best-sunsets-top-spots-for-evening-views/": {
       "clicks": 0,
-      "impressions": 58,
-      "position": 30.70689655172414
+      "impressions": 59,
+      "position": 30.35593220338983
     },
     "https://sani.co.za/blog/cape-towns-historic-districts-exploring-bo-kaap-district-six-and-woodstock/": {
       "clicks": 0,
-      "impressions": 180,
-      "position": 5.666666666666667
+      "impressions": 173,
+      "position": 5.699421965317919
     },
     "https://sani.co.za/blog/castle-of-good-hope-uncover-the-secrets-and-stories-of-the-oldest-surviving-colonial-building-in-south-africa/": {
       "clicks": 0,
@@ -653,538 +659,533 @@
     },
     "https://sani.co.za/blog/combine-wine-tasting-with-art-appreciation-in-the-scenic-magaliesberg-region/": {
       "clicks": 0,
-      "impressions": 6,
-      "position": 22
+      "impressions": 5,
+      "position": 22.4
     },
     "https://sani.co.za/blog/comparing-vehicle-types-choosing-the-perfect-rental-car-for-your-south-african-adventure/": {
       "clicks": 0,
-      "impressions": 128,
-      "position": 20.3046875
+      "impressions": 124,
+      "position": 20.70967741935484
     },
     "https://sani.co.za/blog/cruising-the-midlands-meander-a-self-drive-through-kzns-countryside-charms/": {
-      "clicks": 1,
-      "impressions": 590,
-      "position": 12.39322033898305
-    },
-    "https://sani.co.za/blog/day-trips-from-cape-town-wine-tasting-in-constantia-and-historical-stellenbosch/": {
       "clicks": 0,
-      "impressions": 23,
-      "position": 15.826086956521738
+      "impressions": 614,
+      "position": 12.205211726384364
     },
     "https://sani.co.za/blog/driving-etiquette-in-south-africa-tips-for-a-polite-and-smooth-ride/": {
       "clicks": 2,
-      "impressions": 317,
-      "position": 25.025236593059937
+      "impressions": 314,
+      "position": 25.388535031847134
     },
     "https://sani.co.za/blog/executive-car-rentals-choosing-the-perfect-vehicle-to-impress-and-perform/": {
       "clicks": 1,
-      "impressions": 302,
-      "position": 18.774834437086092
+      "impressions": 304,
+      "position": 18.70394736842105
     },
     "https://sani.co.za/blog/explore-the-cultural-and-historic-side-of-stellenbosch-beyond-its-renowned-wineries/": {
       "clicks": 1,
-      "impressions": 35,
-      "position": 12.914285714285715
+      "impressions": 34,
+      "position": 13.117647058823529
     },
     "https://sani.co.za/blog/exploring-the-best-curry-spots-in-durban/": {
       "clicks": 2,
-      "impressions": 177,
-      "position": 17.847457627118644
+      "impressions": 170,
+      "position": 18.194117647058825
     },
     "https://sani.co.za/blog/exploring-the-forgotten-ghost-towns-of-the-karoo-a-road-trip-adventure/": {
       "clicks": 4,
-      "impressions": 314,
-      "position": 11.073248407643312
+      "impressions": 315,
+      "position": 11.114285714285714
     },
     "https://sani.co.za/blog/exploring-the-vibrant-street-food-scene-in-johannesburg/": {
-      "clicks": 2,
-      "impressions": 133,
-      "position": 23.37593984962406
+      "clicks": 1,
+      "impressions": 126,
+      "position": 23.896825396825395
     },
     "https://sani.co.za/blog/exploring-the-wild-coast-in-the-eastern-cape-a-road-trip-itinerary/": {
-      "clicks": 2,
-      "impressions": 185,
-      "position": 12.45945945945946
+      "clicks": 1,
+      "impressions": 180,
+      "position": 12.822222222222223
     },
     "https://sani.co.za/blog/family-road-trips-in-south-africa-what-you-need-to-know-before-you-go/": {
       "clicks": 6,
-      "impressions": 442,
-      "position": 12.201357466063348
+      "impressions": 441,
+      "position": 11.8140589569161
     },
     "https://sani.co.za/blog/first-time-in-bloemfontein-your-self-drive-arrival-guide/": {
       "clicks": 2,
-      "impressions": 282,
-      "position": 10.709219858156029
+      "impressions": 276,
+      "position": 10.80072463768116
     },
     "https://sani.co.za/blog/first-time-in-cape-town-your-self-drive-arrival-guide/": {
       "clicks": 2,
-      "impressions": 504,
-      "position": 10.619047619047619
+      "impressions": 491,
+      "position": 10.65173116089613
     },
     "https://sani.co.za/blog/first-time-in-durban-your-self-drive-arrival-guide/": {
       "clicks": 1,
-      "impressions": 464,
-      "position": 10.112068965517242
+      "impressions": 471,
+      "position": 10.048832271762208
     },
     "https://sani.co.za/blog/first-time-in-johannesburg-how-to-drive-the-city-without-getting-lost/": {
       "clicks": 1,
-      "impressions": 245,
-      "position": 8.355102040816327
+      "impressions": 240,
+      "position": 8.3375
     },
     "https://sani.co.za/blog/flower-season-in-namaqualand-planning-your-self-drive-from-cape-town/": {
-      "clicks": 3,
-      "impressions": 198,
-      "position": 14.055555555555555
+      "clicks": 2,
+      "impressions": 194,
+      "position": 14.283505154639176
     },
     "https://sani.co.za/blog/gautengs-natural-hot-springs-relaxing-spots-for-thermal-baths-and-spa-days/": {
       "clicks": 18,
       "impressions": 1040,
-      "position": 10.351923076923077
+      "position": 10.367307692307692
     },
     "https://sani.co.za/blog/hartbeespoort-dam-a-guide-to-water-activities-and-attractions-around-hartbeespoort-dam/": {
       "clicks": 4,
-      "impressions": 21172,
-      "position": 2.381305497827319
+      "impressions": 21426,
+      "position": 2.302202931018389
     },
     "https://sani.co.za/blog/hidden-escapes-near-johannesburg-self-drive-day-trips-for-nature-lovers/": {
       "clicks": 4,
-      "impressions": 616,
-      "position": 9.345779220779221
+      "impressions": 627,
+      "position": 9.336523125996811
     },
     "https://sani.co.za/blog/into-the-drakensberg-a-self-drive-road-trip-through-kwazulu-natals-mountain-country/": {
       "clicks": 4,
-      "impressions": 848,
-      "position": 8.341981132075471
+      "impressions": 839,
+      "position": 8.402860548271752
     },
     "https://sani.co.za/blog/johannesburgs-street-art-scene-murals-graffiti-and-public-art-installations/": {
       "clicks": 1,
-      "impressions": 169,
-      "position": 16.218934911242606
+      "impressions": 158,
+      "position": 15.481012658227849
     },
     "https://sani.co.za/blog/kwazulu-natals-battlefields-route-a-self-drive-through-south-african-history/": {
       "clicks": 1,
-      "impressions": 102,
-      "position": 12.92156862745098
+      "impressions": 105,
+      "position": 12.333333333333334
     },
     "https://sani.co.za/blog/monthly-mobility-flexible-long-term-car-rentals/": {
-      "clicks": 12,
-      "impressions": 1051,
-      "position": 18.176974310180782
+      "clicks": 10,
+      "impressions": 1067,
+      "position": 18.073102155576382
     },
     "https://sani.co.za/blog/nighttime-driving-safety-essential-tips-for-a-secure-and-pleasant-journey-after-dark-in-south-africa/": {
       "clicks": 1,
-      "impressions": 134,
-      "position": 14.492537313432836
+      "impressions": 130,
+      "position": 14.684615384615384
     },
     "https://sani.co.za/blog/one-way-car-rentals-in-south-africa-your-guide-to-seamless-drop-offs/": {
       "clicks": 5,
-      "impressions": 376,
-      "position": 23.10904255319149
+      "impressions": 367,
+      "position": 23.534059945504087
     },
     "https://sani.co.za/blog/our-vehicles-discover-the-perfect-car-for-every-journey/": {
       "clicks": 4,
-      "impressions": 95,
-      "position": 11.76842105263158
+      "impressions": 99,
+      "position": 11.464646464646465
     },
     "https://sani.co.za/blog/padstal-culture-the-best-farm-stalls-to-stop-at-along-south-africas-major-routes/": {
       "clicks": 4,
-      "impressions": 368,
-      "position": 10.616847826086957
-    },
-    "https://sani.co.za/blog/pretorias-best-coffee-shops-local-brews-and-cosy-corners/": {
-      "clicks": 1,
-      "impressions": 378,
-      "position": 22.103174603174605
+      "impressions": 355,
+      "position": 10.053521126760563
     },
     "https://sani.co.za/blog/reliable-corporate-car-rentals-in-south-africa-travel-like-a-pro-with-sani-sixt/": {
-      "clicks": 6,
-      "impressions": 679,
-      "position": 15.89837997054492
+      "clicks": 5,
+      "impressions": 650,
+      "position": 16.195384615384615
     },
     "https://sani.co.za/blog/renting-a-car-for-business-in-south-africa-essential-tips-for-a-productive-and-painless-experience/": {
       "clicks": 1,
-      "impressions": 411,
-      "position": 14.114355231143552
+      "impressions": 395,
+      "position": 14.356962025316456
     },
     "https://sani.co.za/blog/road-tripping-with-pets-pet-friendly-accommodations-and-travel-tips/": {
       "clicks": 1,
       "impressions": 57,
-      "position": 13.929824561403509
+      "position": 14.807017543859649
     },
     "https://sani.co.za/blog/scenic-routes-for-photography-enthusiasts-sunrise-and-sunset-spots-in-kzn/": {
       "clicks": 1,
-      "impressions": 462,
-      "position": 8.385281385281385
+      "impressions": 460,
+      "position": 8.404347826086957
     },
     "https://sani.co.za/blog/stargazing-in-the-karoo-a-journey-through-the-best-stargazing-spots-in-the-western-cape/": {
       "clicks": 1,
-      "impressions": 99,
-      "position": 18.13131313131313
+      "impressions": 95,
+      "position": 18.526315789473685
     },
     "https://sani.co.za/blog/suikerbosrand-nature-reserve-gautengs-hidden-gem/": {
       "clicks": 2,
-      "impressions": 1712,
-      "position": 10.372079439252337
+      "impressions": 1690,
+      "position": 10.42603550295858
     },
     "https://sani.co.za/blog/sunshine-coast-self-drive-exploring-the-eastern-capes-coastal-towns-from-gqeberha-to-kenton/": {
       "clicks": 4,
-      "impressions": 676,
-      "position": 5.1420118343195265
+      "impressions": 662,
+      "position": 5.143504531722054
     },
     "https://sani.co.za/blog/the-best-road-trip-destinations-in-gauteng/": {
       "clicks": 1,
-      "impressions": 197,
-      "position": 14.695431472081218
+      "impressions": 195,
+      "position": 14.764102564102565
     },
     "https://sani.co.za/blog/the-free-state-highlands-self-drive-road-trip/": {
       "clicks": 4,
       "impressions": 564,
-      "position": 8.115248226950355
+      "position": 8.03368794326241
     },
     "https://sani.co.za/blog/the-most-beautiful-waterfalls-to-see-in-mpumalanga-a-road-trip-adventure/": {
       "clicks": 5,
-      "impressions": 2257,
-      "position": 8.415152857775809
+      "impressions": 2260,
+      "position": 8.433185840707964
     },
     "https://sani.co.za/blog/the-overberg-self-drive-hermanus-stanford-and-gansbaai-in-a-weekend/": {
       "clicks": 1,
-      "impressions": 881,
-      "position": 7.649262202043133
+      "impressions": 865,
+      "position": 7.754913294797688
     },
     "https://sani.co.za/blog/the-panorama-route-a-self-drive-journey-through-mpumalanga/": {
       "clicks": 1,
-      "impressions": 3813,
-      "position": 10.632310516653554
+      "impressions": 3644,
+      "position": 10.598243688254666
     },
     "https://sani.co.za/blog/the-top-8-game-reserves-to-visit-in-mpumalanga/": {
-      "clicks": 2,
-      "impressions": 665,
-      "position": 50.57443609022556
+      "clicks": 1,
+      "impressions": 662,
+      "position": 51.55287009063444
     },
     "https://sani.co.za/blog/the-ultimate-road-trip-packing-list-for-south-africa/": {
       "clicks": 4,
-      "impressions": 444,
-      "position": 8.173423423423422
+      "impressions": 445,
+      "position": 8.134831460674157
     },
     "https://sani.co.za/blog/the-ultimate-road-trip-through-the-cederberg-nature-rock-art-and-remote-beauty/": {
       "clicks": 2,
-      "impressions": 107,
-      "position": 9.317757009345794
+      "impressions": 108,
+      "position": 9.268518518518519
     },
     "https://sani.co.za/blog/the-ultimate-south-african-road-trip-playlist-songs-for-every-kind-of-drive/": {
-      "clicks": 9,
-      "impressions": 649,
-      "position": 6.950693374422188
+      "clicks": 8,
+      "impressions": 652,
+      "position": 6.978527607361963
     },
     "https://sani.co.za/blog/what-payment-methods-are-accepted-at-tollgates-in-south-africa/": {
-      "clicks": 94,
-      "impressions": 5942,
-      "position": 4.967855940760687
+      "clicks": 93,
+      "impressions": 5966,
+      "position": 4.990110626885686
     },
     "https://sani.co.za/blog/wild-coast-wanderings-a-self-drive-escape-through-the-eastern-capes-untamed-beauty/": {
-      "clicks": 2,
+      "clicks": 1,
       "impressions": 116,
-      "position": 13.25
+      "position": 13.405172413793103
     },
     "https://sani.co.za/cancel-reservation/": {
       "clicks": 29,
-      "impressions": 295,
-      "position": 6.742372881355932
+      "impressions": 301,
+      "position": 6.651162790697675
     },
     "https://sani.co.za/car-hire-south-africa/": {
       "clicks": 2,
-      "impressions": 838,
-      "position": 20.291169451073987
+      "impressions": 814,
+      "position": 20.051597051597053
     },
     "https://sani.co.za/car-rental-locations/": {
-      "clicks": 34,
-      "impressions": 13643,
-      "position": 7.6454592098512055
+      "clicks": 32,
+      "impressions": 13526,
+      "position": 7.639509093597516
     },
     "https://sani.co.za/car-rental-locations/eastern-cape/": {
       "clicks": 6,
-      "impressions": 2011,
-      "position": 10.508204873197414
+      "impressions": 2012,
+      "position": 10.501491053677933
     },
     "https://sani.co.za/car-rental-locations/gauteng/": {
       "clicks": 83,
-      "impressions": 27847,
-      "position": 6.529859589901965
+      "impressions": 27734,
+      "position": 6.48334174659263
     },
     "https://sani.co.za/car-rental-locations/kwazulu-natal/": {
       "clicks": 21,
-      "impressions": 6255,
-      "position": 7.603677058353317
+      "impressions": 6265,
+      "position": 7.597924980047885
     },
     "https://sani.co.za/car-rental-locations/limpopo/": {
       "clicks": 10,
-      "impressions": 898,
-      "position": 10.706013363028953
+      "impressions": 874,
+      "position": 10.596109839816934
     },
     "https://sani.co.za/car-rental-locations/mpumalanga/": {
-      "clicks": 6,
-      "impressions": 1113,
-      "position": 14.280323450134771
+      "clicks": 5,
+      "impressions": 1103,
+      "position": 14.057116953762465
     },
     "https://sani.co.za/car-rental-locations/north-west/": {
       "clicks": 7,
-      "impressions": 2361,
-      "position": 9.985175772977552
+      "impressions": 2457,
+      "position": 9.935286935286936
     },
     "https://sani.co.za/car-rental-locations/northern-cape/": {
       "clicks": 3,
-      "impressions": 628,
-      "position": 9.705414012738853
+      "impressions": 604,
+      "position": 9.764900662251655
     },
     "https://sani.co.za/car-rental-locations/western-cape/": {
-      "clicks": 19,
-      "impressions": 6940,
-      "position": 7.100576368876081
+      "clicks": 18,
+      "impressions": 6887,
+      "position": 7.112385654130971
     },
     "https://sani.co.za/car-rental-vehicles/bakkie-utility/": {
-      "clicks": 84,
-      "impressions": 6437,
-      "position": 12.399720366630419
+      "clicks": 81,
+      "impressions": 6319,
+      "position": 12.307327108719734
     },
     "https://sani.co.za/car-rental-vehicles/compact-hatch/": {
       "clicks": 3,
-      "impressions": 300,
-      "position": 27.826666666666668
+      "impressions": 296,
+      "position": 27.841216216216218
     },
     "https://sani.co.za/car-rental-vehicles/compact-suv-crossover/": {
       "clicks": 5,
-      "impressions": 405,
-      "position": 14.444444444444445
+      "impressions": 412,
+      "position": 14.237864077669903
     },
     "https://sani.co.za/car-rental-vehicles/economy/": {
       "clicks": 3,
-      "impressions": 635,
-      "position": 19.33543307086614
+      "impressions": 607,
+      "position": 19.200988467874794
     },
     "https://sani.co.za/car-rental-vehicles/people-carrier-minivan/": {
-      "clicks": 69,
-      "impressions": 3601,
-      "position": 15.464593168564289
+      "clicks": 72,
+      "impressions": 3593,
+      "position": 15.300862788755914
     },
     "https://sani.co.za/car-rental-vehicles/premium/": {
-      "clicks": 11,
-      "impressions": 1637,
-      "position": 14.918142944410507
+      "clicks": 12,
+      "impressions": 1610,
+      "position": 14.836024844720496
     },
     "https://sani.co.za/car-rental-vehicles/sedan/": {
       "clicks": 2,
-      "impressions": 544,
-      "position": 26.895220588235293
+      "impressions": 527,
+      "position": 26.973434535104364
     },
     "https://sani.co.za/car-rental-vehicles/suv/": {
-      "clicks": 18,
-      "impressions": 1164,
-      "position": 19.980240549828178
+      "clicks": 17,
+      "impressions": 1158,
+      "position": 19.79188255613126
     },
     "https://sani.co.za/car-rental/": {
       "clicks": 3,
-      "impressions": 333,
-      "position": 31.546546546546548
+      "impressions": 345,
+      "position": 29.33623188405797
     },
     "https://sani.co.za/car-rental/bloemfontein-airport-bram-fisher/": {
-      "clicks": 43,
-      "impressions": 2817,
-      "position": 7.821086261980831
+      "clicks": 42,
+      "impressions": 2766,
+      "position": 7.773318872017353
     },
     "https://sani.co.za/car-rental/cape-town-city-centre-green-point/": {
-      "clicks": 94,
-      "impressions": 10753,
-      "position": 8.826653027062214
+      "clicks": 96,
+      "impressions": 10702,
+      "position": 8.788263875911046
     },
     "https://sani.co.za/car-rental/cape-town-industria-off-airport/": {
-      "clicks": 27,
-      "impressions": 5741,
-      "position": 4.1541543285141955
+      "clicks": 24,
+      "impressions": 5672,
+      "position": 4.19675599435825
     },
     "https://sani.co.za/car-rental/cape-town-int-airport/": {
-      "clicks": 1441,
-      "impressions": 49044,
-      "position": 6.914240274039638
+      "clicks": 1437,
+      "impressions": 48902,
+      "position": 6.950104290213079
     },
     "https://sani.co.za/car-rental/centurion/": {
-      "clicks": 262,
-      "impressions": 23405,
-      "position": 3.5261696218756677
+      "clicks": 257,
+      "impressions": 23626,
+      "position": 3.497079488698891
     },
     "https://sani.co.za/car-rental/durban-airport-int-king-shaka/": {
-      "clicks": 478,
-      "impressions": 23914,
-      "position": 8.147570460817931
+      "clicks": 481,
+      "impressions": 23795,
+      "position": 8.238579533515445
     },
     "https://sani.co.za/car-rental/durban-city/": {
       "clicks": 22,
-      "impressions": 3369,
-      "position": 12.609676461858118
+      "impressions": 3392,
+      "position": 12.521521226415095
     },
     "https://sani.co.za/car-rental/east-london-airport-king-phalo/": {
-      "clicks": 174,
-      "impressions": 10229,
-      "position": 5.263368853260339
+      "clicks": 171,
+      "impressions": 10265,
+      "position": 5.302581587920117
     },
     "https://sani.co.za/car-rental/east-london-city-centre/": {
       "clicks": 23,
-      "impressions": 2944,
-      "position": 9.559782608695652
+      "impressions": 2928,
+      "position": 9.751024590163935
     },
     "https://sani.co.za/car-rental/eastgate-hoedspruit-airport-meet-greet/": {
       "clicks": 2,
-      "impressions": 69,
-      "position": 14.797101449275363
+      "impressions": 72,
+      "position": 14.51388888888889
     },
     "https://sani.co.za/car-rental/george-airport/": {
-      "clicks": 71,
-      "impressions": 5070,
-      "position": 11.08560157790927
+      "clicks": 70,
+      "impressions": 5002,
+      "position": 11.187524990003999
     },
     "https://sani.co.za/car-rental/hoedspruit-town-centre/": {
-      "clicks": 81,
-      "impressions": 2558,
-      "position": 4.808444096950742
+      "clicks": 83,
+      "impressions": 2570,
+      "position": 4.721789883268483
     },
     "https://sani.co.za/car-rental/johannesburg-int-airport-or-tambo/": {
-      "clicks": 1137,
-      "impressions": 64992,
-      "position": 6.799359921221074
+      "clicks": 1124,
+      "impressions": 64693,
+      "position": 6.884547014360131
     },
     "https://sani.co.za/car-rental/kathu-town-centre/": {
-      "clicks": 56,
-      "impressions": 2288,
-      "position": 5.4899475524475525
+      "clicks": 53,
+      "impressions": 2234,
+      "position": 5.427484333034915
     },
     "https://sani.co.za/car-rental/lanseria-int-airport/": {
-      "clicks": 58,
-      "impressions": 5371,
-      "position": 10.900949543846583
+      "clicks": 57,
+      "impressions": 5294,
+      "position": 10.979032867397054
     },
     "https://sani.co.za/car-rental/mthatha-airport-mthatha-matanzima/": {
-      "clicks": 52,
-      "impressions": 3746,
-      "position": 7.87293112653497
+      "clicks": 50,
+      "impressions": 3773,
+      "position": 7.883646965279619
     },
     "https://sani.co.za/car-rental/nelspruit-airport-kruger-mpumalanga/": {
-      "clicks": 198,
-      "impressions": 7302,
-      "position": 6.31169542591071
+      "clicks": 192,
+      "impressions": 7217,
+      "position": 6.287377026465291
     },
     "https://sani.co.za/car-rental/pietermaritzburg-2/": {
-      "clicks": 33,
-      "impressions": 845,
-      "position": 11.646153846153846
+      "clicks": 34,
+      "impressions": 851,
+      "position": 11.419506462984724
     },
     "https://sani.co.za/car-rental/pinetown/": {
-      "clicks": 39,
-      "impressions": 5022,
-      "position": 11.79689366786141
+      "clicks": 40,
+      "impressions": 5001,
+      "position": 11.719656068786243
     },
     "https://sani.co.za/car-rental/polokwane-int-airport/": {
-      "clicks": 137,
-      "impressions": 6734,
-      "position": 4.630828630828631
+      "clicks": 135,
+      "impressions": 6689,
+      "position": 4.654058902676035
     },
     "https://sani.co.za/car-rental/port-elizabeth-gqeberha-dawid-stuurman-airport/": {
-      "clicks": 479,
-      "impressions": 20019,
-      "position": 7.02552575053699
+      "clicks": 477,
+      "impressions": 19964,
+      "position": 7.102083750751352
     },
     "https://sani.co.za/car-rental/port-elizabeth-gqeberha-walmer/": {
-      "clicks": 79,
-      "impressions": 5765,
-      "position": 10.94431916738942
+      "clicks": 82,
+      "impressions": 5768,
+      "position": 11.177011095700417
     },
     "https://sani.co.za/car-rental/pretoria-hatfield/": {
-      "clicks": 128,
-      "impressions": 13333,
-      "position": 8.980124503112577
+      "clicks": 124,
+      "impressions": 13115,
+      "position": 8.904231795653832
     },
     "https://sani.co.za/car-rental/randburg-johannesburg/": {
-      "clicks": 122,
-      "impressions": 24101,
-      "position": 13.058337828305879
+      "clicks": 121,
+      "impressions": 24091,
+      "position": 13.013033913079573
     },
     "https://sani.co.za/car-rental/rustenburg/": {
-      "clicks": 76,
-      "impressions": 4603,
-      "position": 6.845970019552466
+      "clicks": 72,
+      "impressions": 4592,
+      "position": 6.824259581881533
     },
     "https://sani.co.za/car-rental/sandton-city-radisson-blue-gautrain/": {
-      "clicks": 135,
-      "impressions": 13198,
-      "position": 2.966131232004849
+      "clicks": 136,
+      "impressions": 13169,
+      "position": 2.956792467157719
     },
     "https://sani.co.za/car-rental/umhlanga-durban/": {
-      "clicks": 54,
-      "impressions": 5131,
-      "position": 5.929448450594426
+      "clicks": 53,
+      "impressions": 5146,
+      "position": 5.967741935483871
     },
     "https://sani.co.za/contact/": {
-      "clicks": 196,
-      "impressions": 22861,
-      "position": 4.447443243952582
+      "clicks": 193,
+      "impressions": 22757,
+      "position": 4.437140220591466
     },
     "https://sani.co.za/faq/": {
-      "clicks": 172,
-      "impressions": 6802,
-      "position": 6.8150543957659515
+      "clicks": 174,
+      "impressions": 6809,
+      "position": 6.826993684828903
+    },
+    "https://sani.co.za/locations/cape-town-city-centre-green-point/": {
+      "clicks": 1,
+      "impressions": 1,
+      "position": 1
     },
     "https://sani.co.za/locations/cape-town-city/": {
-      "clicks": 385,
-      "impressions": 16977,
-      "position": 2.58820757495435
+      "clicks": 380,
+      "impressions": 16943,
+      "position": 2.5777607271439535
     },
     "https://sani.co.za/locations/lanseria-international-airport/": {
       "clicks": 103,
-      "impressions": 8574,
-      "position": 2.6179146256123165
+      "impressions": 8454,
+      "position": 2.6282233262361014
     },
     "https://sani.co.za/locations/mthatha-matanzima-airport/": {
       "clicks": 35,
-      "impressions": 3595,
-      "position": 2.346314325452017
+      "impressions": 3646,
+      "position": 2.3346132748217228
     },
     "https://sani.co.za/locations/pinetown/": {
-      "clicks": 55,
-      "impressions": 4977,
-      "position": 2.9566003616636527
+      "clicks": 53,
+      "impressions": 5012,
+      "position": 2.9297685554668798
     },
     "https://sani.co.za/locations/randburg/": {
-      "clicks": 154,
-      "impressions": 15013,
-      "position": 3.032238726437088
+      "clicks": 162,
+      "impressions": 14968,
+      "position": 3.02632282202031
     },
     "https://sani.co.za/locations/rustenburg/": {
-      "clicks": 74,
-      "impressions": 5223,
-      "position": 2.3990044035994638
+      "clicks": 73,
+      "impressions": 5257,
+      "position": 2.3859615750428
     },
     "https://sani.co.za/monthly-mobility/": {
-      "clicks": 326,
-      "impressions": 20071,
-      "position": 10.97503861292412
+      "clicks": 344,
+      "impressions": 20754,
+      "position": 10.875590247663101
     },
     "https://sani.co.za/our-vehicles/": {
-      "clicks": 137,
-      "impressions": 27903,
-      "position": 6.229581048632763
+      "clicks": 133,
+      "impressions": 27441,
+      "position": 6.268175358040888
     },
     "https://sani.co.za/our-vehicles/b6-armoured-toyota-fortuner-4x4-for-rent/": {
       "clicks": 6,
-      "impressions": 295,
-      "position": 11.789830508474576
+      "impressions": 293,
+      "position": 11.566552901023892
     },
     "https://sani.co.za/our-vehicles/bmw-3-series-or-similar-for-rent/": {
       "clicks": 1,
-      "impressions": 36,
-      "position": 11.472222222222221
+      "impressions": 50,
+      "position": 9.06
     },
     "https://sani.co.za/our-vehicles/bmw-3-series-or-x1-or-x2-for-rent/": {
-      "clicks": 13,
-      "impressions": 352,
-      "position": 8.948863636363637
+      "clicks": 14,
+      "impressions": 355,
+      "position": 8.830985915492958
     },
     "https://sani.co.za/our-vehicles/bmw-5-series-for-rent/": {
       "clicks": 1,
@@ -1192,279 +1193,284 @@
       "position": 17.3125
     },
     "https://sani.co.za/our-vehicles/bmw-g45-x3-m50-xdrive-sav-for-rent/": {
-      "clicks": 2,
-      "impressions": 50,
-      "position": 9.14
+      "clicks": 3,
+      "impressions": 52,
+      "position": 8.961538461538462
     },
     "https://sani.co.za/our-vehicles/bmw-m3-competition-awd-for-rent/": {
-      "clicks": 38,
-      "impressions": 637,
-      "position": 4.868131868131869
+      "clicks": 37,
+      "impressions": 624,
+      "position": 4.862179487179487
     },
     "https://sani.co.za/our-vehicles/bmw-m4-competition-convertible-awd-for-rent/": {
-      "clicks": 21,
-      "impressions": 700,
-      "position": 6.44
+      "clicks": 20,
+      "impressions": 709,
+      "position": 6.461212976022567
+    },
+    "https://sani.co.za/our-vehicles/bmw-m440i-xdrive-convertible-for-rent/": {
+      "clicks": 1,
+      "impressions": 20,
+      "position": 10
     },
     "https://sani.co.za/our-vehicles/bmw-x3-new-2025-for-rent/": {
       "clicks": 7,
-      "impressions": 121,
-      "position": 8.793388429752067
+      "impressions": 126,
+      "position": 8.555555555555555
     },
     "https://sani.co.za/our-vehicles/bmw-x3-or-similar-for-rent/": {
       "clicks": 4,
       "impressions": 264,
-      "position": 7.666666666666667
+      "position": 7.6856060606060606
     },
     "https://sani.co.za/our-vehicles/bmw-x5-xdrive30d-for-rent/": {
       "clicks": 3,
-      "impressions": 153,
-      "position": 9.57516339869281
+      "impressions": 147,
+      "position": 9.748299319727892
     },
     "https://sani.co.za/our-vehicles/bmw-x5m-competition-for-rent/": {
       "clicks": 5,
-      "impressions": 106,
-      "position": 13.877358490566039
+      "impressions": 107,
+      "position": 13.766355140186915
     },
     "https://sani.co.za/our-vehicles/citroen-aircross-max-or-similar-for-rent/": {
       "clicks": 9,
-      "impressions": 218,
-      "position": 5.610091743119266
+      "impressions": 214,
+      "position": 5.52803738317757
     },
     "https://sani.co.za/our-vehicles/citroen-aircross-plus-or-similar-for-rent/": {
       "clicks": 8,
-      "impressions": 350,
-      "position": 5.042857142857143
+      "impressions": 344,
+      "position": 5.0523255813953485
     },
     "https://sani.co.za/our-vehicles/fiat-doblo-lwb-for-rent/": {
       "clicks": 2,
-      "impressions": 88,
-      "position": 10.318181818181818
+      "impressions": 85,
+      "position": 10.105882352941176
     },
     "https://sani.co.za/our-vehicles/gwm-steed-single-cab-4x2-for-rent/": {
       "clicks": 1,
-      "impressions": 220,
-      "position": 9.604545454545455
+      "impressions": 217,
+      "position": 9.391705069124423
     },
     "https://sani.co.za/our-vehicles/hyundai-staria-or-similar-for-rent/": {
-      "clicks": 126,
-      "impressions": 2900,
-      "position": 5.035517241379311
+      "clicks": 127,
+      "impressions": 2940,
+      "position": 4.9982993197278915
     },
     "https://sani.co.za/our-vehicles/jeep-wrangler-4x4-for-rent/": {
       "clicks": 2,
-      "impressions": 118,
-      "position": 10.440677966101696
+      "impressions": 126,
+      "position": 10.126984126984127
     },
     "https://sani.co.za/our-vehicles/land-rover-defender-110-d250-for-rent/": {
       "clicks": 9,
-      "impressions": 421,
-      "position": 8.270783847980997
+      "impressions": 424,
+      "position": 8.318396226415095
     },
     "https://sani.co.za/our-vehicles/mercedes-benz-c200-or-similar-for-rent/": {
-      "clicks": 3,
+      "clicks": 4,
       "impressions": 269,
-      "position": 9.646840148698885
+      "position": 9.628252788104088
     },
     "https://sani.co.za/our-vehicles/mercedes-benz-c220d-amg-line-for-rent/": {
       "clicks": 3,
-      "impressions": 80,
-      "position": 6.85
+      "impressions": 84,
+      "position": 6.880952380952381
     },
     "https://sani.co.za/our-vehicles/mercedes-benz-v-class-250d-for-rent/": {
-      "clicks": 67,
-      "impressions": 4680,
-      "position": 7.975213675213675
+      "clicks": 68,
+      "impressions": 4659,
+      "position": 7.915432496243829
     },
     "https://sani.co.za/our-vehicles/peugeot-landtrek-double-cab-4x4-or-similar-for-rent/": {
       "clicks": 9,
-      "impressions": 172,
-      "position": 5.273255813953488
+      "impressions": 173,
+      "position": 5.265895953757226
     },
     "https://sani.co.za/our-vehicles/range-rover-sport-awd-3-0d-for-rent/": {
       "clicks": 4,
-      "impressions": 269,
-      "position": 11.724907063197026
+      "impressions": 267,
+      "position": 11.659176029962547
     },
     "https://sani.co.za/our-vehicles/suzuki-ertiga-or-similar-for-rent/": {
-      "clicks": 16,
-      "impressions": 2972,
-      "position": 3.2923956931359353
+      "clicks": 15,
+      "impressions": 3014,
+      "position": 3.3115461181154613
     },
     "https://sani.co.za/our-vehicles/toyota-corolla-cross-or-similar-for-rent/": {
       "clicks": 16,
-      "impressions": 568,
-      "position": 7.117957746478873
+      "impressions": 559,
+      "position": 6.815742397137746
     },
     "https://sani.co.za/our-vehicles/toyota-fortuner-4x2-for-rent/": {
       "clicks": 14,
-      "impressions": 683,
-      "position": 9.464128843338214
+      "impressions": 686,
+      "position": 9.412536443148689
     },
     "https://sani.co.za/our-vehicles/toyota-hiace-2-5d-14-seater-for-rent/": {
       "clicks": 10,
       "impressions": 239,
-      "position": 8.146443514644352
+      "position": 8.09623430962343
     },
     "https://sani.co.za/our-vehicles/toyota-hilux-double-cab-4x4-equipped-for-rent/": {
       "clicks": 1,
-      "impressions": 246,
-      "position": 15.028455284552846
+      "impressions": 241,
+      "position": 14.190871369294605
     },
     "https://sani.co.za/our-vehicles/toyota-hilux-double-cab-4x4-or-similar-for-rent/": {
       "clicks": 11,
-      "impressions": 759,
-      "position": 11.483530961791832
+      "impressions": 742,
+      "position": 11.59433962264151
     },
     "https://sani.co.za/our-vehicles/toyota-hilux-single-cab-4x4-or-similar-for-rent/": {
       "clicks": 2,
-      "impressions": 190,
-      "position": 14.289473684210526
+      "impressions": 188,
+      "position": 13.941489361702128
     },
     "https://sani.co.za/our-vehicles/toyota-hilux-single-cab-vvti-for-rent/": {
       "clicks": 1,
-      "impressions": 127,
-      "position": 19.724409448818896
+      "impressions": 124,
+      "position": 18.943548387096776
     },
     "https://sani.co.za/our-vehicles/toyota-land-cruiser-300-3-3d-zx-for-rent/": {
-      "clicks": 20,
-      "impressions": 460,
-      "position": 7.567391304347826
+      "clicks": 19,
+      "impressions": 458,
+      "position": 7.567685589519651
     },
     "https://sani.co.za/our-vehicles/toyota-land-cruiser-fj-gx-4x4-for-rent/": {
       "clicks": 10,
-      "impressions": 197,
-      "position": 6.2944162436548226
+      "impressions": 204,
+      "position": 6.161764705882353
     },
     "https://sani.co.za/our-vehicles/toyota-quantum-11-seater-for-rent/": {
-      "clicks": 34,
-      "impressions": 1527,
-      "position": 8.296660117878194
+      "clicks": 33,
+      "impressions": 1511,
+      "position": 8.468563864990074
     },
     "https://sani.co.za/our-vehicles/toyota-rumion-for-rent/": {
       "clicks": 4,
-      "impressions": 289,
-      "position": 9.498269896193772
+      "impressions": 290,
+      "position": 9.417241379310346
     },
     "https://sani.co.za/our-vehicles/toyota-starlet-or-similar-for-rent/": {
       "clicks": 9,
-      "impressions": 507,
-      "position": 12.497041420118343
+      "impressions": 494,
+      "position": 12.309716599190283
     },
     "https://sani.co.za/our-vehicles/toyota-vitz-at-or-similar-for-rent/": {
       "clicks": 8,
-      "impressions": 198,
-      "position": 7.252525252525253
+      "impressions": 199,
+      "position": 7.226130653266332
     },
     "https://sani.co.za/our-vehicles/toyota-vitz-mt-or-similar-for-rent/": {
       "clicks": 2,
-      "impressions": 314,
-      "position": 17.65286624203822
+      "impressions": 309,
+      "position": 17.611650485436893
     },
     "https://sani.co.za/our-vehicles/vw-golf-r-dsg-for-rent/": {
       "clicks": 28,
-      "impressions": 559,
-      "position": 5.552772808586762
+      "impressions": 555,
+      "position": 5.500900900900901
     },
     "https://sani.co.za/our-vehicles/vw-polo-tsi-dsg-or-similar-for-rent/": {
-      "clicks": 29,
-      "impressions": 1767,
-      "position": 6.219581211092247
+      "clicks": 28,
+      "impressions": 1781,
+      "position": 6.174059517125211
     },
     "https://sani.co.za/our-vehicles/vw-polo-vivo-tiptronic-or-similar-for-rent/": {
       "clicks": 13,
-      "impressions": 440,
-      "position": 7.463636363636364
+      "impressions": 438,
+      "position": 7.5228310502283104
     },
     "https://sani.co.za/pre-approval-credit-check/": {
-      "clicks": 51,
-      "impressions": 671,
-      "position": 5.371087928464978
+      "clicks": 52,
+      "impressions": 667,
+      "position": 5.254872563718141
     },
     "https://sani.co.za/press-release/drive-more-pay-less-why-sani-sixt-monthly-car-rentals-are-the-smartest-way-to-hit-the-road/": {
-      "clicks": 2,
-      "impressions": 795,
-      "position": 9.357232704402517
+      "clicks": 3,
+      "impressions": 779,
+      "position": 9.436456996148909
     },
     "https://sani.co.za/press-release/sani-car-rental-south-africa-partners-with-international-mobility-provider-sixt/": {
-      "clicks": 16,
-      "impressions": 976,
-      "position": 7.155737704918033
+      "clicks": 15,
+      "impressions": 926,
+      "position": 7.079913606911447
     },
     "https://sani.co.za/press-release/sani-sixt-rolls-out-premium-fleet-experience-luxury-power-and-style-on-every-drive/": {
       "clicks": 2,
-      "impressions": 3942,
-      "position": 10.316590563165907
+      "impressions": 3922,
+      "position": 10.312595614482406
     },
     "https://sani.co.za/press-releases/": {
       "clicks": 1,
-      "impressions": 803,
-      "position": 12.12826899128269
+      "impressions": 771,
+      "position": 12.294422827496758
     },
     "https://sani.co.za/privacy-policy/": {
-      "clicks": 3,
-      "impressions": 142,
-      "position": 10.373239436619718
+      "clicks": 2,
+      "impressions": 138,
+      "position": 10.492753623188406
     },
     "https://sani.co.za/rental-terms-conditions/": {
       "clicks": 118,
-      "impressions": 3524,
-      "position": 7.22616345062429
+      "impressions": 3517,
+      "position": 7.237986920671027
     },
     "https://sani.co.za/sani-adventure/": {
-      "clicks": 117,
-      "impressions": 6082,
-      "position": 12.050641236435384
+      "clicks": 116,
+      "impressions": 6013,
+      "position": 12.129386329619159
     },
     "https://sani.co.za/sani-premium/": {
-      "clicks": 64,
-      "impressions": 7972,
-      "position": 10.423482187656798
+      "clicks": 59,
+      "impressions": 7881,
+      "position": 10.510214439791904
     },
     "https://sani.co.za/sani-royalty-customer-services/": {
       "clicks": 6,
-      "impressions": 740,
-      "position": 9.154054054054054
+      "impressions": 734,
+      "position": 9.216621253405995
     },
     "https://sani.co.za/sani-royalty-redeem-or-make-a-reservation/": {
       "clicks": 2,
-      "impressions": 618,
-      "position": 13.35598705501618
+      "impressions": 604,
+      "position": 13.402317880794701
     },
     "https://sani.co.za/sani-royalty/": {
-      "clicks": 15,
-      "impressions": 646,
-      "position": 12.775541795665635
+      "clicks": 14,
+      "impressions": 645,
+      "position": 12.756589147286821
     },
     "https://sani.co.za/speed-up-collecting-your-rental-car/": {
       "clicks": 6,
-      "impressions": 233,
-      "position": 22.536480686695278
+      "impressions": 236,
+      "position": 22.190677966101696
     },
     "https://sani.co.za/terms-of-use/": {
       "clicks": 6,
-      "impressions": 268,
-      "position": 5.835820895522388
+      "impressions": 260,
+      "position": 5.776923076923077
     },
     "https://sani.co.za/unlimited-kilometres/": {
-      "clicks": 173,
-      "impressions": 8131,
-      "position": 7.559463780592793
+      "clicks": 170,
+      "impressions": 8044,
+      "position": 7.601939333664843
     },
     "https://sani.co.za/zero-holding-deposit/": {
-      "clicks": 775,
-      "impressions": 13066,
-      "position": 5.8215215061992955
+      "clicks": 781,
+      "impressions": 13094,
+      "position": 5.82304872460669
     },
     "https://support.sani.co.za/": {
       "clicks": 1,
-      "impressions": 290,
-      "position": 9.424137931034483
+      "impressions": 301,
+      "position": 9.401993355481727
     },
     "https://support.sani.co.za/articles/how-do-i-extend-my-rental": {
       "clicks": 5,
-      "impressions": 46,
-      "position": 5.521739130434782
+      "impressions": 47,
+      "position": 5.638297872340425
     },
     "https://support.sani.co.za/articles/how-old-do-i-need-to-be-in-order-to-rent-a-car-from-sani-car-rental": {
       "clicks": 1,
@@ -1473,13 +1479,13 @@
     },
     "https://support.sani.co.za/articles/what-deposit-do-i-need-to-pay-in-order-to-secure-my-car-rental": {
       "clicks": 5,
-      "impressions": 254,
-      "position": 8.653543307086615
+      "impressions": 255,
+      "position": 8.623529411764705
     },
     "https://support.sani.co.za/articles/what-is-a-sponsored-rental": {
       "clicks": 2,
-      "impressions": 44,
-      "position": 5.840909090909091
+      "impressions": 47,
+      "position": 6.170212765957447
     },
     "https://support.sani.co.za/articles/what-payment-methods-do-you-accept": {
       "clicks": 1,
@@ -1488,20 +1494,20 @@
     },
     "https://support.sani.co.za/articles?category=general": {
       "clicks": 1,
-      "impressions": 21,
-      "position": 11.80952380952381
+      "impressions": 23,
+      "position": 11.521739130434783
     },
     "https://www.sani.co.za/": {
-      "clicks": 495,
-      "impressions": 24334,
-      "position": 2.505506698446618
+      "clicks": 493,
+      "impressions": 24187,
+      "position": 2.4917104229544798
     }
   },
   "pages_current": {
     "http://sani.co.za/": {
       "clicks": 1,
-      "impressions": 25,
-      "position": 1.56
+      "impressions": 30,
+      "position": 1.6
     },
     "http://www.sani.co.za/": {
       "clicks": 0,
@@ -1515,53 +1521,53 @@
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046300-can-i-cancel-my-reservation-": {
       "clicks": 0,
-      "impressions": 45,
-      "position": 4.5777777777777775
+      "impressions": 55,
+      "position": 4.4363636363636365
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046301-how-old-do-i-need-to-be-in-order-to-rent-a-car-from-sani-car-rental-": {
       "clicks": 3,
-      "impressions": 217,
-      "position": 7.709677419354839
+      "impressions": 231,
+      "position": 7.744588744588745
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046303-what-are-the-additional-rental-costs-": {
       "clicks": 0,
-      "impressions": 56,
-      "position": 5.071428571428571
+      "impressions": 55,
+      "position": 5
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046304-what-deposit-do-i-need-to-pay-in-order-to-secure-my-car-rental-": {
       "clicks": 2,
       "impressions": 154,
-      "position": 7.694805194805195
+      "position": 7.577922077922078
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046305-what-payment-methods-do-you-accept-": {
       "clicks": 6,
       "impressions": 122,
-      "position": 4.131147540983607
+      "position": 4.3770491803278695
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046306-what-procedure-must-i-follow-if-i-have-an-accident-with-my-sani-rental-vehicle-": {
       "clicks": 3,
-      "impressions": 27,
-      "position": 5.037037037037037
+      "impressions": 30,
+      "position": 5.233333333333333
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046307-what-type-of-driver-s-licence-do-i-need-": {
       "clicks": 1,
-      "impressions": 633,
-      "position": 8.257503949447077
+      "impressions": 627,
+      "position": 8.288676236044658
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046310-what-is-a-sponsored-rental-": {
       "clicks": 4,
-      "impressions": 36,
-      "position": 3.0277777777777777
+      "impressions": 32,
+      "position": 3.15625
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046311-how-long-does-it-take-to-receive-my-deposit-after-returning-the-rental-vehicle-": {
       "clicks": 1,
-      "impressions": 304,
-      "position": 4.523026315789474
+      "impressions": 326,
+      "position": 4.585889570552148
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046314-how-do-i-extend-my-rental-": {
-      "clicks": 2,
-      "impressions": 33,
-      "position": 5.090909090909091
+      "clicks": 3,
+      "impressions": 40,
+      "position": 5
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046315-why-do-i-have-to-pay-for-an-airport-surcharge-fee-": {
       "clicks": 0,
@@ -1570,53 +1576,58 @@
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046317-what-is-your-refuelling-policy-": {
       "clicks": 0,
-      "impressions": 35,
-      "position": 4.657142857142857
+      "impressions": 36,
+      "position": 4.611111111111111
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046318-why-do-i-need-to-return-the-vehicle-full-of-fuel-": {
       "clicks": 2,
-      "impressions": 29,
-      "position": 6.586206896551724
+      "impressions": 26,
+      "position": 6.461538461538462
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046320-when-would-i-pay-a-valet-charge-": {
       "clicks": 1,
-      "impressions": 12,
-      "position": 3.75
+      "impressions": 10,
+      "position": 4
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000046324-what-will-i-need-when-collecting-my-vehicle-": {
       "clicks": 1,
-      "impressions": 82,
-      "position": 5.219512195121951
+      "impressions": 96,
+      "position": 4.9375
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000182220-why-do-i-need-to-return-the-vehicle-full-of-fuel-": {
       "clicks": 0,
       "impressions": 31,
-      "position": 6.645161290322581
+      "position": 6.870967741935484
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000182221-what-is-a-bank-authorisation-": {
-      "clicks": 0,
-      "impressions": 24,
-      "position": 5.708333333333333
+      "clicks": 1,
+      "impressions": 44,
+      "position": 6
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000242885-what-is-pre-authorization-hold": {
       "clicks": 0,
-      "impressions": 16,
-      "position": 4.3125
+      "impressions": 19,
+      "position": 4.2631578947368425
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000242886-what-is-a-location-surcharge": {
       "clicks": 0,
-      "impressions": 3,
-      "position": 1.6666666666666665
+      "impressions": 4,
+      "position": 1.75
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000242889-what-is-a-damage-admin-fee-": {
       "clicks": 1,
-      "impressions": 10,
-      "position": 5
+      "impressions": 15,
+      "position": 5.533333333333333
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000242890-how-long-does-a-refund-take-": {
       "clicks": 0,
       "impressions": 28,
-      "position": 7.214285714285714
+      "position": 6.928571428571429
+    },
+    "https://helpdesk.sani.co.za/support/solutions/articles/151000242891-how-does-one-get-a-hold-of-sani-": {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000242895-what-is-a-sponsored-rental-": {
       "clicks": 0,
@@ -1625,38 +1636,38 @@
     },
     "https://helpdesk.sani.co.za/support/solutions/articles/151000242898-what-is-the-minimum-deposit-fee-": {
       "clicks": 0,
-      "impressions": 3,
-      "position": 7.666666666666667
+      "impressions": 4,
+      "position": 6
     },
     "https://helpdesk.sani.co.za/support/solutions/folders/151000285234": {
       "clicks": 0,
-      "impressions": 7,
-      "position": 7.714285714285714
+      "impressions": 9,
+      "position": 8
     },
     "https://metric.sani.co.za/ns.html?id=GTM-PVH8GDC": {
       "clicks": 0,
-      "impressions": 38,
-      "position": 15.289473684210526
+      "impressions": 39,
+      "position": 15.076923076923077
     },
     "https://mta-sts.sani.co.za/": {
       "clicks": 0,
-      "impressions": 18,
-      "position": 15.666666666666666
+      "impressions": 22,
+      "position": 16.31818181818182
     },
     "https://sani.co.za/": {
-      "clicks": 1104,
-      "impressions": 31117,
-      "position": 7.345759552656104
+      "clicks": 1117,
+      "impressions": 32364,
+      "position": 7.359380793474231
     },
     "https://sani.co.za/about-sani-sixt-rent-a-car/": {
-      "clicks": 6,
-      "impressions": 338,
-      "position": 7.079881656804734
+      "clicks": 7,
+      "impressions": 352,
+      "position": 7.025568181818182
     },
     "https://sani.co.za/black-economic-empowerment/": {
       "clicks": 0,
-      "impressions": 53,
-      "position": 10.88679245283019
+      "impressions": 52,
+      "position": 10.711538461538462
     },
     "https://sani.co.za/blog-category/eastern-cape/": {
       "clicks": 0,
@@ -1665,23 +1676,18 @@
     },
     "https://sani.co.za/blog-category/free-state/": {
       "clicks": 0,
-      "impressions": 24,
-      "position": 10.083333333333334
+      "impressions": 22,
+      "position": 9.454545454545455
     },
     "https://sani.co.za/blog-category/gauteng/": {
       "clicks": 0,
-      "impressions": 97,
-      "position": 10.144329896907216
+      "impressions": 99,
+      "position": 10.121212121212121
     },
     "https://sani.co.za/blog-category/kwazulu-natal/": {
       "clicks": 0,
-      "impressions": 9,
-      "position": 12.11111111111111
-    },
-    "https://sani.co.za/blog-category/limpopo/": {
-      "clicks": 0,
-      "impressions": 1,
-      "position": 11
+      "impressions": 10,
+      "position": 11.8
     },
     "https://sani.co.za/blog-category/mpumalanga/": {
       "clicks": 0,
@@ -1690,28 +1696,28 @@
     },
     "https://sani.co.za/blog-category/western-cape/": {
       "clicks": 0,
-      "impressions": 32,
-      "position": 11.46875
+      "impressions": 34,
+      "position": 11.382352941176471
     },
     "https://sani.co.za/blog/": {
       "clicks": 0,
       "impressions": 3,
-      "position": 11.666666666666666
+      "position": 8.666666666666668
     },
     "https://sani.co.za/blog/a-first-timers-guide-to-kruger-national-park-by-self-drive/": {
       "clicks": 0,
-      "impressions": 30,
-      "position": 10.933333333333334
+      "impressions": 34,
+      "position": 11.352941176470589
     },
     "https://sani.co.za/blog/a-guide-to-addo-elephant-national-park/": {
       "clicks": 0,
-      "impressions": 1,
-      "position": 7
+      "impressions": 2,
+      "position": 4
     },
     "https://sani.co.za/blog/a-guide-to-exploring-the-midlands-meander-route-with-sani-car-rental/": {
       "clicks": 0,
-      "impressions": 10,
-      "position": 7.1
+      "impressions": 7,
+      "position": 8.428571428571429
     },
     "https://sani.co.za/blog/a-guide-to-the-cape-point-nature-reserve/": {
       "clicks": 0,
@@ -1720,18 +1726,18 @@
     },
     "https://sani.co.za/blog/a-guide-to-the-cradle-of-humankind-world-heritage-site/": {
       "clicks": 0,
-      "impressions": 17,
-      "position": 74.11764705882354
+      "impressions": 21,
+      "position": 76.47619047619048
     },
     "https://sani.co.za/blog/a-guide-to-the-durban-beachfront/": {
       "clicks": 0,
-      "impressions": 59,
-      "position": 10.288135593220339
+      "impressions": 45,
+      "position": 11.266666666666667
     },
     "https://sani.co.za/blog/a-guide-to-the-golden-gate-highlands-national-park-in-the-free-state/": {
       "clicks": 0,
       "impressions": 53,
-      "position": 14.452830188679245
+      "position": 15.830188679245284
     },
     "https://sani.co.za/blog/a-guide-to-the-maboneng-precinct-in-johannesburg/": {
       "clicks": 0,
@@ -1740,68 +1746,68 @@
     },
     "https://sani.co.za/blog/a-guide-to-the-soweto-township/": {
       "clicks": 0,
-      "impressions": 149,
-      "position": 16.496644295302012
+      "impressions": 158,
+      "position": 19.81645569620253
     },
     "https://sani.co.za/blog/a-recommended-road-trip-exploring-the-drakensberg-mountains/": {
       "clicks": 0,
       "impressions": 36,
-      "position": 12.555555555555555
+      "position": 13.444444444444445
     },
     "https://sani.co.za/blog/a-road-trip-to-baviaanskloof-nature-reserve/": {
       "clicks": 0,
-      "impressions": 24,
-      "position": 4.208333333333334
+      "impressions": 22,
+      "position": 4
     },
     "https://sani.co.za/blog/a-road-trip-to-the-west-coast-national-park-in-the-western-cape/": {
       "clicks": 0,
-      "impressions": 4,
-      "position": 16
+      "impressions": 5,
+      "position": 14
     },
     "https://sani.co.za/blog/a-scenic-drive-through-cape-towns-most-breathtaking-routes-where-to-go-with-a-rental-car/": {
       "clicks": 0,
-      "impressions": 36,
-      "position": 29.166666666666668
+      "impressions": 35,
+      "position": 31.02857142857143
     },
     "https://sani.co.za/blog/a-self-drive-city-safari-exploring-johannesburg-with-a-rental-car/": {
       "clicks": 0,
-      "impressions": 80,
-      "position": 10.8375
+      "impressions": 81,
+      "position": 10.962962962962964
     },
     "https://sani.co.za/blog/a-self-drive-guide-to-the-waterberg-limpopos-malaria-free-big-5-safari/": {
       "clicks": 0,
-      "impressions": 39,
-      "position": 7.512820512820513
+      "impressions": 42,
+      "position": 7.404761904761905
     },
     "https://sani.co.za/blog/a-weekend-in-dullstroom-fly-fishing-and-fireside-charm-in-the-mpumalanga-highlands/": {
       "clicks": 0,
-      "impressions": 4,
-      "position": 21
+      "impressions": 2,
+      "position": 32
     },
     "https://sani.co.za/blog/a-weekend-in-paternoster-coastal-charm-and-self-drive-freedom-with-sani-sixt/": {
       "clicks": 0,
-      "impressions": 4,
-      "position": 34.5
+      "impressions": 6,
+      "position": 24.666666666666668
     },
     "https://sani.co.za/blog/adventure-activities-in-ceres-zip-lining-quad-biking-and-more/": {
       "clicks": 0,
-      "impressions": 19,
-      "position": 9.894736842105264
+      "impressions": 17,
+      "position": 10.058823529411764
     },
     "https://sani.co.za/blog/adventures-on-the-tugela-river-white-water-rafting-and-canoeing-expeditions/": {
       "clicks": 0,
-      "impressions": 9,
-      "position": 9.222222222222221
+      "impressions": 10,
+      "position": 8.7
     },
     "https://sani.co.za/blog/african-craft-market-in-rosebank-explore-the-vibrant-african-craft-market-for-unique-souvenirs/": {
       "clicks": 0,
-      "impressions": 17,
-      "position": 5.9411764705882355
+      "impressions": 13,
+      "position": 6.461538461538462
     },
     "https://sani.co.za/blog/african-market-shopping-craft-markets-flea-markets-and-artisanal-goods/": {
       "clicks": 0,
-      "impressions": 33,
-      "position": 23.454545454545453
+      "impressions": 31,
+      "position": 25.70967741935484
     },
     "https://sani.co.za/blog/art-and-culture-in-johannesburg-a-self-drive-tour-of-local-galleries/": {
       "clicks": 0,
@@ -1810,43 +1816,43 @@
     },
     "https://sani.co.za/blog/art-in-motion-a-self-drive-tour-of-gautengs-street-murals-and-public-art-spaces/": {
       "clicks": 0,
-      "impressions": 1,
-      "position": 10
+      "impressions": 2,
+      "position": 6
     },
     "https://sani.co.za/blog/best-outdoor-activities-in-the-western-cape/": {
       "clicks": 0,
-      "impressions": 4,
-      "position": 45.75
+      "impressions": 5,
+      "position": 38.4
     },
     "https://sani.co.za/blog/best-shopping-destinations-in-gauteng/": {
       "clicks": 0,
-      "impressions": 3,
-      "position": 8.333333333333332
+      "impressions": 5,
+      "position": 9.4
     },
     "https://sani.co.za/blog/best-surfing-spots-on-the-western-cape-coast/": {
       "clicks": 0,
-      "impressions": 18,
-      "position": 97.55555555555556
+      "impressions": 15,
+      "position": 97.53333333333333
     },
     "https://sani.co.za/blog/beyond-the-prison-walls-discover-the-history-of-the-famous-robben-island/": {
       "clicks": 0,
-      "impressions": 12,
-      "position": 60.5
+      "impressions": 13,
+      "position": 56.15384615384615
     },
     "https://sani.co.za/blog/beyond-the-winelands-a-self-drive-to-the-cederbergs-secret-swimming-spots/": {
       "clicks": 0,
-      "impressions": 12,
-      "position": 6.083333333333333
+      "impressions": 10,
+      "position": 5.5
     },
     "https://sani.co.za/blog/bird-watching-at-west-coast-national-park-exposing-the-birding-hotspots-and-seasonal-migrations/": {
       "clicks": 0,
       "impressions": 15,
-      "position": 9.333333333333334
+      "position": 9.266666666666667
     },
     "https://sani.co.za/blog/bohemian-vibes-in-johannesburg-explore-the-artsy-and-eclectic-neighbourhood-of-melville-in-johannesburg/": {
       "clicks": 0,
-      "impressions": 520,
-      "position": 12.513461538461538
+      "impressions": 515,
+      "position": 12.605825242718447
     },
     "https://sani.co.za/blog/boulders-beach-and-the-cape-peninsula-a-family-day-trip-guide/": {
       "clicks": 0,
@@ -1855,23 +1861,23 @@
     },
     "https://sani.co.za/blog/budget-friendly-car-rentals-top-money-saving-strategies-for-travelers-in-south-africa/": {
       "clicks": 0,
-      "impressions": 14,
-      "position": 9.214285714285714
+      "impressions": 15,
+      "position": 9.2
     },
     "https://sani.co.za/blog/business-travel-made-simple-sani-sixts-smart-mobility-solutions-for-south-african-professionals/": {
       "clicks": 0,
-      "impressions": 66,
-      "position": 8.424242424242424
+      "impressions": 61,
+      "position": 8.196721311475411
     },
     "https://sani.co.za/blog/cape-towns-best-sunsets-top-spots-for-evening-views/": {
       "clicks": 0,
       "impressions": 11,
-      "position": 39.81818181818182
+      "position": 39.90909090909091
     },
     "https://sani.co.za/blog/cape-towns-historic-districts-exploring-bo-kaap-district-six-and-woodstock/": {
       "clicks": 0,
-      "impressions": 16,
-      "position": 2.875
+      "impressions": 19,
+      "position": 2.5789473684210527
     },
     "https://sani.co.za/blog/castle-of-good-hope-uncover-the-secrets-and-stories-of-the-oldest-surviving-colonial-building-in-south-africa/": {
       "clicks": 0,
@@ -1880,8 +1886,13 @@
     },
     "https://sani.co.za/blog/chapmans-peak-drive-a-drive-through-a-coast-with-a-view/": {
       "clicks": 0,
-      "impressions": 23,
-      "position": 69.78260869565217
+      "impressions": 37,
+      "position": 72.83783783783784
+    },
+    "https://sani.co.za/blog/combine-wine-tasting-with-art-appreciation-in-the-scenic-magaliesberg-region/": {
+      "clicks": 0,
+      "impressions": 2,
+      "position": 7
     },
     "https://sani.co.za/blog/comparing-vehicle-types-choosing-the-perfect-rental-car-for-your-south-african-adventure/": {
       "clicks": 0,
@@ -1890,13 +1901,13 @@
     },
     "https://sani.co.za/blog/cruising-the-midlands-meander-a-self-drive-through-kzns-countryside-charms/": {
       "clicks": 1,
-      "impressions": 165,
-      "position": 9.533333333333333
+      "impressions": 146,
+      "position": 9.876712328767123
     },
     "https://sani.co.za/blog/discover-the-entertainment-dining-and-gaming-options-at-montecasino/": {
       "clicks": 0,
-      "impressions": 28,
-      "position": 28.857142857142858
+      "impressions": 27,
+      "position": 28.51851851851852
     },
     "https://sani.co.za/blog/discovering-hidden-wine-routes-of-the-western-cape-with-sani-sixt/": {
       "clicks": 0,
@@ -1905,48 +1916,48 @@
     },
     "https://sani.co.za/blog/discovering-the-magic-of-isimangaliso-wetland-park/": {
       "clicks": 0,
-      "impressions": 2,
-      "position": 21.5
+      "impressions": 3,
+      "position": 17
     },
     "https://sani.co.za/blog/discovering-vilakazi-street-a-journey-through-sowetos-heart/": {
       "clicks": 0,
-      "impressions": 17,
-      "position": 8.529411764705882
+      "impressions": 18,
+      "position": 12.722222222222221
     },
     "https://sani.co.za/blog/discovering-wine-and-wellness-in-franschhoek/": {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "position": 9
     },
     "https://sani.co.za/blog/dive-into-durbans-marine-world-aquariums-seal-shows-and-shark-encounters/": {
       "clicks": 0,
       "impressions": 74,
-      "position": 4.351351351351351
+      "position": 4.445945945945946
     },
     "https://sani.co.za/blog/driving-etiquette-in-south-africa-tips-for-a-polite-and-smooth-ride/": {
       "clicks": 0,
-      "impressions": 16,
-      "position": 37.875
+      "impressions": 13,
+      "position": 41.46153846153846
     },
     "https://sani.co.za/blog/driving-gautengs-foodie-trail-best-local-eats-you-can-only-find-by-car/": {
       "clicks": 0,
-      "impressions": 4,
-      "position": 4.5
+      "impressions": 3,
+      "position": 3.6666666666666665
     },
     "https://sani.co.za/blog/eco-friendly-driving-tips-for-conscious-travelers-minimising-environmental-impact/": {
       "clicks": 0,
-      "impressions": 2,
-      "position": 15
+      "impressions": 4,
+      "position": 20.25
     },
     "https://sani.co.za/blog/executive-car-rentals-choosing-the-perfect-vehicle-to-impress-and-perform/": {
       "clicks": 0,
-      "impressions": 61,
-      "position": 10.262295081967213
+      "impressions": 50,
+      "position": 10.04
     },
     "https://sani.co.za/blog/explore-south-africas-top-mountain-biking-trails-from-single-tracks-to-scenic-forest-routes/": {
       "clicks": 0,
       "impressions": 6,
-      "position": 69
+      "position": 70.33333333333333
     },
     "https://sani.co.za/blog/explore-the-cultural-and-historic-side-of-stellenbosch-beyond-its-renowned-wineries/": {
       "clicks": 0,
@@ -1955,28 +1966,28 @@
     },
     "https://sani.co.za/blog/exploring-johannesburgs-wildlife-zoos-animal-sanctuaries-and-nature-reserves/": {
       "clicks": 0,
-      "impressions": 66,
-      "position": 10.409090909090908
+      "impressions": 67,
+      "position": 10
     },
     "https://sani.co.za/blog/exploring-pretorias-heritage-sites-by-car-a-self-guided-history-tour/": {
       "clicks": 0,
       "impressions": 5,
-      "position": 9.8
+      "position": 17.8
     },
     "https://sani.co.za/blog/exploring-pretorias-historical-landmarks/": {
       "clicks": 0,
-      "impressions": 31,
-      "position": 7.387096774193548
+      "impressions": 27,
+      "position": 7.814814814814815
     },
     "https://sani.co.za/blog/exploring-south-africas-cities-parking-tips-and-tricks-for-stress-free-urban-travel/": {
       "clicks": 0,
-      "impressions": 8,
-      "position": 10.75
+      "impressions": 7,
+      "position": 10.857142857142858
     },
     "https://sani.co.za/blog/exploring-the-art-route-of-the-western-cape-galleries-studios-and-public-art/": {
       "clicks": 0,
-      "impressions": 5,
-      "position": 14.4
+      "impressions": 4,
+      "position": 12.25
     },
     "https://sani.co.za/blog/exploring-the-best-curry-spots-in-durban/": {
       "clicks": 0,
@@ -1990,18 +2001,18 @@
     },
     "https://sani.co.za/blog/exploring-the-forgotten-ghost-towns-of-the-karoo-a-road-trip-adventure/": {
       "clicks": 1,
-      "impressions": 34,
-      "position": 10.970588235294118
+      "impressions": 32,
+      "position": 11.53125
     },
     "https://sani.co.za/blog/exploring-the-little-karoo-route-62-road-trip-adventures/": {
       "clicks": 0,
-      "impressions": 61,
-      "position": 4.475409836065573
+      "impressions": 55,
+      "position": 4.618181818181818
     },
     "https://sani.co.za/blog/exploring-the-rich-cultural-experiences-of-kwazulu-natal/": {
       "clicks": 0,
       "impressions": 6,
-      "position": 22.666666666666668
+      "position": 23.333333333333332
     },
     "https://sani.co.za/blog/exploring-the-swartland-a-self-drive-through-the-western-capes-dryland-wine-route/": {
       "clicks": 1,
@@ -2010,133 +2021,133 @@
     },
     "https://sani.co.za/blog/exploring-the-vibrant-street-food-scene-in-johannesburg/": {
       "clicks": 0,
-      "impressions": 2,
-      "position": 6.5
+      "impressions": 3,
+      "position": 7
     },
     "https://sani.co.za/blog/exploring-the-wild-coast-in-the-eastern-cape-a-road-trip-itinerary/": {
       "clicks": 0,
       "impressions": 21,
-      "position": 13.904761904761905
+      "position": 11.285714285714286
     },
     "https://sani.co.za/blog/exploring-the-wonder-cave-a-guide-to-its-underground-marvels-and-geological-formations/": {
       "clicks": 0,
-      "impressions": 3,
-      "position": 22.666666666666668
+      "impressions": 5,
+      "position": 32.2
     },
     "https://sani.co.za/blog/exploring-the-wonders-of-the-western-cape-with-a-rental-car/": {
       "clicks": 0,
-      "impressions": 15,
-      "position": 11.2
+      "impressions": 19,
+      "position": 10.68421052631579
     },
     "https://sani.co.za/blog/family-road-trips-in-south-africa-what-you-need-to-know-before-you-go/": {
       "clicks": 2,
-      "impressions": 46,
-      "position": 9.630434782608695
+      "impressions": 45,
+      "position": 10.377777777777778
     },
     "https://sani.co.za/blog/first-time-in-bloemfontein-your-self-drive-arrival-guide/": {
       "clicks": 0,
-      "impressions": 76,
-      "position": 10.921052631578947
+      "impressions": 78,
+      "position": 10.743589743589743
     },
     "https://sani.co.za/blog/first-time-in-cape-town-your-self-drive-arrival-guide/": {
       "clicks": 0,
-      "impressions": 80,
-      "position": 9.4875
+      "impressions": 86,
+      "position": 9.604651162790697
     },
     "https://sani.co.za/blog/first-time-in-durban-your-self-drive-arrival-guide/": {
       "clicks": 0,
-      "impressions": 378,
-      "position": 7.843915343915344
+      "impressions": 406,
+      "position": 7.665024630541872
     },
     "https://sani.co.za/blog/first-time-in-gqeberha-your-self-drive-arrival-guide/": {
       "clicks": 0,
-      "impressions": 7,
-      "position": 5.571428571428571
+      "impressions": 9,
+      "position": 6.222222222222222
     },
     "https://sani.co.za/blog/first-time-in-johannesburg-how-to-drive-the-city-without-getting-lost/": {
       "clicks": 0,
-      "impressions": 8,
-      "position": 7.625
+      "impressions": 5,
+      "position": 8
     },
     "https://sani.co.za/blog/flower-season-in-namaqualand-planning-your-self-drive-from-cape-town/": {
       "clicks": 0,
-      "impressions": 27,
-      "position": 9.62962962962963
+      "impressions": 28,
+      "position": 9.214285714285714
     },
     "https://sani.co.za/blog/from-durban-to-the-dolphin-coast-a-self-drive-escape-along-kwazulu-natals-north-shore/": {
       "clicks": 0,
-      "impressions": 90,
-      "position": 7.633333333333334
+      "impressions": 73,
+      "position": 7.36986301369863
     },
     "https://sani.co.za/blog/gautengs-natural-hot-springs-relaxing-spots-for-thermal-baths-and-spa-days/": {
       "clicks": 3,
-      "impressions": 157,
-      "position": 7.713375796178344
+      "impressions": 165,
+      "position": 8.521212121212121
     },
     "https://sani.co.za/blog/gautengs-night-safari-discover-the-wildlife-after-dark/": {
       "clicks": 0,
-      "impressions": 3,
-      "position": 6.666666666666667
+      "impressions": 2,
+      "position": 7
     },
     "https://sani.co.za/blog/green-city-drives-discovering-gautengs-urban-parks-and-outdoor-spaces-by-car/": {
       "clicks": 0,
       "impressions": 14,
-      "position": 7.714285714285714
+      "position": 7.642857142857143
     },
     "https://sani.co.za/blog/groot-constantia-south-africas-oldest-wine-estate/": {
       "clicks": 0,
-      "impressions": 1,
-      "position": 6
+      "impressions": 2,
+      "position": 28
     },
     "https://sani.co.za/blog/hartbeespoort-dam-a-guide-to-water-activities-and-attractions-around-hartbeespoort-dam/": {
       "clicks": 0,
-      "impressions": 1442,
-      "position": 1.4889042995839112
+      "impressions": 1043,
+      "position": 1.7094918504314478
     },
     "https://sani.co.za/blog/hidden-escapes-near-johannesburg-self-drive-day-trips-for-nature-lovers/": {
       "clicks": 1,
-      "impressions": 116,
-      "position": 8.21551724137931
+      "impressions": 110,
+      "position": 8.163636363636364
     },
     "https://sani.co.za/blog/hidden-gems-of-the-dinokeng-game-reserve-discovering-wildlife-in-gautengs-secret-spots/": {
       "clicks": 0,
-      "impressions": 10,
-      "position": 9.9
+      "impressions": 11,
+      "position": 10
     },
     "https://sani.co.za/blog/hot-air-ballooning-over-magaliesberg-a-sky-high-adventure-in-gauteng/": {
       "clicks": 0,
-      "impressions": 13,
-      "position": 89.38461538461539
+      "impressions": 14,
+      "position": 89.28571428571429
     },
     "https://sani.co.za/blog/indulge-in-the-western-cape-the-best-restaurants-and-cafes-to-visit-on-your-road-trip/": {
       "clicks": 0,
-      "impressions": 12,
-      "position": 8.083333333333332
+      "impressions": 11,
+      "position": 7.090909090909091
     },
     "https://sani.co.za/blog/into-the-drakensberg-a-self-drive-road-trip-through-kwazulu-natals-mountain-country/": {
       "clicks": 0,
       "impressions": 89,
-      "position": 7.51685393258427
+      "position": 7.258426966292135
     },
     "https://sani.co.za/blog/johannesburgs-street-art-scene-murals-graffiti-and-public-art-installations/": {
       "clicks": 0,
-      "impressions": 25,
-      "position": 18
+      "impressions": 24,
+      "position": 18.416666666666668
     },
     "https://sani.co.za/blog/kalk-bay-south-africas-charming-fishing-village/": {
       "clicks": 0,
-      "impressions": 14,
-      "position": 42.214285714285715
+      "impressions": 15,
+      "position": 40.06666666666667
     },
     "https://sani.co.za/blog/kogelberg-biosphere-the-real-life-garden-of-eden/": {
       "clicks": 0,
       "impressions": 10,
-      "position": 47.1
+      "position": 48.4
     },
     "https://sani.co.za/blog/kwazulu-natals-battlefields-route-a-self-drive-through-south-african-history/": {
       "clicks": 0,
-      "impressions": 25,
-      "position": 3.76
+      "impressions": 18,
+      "position": 4.166666666666666
     },
     "https://sani.co.za/blog/lion-safari-park-an-animal-encounter-in-gauteng/": {
       "clicks": 0,
@@ -2145,18 +2156,18 @@
     },
     "https://sani.co.za/blog/long-distance-driving-strategies-for-staying-comfortable-and-alert-on-long-journeys/": {
       "clicks": 0,
-      "impressions": 3,
-      "position": 9
+      "impressions": 2,
+      "position": 8.5
     },
     "https://sani.co.za/blog/long-weekend-road-trip-ideas-making-the-most-of-south-africas-public-holidays/": {
       "clicks": 0,
-      "impressions": 21,
-      "position": 14.095238095238095
+      "impressions": 23,
+      "position": 15.08695652173913
     },
     "https://sani.co.za/blog/making-the-most-of-your-arrival-and-departure-a-guide-to-airport-car-rentals-in-south-africa/": {
       "clicks": 0,
-      "impressions": 9,
-      "position": 9.222222222222221
+      "impressions": 10,
+      "position": 9
     },
     "https://sani.co.za/blog/memorable-journeys-made-possible-with-our-rental-cars/": {
       "clicks": 0,
@@ -2164,444 +2175,444 @@
       "position": 8.5
     },
     "https://sani.co.za/blog/monthly-mobility-flexible-long-term-car-rentals/": {
-      "clicks": 1,
-      "impressions": 527,
-      "position": 12.087286527514232
+      "clicks": 2,
+      "impressions": 546,
+      "position": 12.465201465201465
     },
     "https://sani.co.za/blog/must-visit-museums-in-gauteng/": {
       "clicks": 0,
-      "impressions": 8,
-      "position": 15
+      "impressions": 9,
+      "position": 15.11111111111111
     },
     "https://sani.co.za/blog/navigating-south-african-road-signs-a-handy-guide-for-international-travelers/": {
       "clicks": 0,
-      "impressions": 31,
-      "position": 17.741935483870968
+      "impressions": 27,
+      "position": 19.62962962962963
     },
     "https://sani.co.za/blog/nighttime-driving-safety-essential-tips-for-a-secure-and-pleasant-journey-after-dark-in-south-africa/": {
       "clicks": 0,
-      "impressions": 11,
-      "position": 7.181818181818182
+      "impressions": 12,
+      "position": 7.666666666666667
     },
     "https://sani.co.za/blog/off-road-adventures-expert-tips-for-driving-a-rental-car-on-south-africas-unpaved-roads/": {
       "clicks": 0,
-      "impressions": 10,
-      "position": 4.5
+      "impressions": 12,
+      "position": 5.5
     },
     "https://sani.co.za/blog/one-way-car-rentals-in-south-africa-your-guide-to-seamless-drop-offs/": {
       "clicks": 0,
-      "impressions": 34,
-      "position": 22.794117647058822
+      "impressions": 33,
+      "position": 25.575757575757574
     },
     "https://sani.co.za/blog/our-vehicles-discover-the-perfect-car-for-every-journey/": {
       "clicks": 0,
-      "impressions": 19,
-      "position": 6.157894736842105
+      "impressions": 15,
+      "position": 6.6
     },
     "https://sani.co.za/blog/padstal-culture-the-best-farm-stalls-to-stop-at-along-south-africas-major-routes/": {
       "clicks": 0,
-      "impressions": 23,
-      "position": 8.347826086956522
+      "impressions": 21,
+      "position": 8.666666666666668
     },
     "https://sani.co.za/blog/pilanesberg-national-park-self-drive-safari/": {
       "clicks": 0,
-      "impressions": 26,
-      "position": 8.307692307692307
+      "impressions": 22,
+      "position": 7.954545454545454
+    },
+    "https://sani.co.za/blog/pretorias-best-coffee-shops-local-brews-and-cosy-corners/": {
+      "clicks": 0,
+      "impressions": 9,
+      "position": 29.333333333333332
+    },
+    "https://sani.co.za/blog/pretorias-war-memorials-a-road-trip-through-south-africas-military-history/": {
+      "clicks": 0,
+      "impressions": 5,
+      "position": 38.6
+    },
+    "https://sani.co.za/blog/suikerbosrand-nature-reserve-gautengs-hidden-gem/": {
+      "clicks": 1,
+      "impressions": 218,
+      "position": 9.114678899082568
     },
     "https://sani.co.za/blog/the-best-road-trip-destinations-in-gauteng/": {
       "clicks": 1,
-      "impressions": 23,
-      "position": 10.826086956521738
+      "impressions": 27,
+      "position": 10.666666666666666
     },
     "https://sani.co.za/blog/the-panorama-route-a-self-drive-journey-through-mpumalanga/": {
       "clicks": 1,
-      "impressions": 110,
-      "position": 6.054545454545455
+      "impressions": 106,
+      "position": 7.349056603773585
     },
     "https://sani.co.za/blog/the-ultimate-south-african-road-trip-playlist-songs-for-every-kind-of-drive/": {
       "clicks": 1,
       "impressions": 135,
-      "position": 6.62962962962963
+      "position": 6.5851851851851855
     },
     "https://sani.co.za/blog/what-payment-methods-are-accepted-at-tollgates-in-south-africa/": {
       "clicks": 9,
-      "impressions": 1503,
-      "position": 5.130405854956753
+      "impressions": 1548,
+      "position": 5.175064599483204
     },
     "https://sani.co.za/cancel-reservation/": {
-      "clicks": 6,
-      "impressions": 126,
-      "position": 4.579365079365079
+      "clicks": 10,
+      "impressions": 138,
+      "position": 4.297101449275362
     },
     "https://sani.co.za/car-hire-south-africa/": {
       "clicks": 2,
-      "impressions": 244,
-      "position": 7.926229508196721
+      "impressions": 223,
+      "position": 8.556053811659194
     },
     "https://sani.co.za/car-rental-locations/": {
-      "clicks": 6,
-      "impressions": 5200,
-      "position": 7.235384615384615
+      "clicks": 10,
+      "impressions": 5580,
+      "position": 7.2202508960573475
     },
     "https://sani.co.za/car-rental-locations/free-state/": {
       "clicks": 1,
-      "impressions": 220,
-      "position": 6.254545454545455
+      "impressions": 217,
+      "position": 6.317972350230415
     },
     "https://sani.co.za/car-rental-locations/gauteng/": {
-      "clicks": 22,
-      "impressions": 7597,
-      "position": 4.128208503356588
+      "clicks": 26,
+      "impressions": 8088,
+      "position": 4.100148367952523
     },
     "https://sani.co.za/car-rental-locations/kwazulu-natal/": {
-      "clicks": 3,
-      "impressions": 1775,
-      "position": 7.20281690140845
+      "clicks": 5,
+      "impressions": 1923,
+      "position": 7.373894955798232
     },
     "https://sani.co.za/car-rental-locations/limpopo/": {
       "clicks": 3,
-      "impressions": 246,
-      "position": 5.394308943089431
+      "impressions": 252,
+      "position": 5.341269841269841
     },
     "https://sani.co.za/car-rental-locations/mpumalanga/": {
       "clicks": 1,
-      "impressions": 227,
-      "position": 7.145374449339207
+      "impressions": 253,
+      "position": 7.351778656126482
     },
     "https://sani.co.za/car-rental-locations/north-west/": {
       "clicks": 1,
-      "impressions": 817,
-      "position": 9.053855569155447
+      "impressions": 807,
+      "position": 9.123915737298637
     },
     "https://sani.co.za/car-rental-locations/northern-cape/": {
       "clicks": 1,
-      "impressions": 130,
-      "position": 9.676923076923076
+      "impressions": 143,
+      "position": 9.216783216783217
     },
     "https://sani.co.za/car-rental-locations/western-cape/": {
       "clicks": 3,
-      "impressions": 1852,
-      "position": 5.83585313174946
+      "impressions": 1946,
+      "position": 5.956320657759506
     },
     "https://sani.co.za/car-rental-vehicles/bakkie-utility/": {
-      "clicks": 22,
-      "impressions": 1070,
-      "position": 9.890654205607477
+      "clicks": 27,
+      "impressions": 1081,
+      "position": 10.182238667900092
     },
     "https://sani.co.za/car-rental-vehicles/compact-hatch/": {
       "clicks": 1,
       "impressions": 73,
-      "position": 11.780821917808218
+      "position": 12.095890410958905
     },
     "https://sani.co.za/car-rental-vehicles/compact-suv-crossover/": {
       "clicks": 2,
-      "impressions": 83,
-      "position": 9.108433734939759
+      "impressions": 69,
+      "position": 10.08695652173913
     },
     "https://sani.co.za/car-rental-vehicles/people-carrier-minivan/": {
-      "clicks": 16,
-      "impressions": 698,
-      "position": 10.315186246418339
-    },
-    "https://sani.co.za/car-rental-vehicles/premium/": {
-      "clicks": 1,
-      "impressions": 209,
-      "position": 9.019138755980862
+      "clicks": 13,
+      "impressions": 667,
+      "position": 10.923538230884558
     },
     "https://sani.co.za/car-rental-vehicles/sedan/": {
       "clicks": 2,
-      "impressions": 168,
-      "position": 8.988095238095237
+      "impressions": 201,
+      "position": 8.81592039800995
     },
     "https://sani.co.za/car-rental-vehicles/suv/": {
-      "clicks": 3,
-      "impressions": 203,
-      "position": 9.827586206896552
+      "clicks": 5,
+      "impressions": 222,
+      "position": 9.995495495495495
     },
     "https://sani.co.za/car-rental/": {
-      "clicks": 1,
-      "impressions": 182,
-      "position": 4.637362637362637
+      "clicks": 6,
+      "impressions": 302,
+      "position": 3.642384105960265
     },
     "https://sani.co.za/car-rental/bloemfontein-airport-bram-fisher/": {
       "clicks": 6,
-      "impressions": 660,
-      "position": 5.112121212121212
+      "impressions": 702,
+      "position": 4.904558404558404
     },
     "https://sani.co.za/car-rental/cape-town-city-centre-green-point/": {
-      "clicks": 26,
-      "impressions": 2493,
-      "position": 5.536702767749699
+      "clicks": 25,
+      "impressions": 2634,
+      "position": 5.485193621867881
     },
     "https://sani.co.za/car-rental/cape-town-industria-off-airport/": {
       "clicks": 1,
-      "impressions": 819,
-      "position": 5.73015873015873
+      "impressions": 681,
+      "position": 5.961820851688693
     },
     "https://sani.co.za/car-rental/cape-town-int-airport/": {
-      "clicks": 358,
-      "impressions": 12145,
-      "position": 6.045944833264718
+      "clicks": 349,
+      "impressions": 12155,
+      "position": 6.169559851912793
     },
     "https://sani.co.za/car-rental/centurion/": {
-      "clicks": 83,
-      "impressions": 6621,
-      "position": 2.6390273372602326
+      "clicks": 84,
+      "impressions": 6702,
+      "position": 2.6578633243807817
     },
     "https://sani.co.za/car-rental/durban-airport-int-king-shaka/": {
-      "clicks": 134,
-      "impressions": 6322,
-      "position": 8.049509648845302
+      "clicks": 149,
+      "impressions": 6595,
+      "position": 7.978165276724791
     },
     "https://sani.co.za/car-rental/durban-city/": {
-      "clicks": 8,
-      "impressions": 1220,
-      "position": 7.335245901639344
+      "clicks": 9,
+      "impressions": 1293,
+      "position": 7.248259860788863
     },
     "https://sani.co.za/car-rental/east-london-airport-king-phalo/": {
-      "clicks": 55,
-      "impressions": 3718,
-      "position": 5.0341581495427645
+      "clicks": 60,
+      "impressions": 3916,
+      "position": 4.980592441266598
     },
     "https://sani.co.za/car-rental/east-london-city-centre/": {
-      "clicks": 6,
-      "impressions": 796,
-      "position": 11.874371859296483
+      "clicks": 7,
+      "impressions": 835,
+      "position": 11.567664670658683
     },
     "https://sani.co.za/car-rental/george-airport/": {
-      "clicks": 15,
-      "impressions": 1019,
-      "position": 10.968596663395486
+      "clicks": 18,
+      "impressions": 1122,
+      "position": 10.636363636363637
     },
     "https://sani.co.za/car-rental/hoedspruit-town-centre/": {
-      "clicks": 21,
-      "impressions": 665,
-      "position": 3.77593984962406
+      "clicks": 24,
+      "impressions": 714,
+      "position": 3.8865546218487395
     },
     "https://sani.co.za/car-rental/johannesburg-int-airport-or-tambo/": {
-      "clicks": 290,
-      "impressions": 15851,
-      "position": 6.527979307299224
+      "clicks": 303,
+      "impressions": 16281,
+      "position": 6.381794730053437
     },
     "https://sani.co.za/car-rental/kathu-town-centre/": {
-      "clicks": 13,
-      "impressions": 499,
-      "position": 2.1863727454909823
+      "clicks": 14,
+      "impressions": 505,
+      "position": 2.1405940594059407
     },
     "https://sani.co.za/car-rental/lanseria-int-airport/": {
-      "clicks": 17,
-      "impressions": 1432,
-      "position": 10.28491620111732
+      "clicks": 19,
+      "impressions": 1385,
+      "position": 10.104693140794224
     },
     "https://sani.co.za/car-rental/mthatha-airport-mthatha-matanzima/": {
-      "clicks": 7,
-      "impressions": 949,
-      "position": 7.546891464699684
+      "clicks": 8,
+      "impressions": 981,
+      "position": 7.387359836901122
     },
     "https://sani.co.za/car-rental/nelspruit-airport-kruger-mpumalanga/": {
-      "clicks": 34,
-      "impressions": 1690,
-      "position": 4.426627218934911
+      "clicks": 42,
+      "impressions": 1766,
+      "position": 4.344280860702152
     },
     "https://sani.co.za/car-rental/pietermaritzburg-2/": {
       "clicks": 11,
-      "impressions": 253,
-      "position": 4.656126482213439
+      "impressions": 282,
+      "position": 4.553191489361702
     },
     "https://sani.co.za/car-rental/pinetown/": {
-      "clicks": 8,
-      "impressions": 1086,
-      "position": 6.68232044198895
+      "clicks": 7,
+      "impressions": 1134,
+      "position": 7.002645502645502
     },
     "https://sani.co.za/car-rental/polokwane-int-airport/": {
-      "clicks": 40,
-      "impressions": 2058,
-      "position": 3.892614188532556
+      "clicks": 45,
+      "impressions": 2141,
+      "position": 3.881363848668846
     },
     "https://sani.co.za/car-rental/port-elizabeth-gqeberha-dawid-stuurman-airport/": {
-      "clicks": 120,
-      "impressions": 6000,
-      "position": 5.360333333333333
+      "clicks": 124,
+      "impressions": 6509,
+      "position": 5.210785066830542
     },
     "https://sani.co.za/car-rental/port-elizabeth-gqeberha-walmer/": {
-      "clicks": 28,
-      "impressions": 1779,
-      "position": 10.555368184373243
+      "clicks": 30,
+      "impressions": 1831,
+      "position": 10.62807209175314
     },
     "https://sani.co.za/car-rental/pretoria-hatfield/": {
-      "clicks": 44,
-      "impressions": 3343,
-      "position": 7.09332934489979
+      "clicks": 55,
+      "impressions": 3737,
+      "position": 7.219159753813219
     },
     "https://sani.co.za/car-rental/randburg-johannesburg/": {
-      "clicks": 20,
-      "impressions": 5803,
-      "position": 9.979321040840944
+      "clicks": 22,
+      "impressions": 6202,
+      "position": 10.280393421476942
     },
     "https://sani.co.za/car-rental/rustenburg/": {
-      "clicks": 16,
-      "impressions": 1421,
-      "position": 6.258268824771288
+      "clicks": 15,
+      "impressions": 1595,
+      "position": 6.210031347962382
     },
     "https://sani.co.za/car-rental/sandton-city-radisson-blue-gautrain/": {
-      "clicks": 35,
-      "impressions": 3480,
-      "position": 2.800287356321839
+      "clicks": 44,
+      "impressions": 3742,
+      "position": 2.9545697487974345
     },
     "https://sani.co.za/car-rental/umhlanga-durban/": {
-      "clicks": 26,
-      "impressions": 1657,
-      "position": 4.11949305974653
+      "clicks": 25,
+      "impressions": 1760,
+      "position": 3.8926136363636363
     },
     "https://sani.co.za/contact/": {
-      "clicks": 52,
-      "impressions": 4420,
-      "position": 3.676018099547511
+      "clicks": 53,
+      "impressions": 4555,
+      "position": 3.652689352360044
     },
     "https://sani.co.za/faq/": {
-      "clicks": 34,
-      "impressions": 1838,
-      "position": 5.363438520130576
-    },
-    "https://sani.co.za/locations/cape-town-city-centre-green-point/": {
-      "clicks": 1,
-      "impressions": 1,
-      "position": 1
+      "clicks": 37,
+      "impressions": 1930,
+      "position": 5.303626943005181
     },
     "https://sani.co.za/locations/cape-town-city/": {
-      "clicks": 119,
-      "impressions": 4519,
-      "position": 2.4817437486169505
+      "clicks": 125,
+      "impressions": 4631,
+      "position": 2.4988123515439433
     },
     "https://sani.co.za/locations/lanseria-international-airport/": {
-      "clicks": 15,
-      "impressions": 2299,
-      "position": 2.599826011309265
+      "clicks": 13,
+      "impressions": 2348,
+      "position": 2.647359454855196
     },
     "https://sani.co.za/locations/mthatha-matanzima-airport/": {
-      "clicks": 11,
-      "impressions": 1312,
-      "position": 2.0838414634146343
+      "clicks": 14,
+      "impressions": 1385,
+      "position": 2.0981949458483755
     },
     "https://sani.co.za/locations/pinetown/": {
-      "clicks": 26,
-      "impressions": 1609,
-      "position": 2.7458048477315105
+      "clicks": 28,
+      "impressions": 1712,
+      "position": 2.7616822429906542
     },
     "https://sani.co.za/locations/randburg/": {
-      "clicks": 58,
-      "impressions": 3948,
-      "position": 2.7388551165146913
+      "clicks": 54,
+      "impressions": 4095,
+      "position": 2.7597069597069597
     },
     "https://sani.co.za/locations/rustenburg/": {
-      "clicks": 25,
-      "impressions": 1743,
-      "position": 2.0286861732644867
+      "clicks": 28,
+      "impressions": 1876,
+      "position": 2.0170575692963753
     },
     "https://sani.co.za/monthly-mobility/": {
-      "clicks": 80,
-      "impressions": 5987,
-      "position": 9.144479706029731
+      "clicks": 73,
+      "impressions": 6137,
+      "position": 9.252892292651133
     },
     "https://sani.co.za/our-vehicles/": {
-      "clicks": 39,
-      "impressions": 9348,
-      "position": 4.9767864783911
+      "clicks": 43,
+      "impressions": 10165,
+      "position": 4.880668962124938
     },
     "https://sani.co.za/our-vehicles/b6-armoured-toyota-fortuner-4x4-for-rent/": {
       "clicks": 5,
-      "impressions": 64,
-      "position": 13.53125
+      "impressions": 66,
+      "position": 14.136363636363637
     },
     "https://sani.co.za/our-vehicles/bmw-3-series-or-similar-for-rent/": {
       "clicks": 1,
       "impressions": 75,
-      "position": 4.466666666666667
+      "position": 5.053333333333334
     },
     "https://sani.co.za/our-vehicles/bmw-3-series-or-x1-or-x2-for-rent/": {
-      "clicks": 2,
-      "impressions": 51,
-      "position": 5.333333333333333
-    },
-    "https://sani.co.za/our-vehicles/bmw-g45-x3-m50-xdrive-sav-for-rent/": {
       "clicks": 1,
-      "impressions": 15,
-      "position": 7.266666666666667
+      "impressions": 39,
+      "position": 5.564102564102564
     },
     "https://sani.co.za/our-vehicles/bmw-m3-competition-awd-for-rent/": {
-      "clicks": 5,
-      "impressions": 131,
-      "position": 4.213740458015267
+      "clicks": 7,
+      "impressions": 135,
+      "position": 4.185185185185185
     },
     "https://sani.co.za/our-vehicles/bmw-m4-competition-convertible-awd-for-rent/": {
-      "clicks": 10,
-      "impressions": 171,
-      "position": 6.1988304093567255
+      "clicks": 11,
+      "impressions": 167,
+      "position": 5.862275449101796
     },
     "https://sani.co.za/our-vehicles/bmw-m440i-xdrive-convertible-for-rent/": {
-      "clicks": 2,
-      "impressions": 10,
-      "position": 3
+      "clicks": 1,
+      "impressions": 9,
+      "position": 4
     },
     "https://sani.co.za/our-vehicles/bmw-x3-or-similar-for-rent/": {
-      "clicks": 1,
+      "clicks": 3,
       "impressions": 24,
-      "position": 8.375
+      "position": 7.375
     },
     "https://sani.co.za/our-vehicles/bmw-x5-xdrive30d-for-rent/": {
-      "clicks": 1,
-      "impressions": 18,
-      "position": 7.055555555555555
+      "clicks": 2,
+      "impressions": 21,
+      "position": 6.380952380952381
     },
     "https://sani.co.za/our-vehicles/citroen-aircross-max-or-similar-for-rent/": {
       "clicks": 1,
       "impressions": 27,
-      "position": 4.185185185185185
+      "position": 3.888888888888889
     },
     "https://sani.co.za/our-vehicles/hyundai-staria-or-similar-for-rent/": {
-      "clicks": 33,
-      "impressions": 814,
-      "position": 5.259213759213759
+      "clicks": 35,
+      "impressions": 795,
+      "position": 5.392452830188679
     },
     "https://sani.co.za/our-vehicles/jeep-wrangler-4x4-for-rent/": {
-      "clicks": 2,
-      "impressions": 65,
-      "position": 11.446153846153846
+      "clicks": 4,
+      "impressions": 69,
+      "position": 11.36231884057971
     },
     "https://sani.co.za/our-vehicles/land-rover-defender-110-d250-for-rent/": {
-      "clicks": 2,
-      "impressions": 85,
-      "position": 7.376470588235295
+      "clicks": 4,
+      "impressions": 80,
+      "position": 7.1375
     },
     "https://sani.co.za/our-vehicles/mercedes-benz-c200-or-similar-for-rent/": {
-      "clicks": 2,
-      "impressions": 48,
-      "position": 5.979166666666667
+      "clicks": 1,
+      "impressions": 52,
+      "position": 5.980769230769231
     },
     "https://sani.co.za/our-vehicles/mercedes-benz-v-class-250d-for-rent/": {
       "clicks": 19,
-      "impressions": 1112,
-      "position": 7.296762589928058
+      "impressions": 1173,
+      "position": 7.294117647058823
     },
     "https://sani.co.za/our-vehicles/peugeot-landtrek-double-cab-4x4-or-similar-for-rent/": {
       "clicks": 1,
-      "impressions": 37,
-      "position": 3.4054054054054053
+      "impressions": 38,
+      "position": 3.263157894736842
     },
     "https://sani.co.za/our-vehicles/range-rover-sport-awd-3-0d-for-rent/": {
       "clicks": 1,
-      "impressions": 64,
-      "position": 8.46875
+      "impressions": 69,
+      "position": 8.333333333333332
     },
     "https://sani.co.za/our-vehicles/suzuki-ertiga-or-similar-for-rent/": {
-      "clicks": 3,
-      "impressions": 607,
-      "position": 3.9686985172981877
+      "clicks": 4,
+      "impressions": 641,
+      "position": 4.003120124804992
     },
     "https://sani.co.za/our-vehicles/toyota-fortuner-4x2-for-rent/": {
-      "clicks": 3,
-      "impressions": 206,
-      "position": 8.262135922330097
+      "clicks": 5,
+      "impressions": 205,
+      "position": 8.24878048780488
     },
     "https://sani.co.za/our-vehicles/toyota-hilux-double-cab-4x4-equipped-for-rent/": {
       "clicks": 2,
@@ -2610,146 +2621,145 @@
     },
     "https://sani.co.za/our-vehicles/toyota-hilux-single-cab-4x4-or-similar-for-rent/": {
       "clicks": 1,
-      "impressions": 55,
-      "position": 8.545454545454547
+      "impressions": 58,
+      "position": 8.672413793103448
     },
     "https://sani.co.za/our-vehicles/toyota-hilux-single-cab-vvti-for-rent/": {
       "clicks": 1,
-      "impressions": 26,
-      "position": 14.115384615384615
+      "impressions": 28,
+      "position": 15.821428571428571
     },
     "https://sani.co.za/our-vehicles/toyota-land-cruiser-300-3-3d-zx-for-rent/": {
       "clicks": 8,
-      "impressions": 115,
-      "position": 5.582608695652174
+      "impressions": 113,
+      "position": 5.522123893805309
     },
     "https://sani.co.za/our-vehicles/toyota-land-cruiser-fj-gx-4x4-for-rent/": {
       "clicks": 2,
-      "impressions": 43,
-      "position": 4.697674418604651
+      "impressions": 37,
+      "position": 5.135135135135135
     },
     "https://sani.co.za/our-vehicles/toyota-quantum-11-seater-for-rent/": {
       "clicks": 3,
-      "impressions": 306,
-      "position": 8.016339869281046
+      "impressions": 305,
+      "position": 7.659016393442623
     },
     "https://sani.co.za/our-vehicles/toyota-rumion-for-rent/": {
       "clicks": 3,
-      "impressions": 69,
-      "position": 6.405797101449275
+      "impressions": 65,
+      "position": 6.507692307692308
     },
     "https://sani.co.za/our-vehicles/toyota-starlet-or-similar-for-rent/": {
-      "clicks": 2,
-      "impressions": 113,
-      "position": 6.592920353982301
+      "clicks": 3,
+      "impressions": 126,
+      "position": 6.428571428571429
     },
     "https://sani.co.za/our-vehicles/vw-golf-r-dsg-for-rent/": {
-      "clicks": 6,
-      "impressions": 135,
-      "position": 5.933333333333334
+      "clicks": 9,
+      "impressions": 148,
+      "position": 5.885135135135135
     },
     "https://sani.co.za/our-vehicles/vw-polo-tsi-dsg-or-similar-for-rent/": {
       "clicks": 10,
-      "impressions": 488,
-      "position": 6.104508196721311
+      "impressions": 459,
+      "position": 6.200435729847494
     },
     "https://sani.co.za/our-vehicles/vw-polo-vivo-tiptronic-or-similar-for-rent/": {
       "clicks": 1,
-      "impressions": 115,
-      "position": 7.469565217391304
+      "impressions": 118,
+      "position": 7.686440677966102
     },
     "https://sani.co.za/pre-approval-credit-check/": {
-      "clicks": 25,
-      "impressions": 223,
-      "position": 4.322869955156951
-    },
-    "https://sani.co.za/press-release/drive-more-pay-less-why-sani-sixt-monthly-car-rentals-are-the-smartest-way-to-hit-the-road/": {
-      "clicks": 1,
-      "impressions": 162,
-      "position": 8.604938271604938
+      "clicks": 23,
+      "impressions": 232,
+      "position": 4.448275862068965
     },
     "https://sani.co.za/press-release/sani-car-rental-south-africa-partners-with-international-mobility-provider-sixt/": {
       "clicks": 3,
-      "impressions": 129,
-      "position": 5.364341085271318
+      "impressions": 118,
+      "position": 4.923728813559322
     },
     "https://sani.co.za/rental-terms-conditions/": {
-      "clicks": 32,
-      "impressions": 989,
-      "position": 4.046511627906977
+      "clicks": 34,
+      "impressions": 1049,
+      "position": 4.053384175405148
     },
     "https://sani.co.za/sani-adventure/": {
-      "clicks": 18,
-      "impressions": 885,
-      "position": 13.107344632768362
+      "clicks": 15,
+      "impressions": 867,
+      "position": 13.486735870818915
     },
     "https://sani.co.za/sani-premium/": {
-      "clicks": 5,
-      "impressions": 1413,
-      "position": 10.653927813163483
+      "clicks": 7,
+      "impressions": 1469,
+      "position": 10.398230088495575
     },
     "https://sani.co.za/sani-royalty-customer-services/": {
-      "clicks": 1,
-      "impressions": 218,
-      "position": 7.522935779816514
+      "clicks": 2,
+      "impressions": 228,
+      "position": 7.548245614035087
     },
     "https://sani.co.za/sani-royalty-redeem-or-make-a-reservation/": {
       "clicks": 2,
-      "impressions": 139,
-      "position": 7.776978417266187
+      "impressions": 155,
+      "position": 8.141935483870967
     },
     "https://sani.co.za/sani-royalty/": {
-      "clicks": 2,
-      "impressions": 143,
-      "position": 5.937062937062937
+      "clicks": 3,
+      "impressions": 138,
+      "position": 6.1231884057971016
     },
     "https://sani.co.za/speed-up-collecting-your-rental-car/": {
       "clicks": 4,
-      "impressions": 69,
-      "position": 4.0724637681159415
+      "impressions": 66,
+      "position": 4.409090909090909
     },
     "https://sani.co.za/unlimited-kilometres/": {
-      "clicks": 43,
-      "impressions": 1912,
-      "position": 7.40847280334728
+      "clicks": 42,
+      "impressions": 1906,
+      "position": 7.533578174186778
     },
     "https://sani.co.za/zero-holding-deposit/": {
-      "clicks": 251,
-      "impressions": 4202,
-      "position": 5.006425511661114
+      "clicks": 257,
+      "impressions": 4475,
+      "position": 4.924916201117318
     },
     "https://support.sani.co.za/": {
       "clicks": 4,
-      "impressions": 235,
-      "position": 5.723404255319149
+      "impressions": 273,
+      "position": 5.4945054945054945
     },
     "https://support.sani.co.za/articles/how-do-i-extend-my-rental": {
-      "clicks": 5,
-      "impressions": 40,
-      "position": 4.225
+      "clicks": 6,
+      "impressions": 50,
+      "position": 3.74
     },
     "https://support.sani.co.za/articles/i-ve-completed-my-reservation-what-else-is-required-before-collecting-my-vehicle": {
       "clicks": 1,
-      "impressions": 51,
-      "position": 4.568627450980392
+      "impressions": 64,
+      "position": 4.53125
     },
     "https://support.sani.co.za/articles/what-deposit-do-i-need-to-pay-in-order-to-secure-my-car-rental": {
       "clicks": 1,
-      "impressions": 8,
-      "position": 2.5
+      "impressions": 15,
+      "position": 3.6666666666666665
     },
     "https://support.sani.co.za/submit-ticket": {
       "clicks": 1,
-      "impressions": 67,
-      "position": 5.014925373134329
+      "impressions": 75,
+      "position": 4.586666666666666
     },
     "https://www.sani.co.za/": {
-      "clicks": 130,
-      "impressions": 6611,
-      "position": 2.353350476478596
+      "clicks": 132,
+      "impressions": 6881,
+      "position": 2.40822554861212
     }
   },
   "source_status": {
+    "crux": {
+      "ok": true,
+      "targets": 5
+    },
     "ga4": {
       "days_pulled": 43,
       "ok": true
