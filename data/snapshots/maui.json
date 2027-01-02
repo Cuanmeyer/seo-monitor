@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "baseline_scale": 4.0,
   "cwv": {
     "fleet": {
@@ -14,13 +14,13 @@
         "INP": {
           "good_pct": 93.2,
           "p75": 108.0,
-          "poor_pct": 0.7,
+          "poor_pct": 0.9,
           "rating": "good"
         },
         "LCP": {
-          "good_pct": 66.8,
-          "p75": 2906.0,
-          "poor_pct": 8.8,
+          "good_pct": 68.7,
+          "p75": 2807.0,
+          "poor_pct": 7.5,
           "rating": "needs_improvement"
         }
       },
@@ -30,21 +30,21 @@
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 59.6,
+          "good_pct": 59.5,
           "p75": 0.2,
-          "poor_pct": 14.7,
+          "poor_pct": 14.5,
           "rating": "needs_improvement"
         },
         "INP": {
-          "good_pct": 78.3,
-          "p75": 171.0,
+          "good_pct": 77.8,
+          "p75": 174.0,
           "poor_pct": 7.0,
           "rating": "good"
         },
         "LCP": {
-          "good_pct": 27.2,
-          "p75": 5565.0,
-          "poor_pct": 46.6,
+          "good_pct": 29.0,
+          "p75": 5467.0,
+          "poor_pct": 44.2,
           "rating": "poor"
         }
       },
@@ -54,21 +54,21 @@
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 69.1,
+          "good_pct": 69.4,
           "p75": 0.16,
-          "poor_pct": 10.4,
+          "poor_pct": 10.0,
           "rating": "needs_improvement"
         },
         "INP": {
-          "good_pct": 81.2,
-          "p75": 156.0,
-          "poor_pct": 5.0,
+          "good_pct": 81.1,
+          "p75": 159.0,
+          "poor_pct": 4.7,
           "rating": "good"
         },
         "LCP": {
-          "good_pct": 40.5,
-          "p75": 4654.0,
-          "poor_pct": 34.0,
+          "good_pct": 43.9,
+          "p75": 4500.0,
+          "poor_pct": 31.4,
           "rating": "poor"
         }
       },
@@ -80,19 +80,19 @@
         "CLS": {
           "good_pct": 79.0,
           "p75": 0.01,
-          "poor_pct": 0.6,
+          "poor_pct": 0.5,
           "rating": "good"
         },
         "INP": {
-          "good_pct": 83.0,
-          "p75": 168.0,
-          "poor_pct": 2.0,
+          "good_pct": 84.0,
+          "p75": 166.0,
+          "poor_pct": 1.5,
           "rating": "good"
         },
         "LCP": {
-          "good_pct": 75.5,
-          "p75": 2482.0,
-          "poor_pct": 5.7,
+          "good_pct": 80.0,
+          "p75": 2342.0,
+          "poor_pct": 4.8,
           "rating": "good"
         }
       },
@@ -106,7 +106,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://www.maui.co.za/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2027-01-01T00:14:04Z",
+      "last_crawl": "2027-01-01T18:16:30Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://www.maui.co.za/",
@@ -126,7 +126,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://www.maui.co.za/4-sleeper-motorhome/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-30T02:49:12Z",
+      "last_crawl": "2026-12-31T20:03:57Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://www.maui.co.za/4-sleeper-motorhome/",
@@ -156,7 +156,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://www.maui.co.za/contact-us/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-28T00:11:57Z",
+      "last_crawl": "2026-12-31T11:01:56Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://www.maui.co.za/contact-us/",
@@ -209,94 +209,94 @@
   },
   "pages_baseline": {
     "https://www.maui.co.za/": {
-      "clicks": 447,
-      "impressions": 15088,
-      "position": 8.559915164369034
+      "clicks": 429,
+      "impressions": 15006,
+      "position": 8.605824336931894
     },
     "https://www.maui.co.za/2-sleeper-navi/": {
-      "clicks": 3,
-      "impressions": 162,
-      "position": 10.851851851851851
+      "clicks": 2,
+      "impressions": 150,
+      "position": 11.153333333333334
     },
     "https://www.maui.co.za/4-sleeper-motorhome/": {
-      "clicks": 16,
-      "impressions": 491,
-      "position": 15.904276985743381
+      "clicks": 17,
+      "impressions": 493,
+      "position": 16.070993914807303
     },
     "https://www.maui.co.za/6-sleeper-motorhome/": {
-      "clicks": 28,
-      "impressions": 469,
-      "position": 15.034115138592751
+      "clicks": 27,
+      "impressions": 463,
+      "position": 15.118790496760258
     },
     "https://www.maui.co.za/branches/": {
-      "clicks": 6,
-      "impressions": 675,
-      "position": 5.294814814814814
+      "clicks": 5,
+      "impressions": 666,
+      "position": 5.348348348348348
     },
     "https://www.maui.co.za/contact-us/": {
-      "clicks": 6,
-      "impressions": 540,
-      "position": 8.935185185185185
+      "clicks": 5,
+      "impressions": 527,
+      "position": 9.123339658444023
     },
     "https://www.maui.co.za/faqs/": {
       "clicks": 1,
-      "impressions": 349,
-      "position": 11.74785100286533
+      "impressions": 348,
+      "position": 11.96264367816092
     },
     "https://www.maui.co.za/get-a-quote/": {
       "clicks": 1,
-      "impressions": 190,
-      "position": 15.663157894736843
+      "impressions": 193,
+      "position": 15.44559585492228
     },
     "https://www.maui.co.za/motorhome-hire-cape-town/": {
       "clicks": 2,
-      "impressions": 177,
-      "position": 17.717514124293785
+      "impressions": 179,
+      "position": 17.06145251396648
     },
     "https://www.maui.co.za/motorhome-hire-durban/": {
       "clicks": 7,
-      "impressions": 225,
-      "position": 13.493333333333334
+      "impressions": 228,
+      "position": 13.359649122807017
     },
     "https://www.maui.co.za/motorhome-hire-east-london/": {
       "clicks": 1,
-      "impressions": 20,
-      "position": 16.2
+      "impressions": 21,
+      "position": 15.666666666666666
     },
     "https://www.maui.co.za/motorhome-hire-george/": {
       "clicks": 3,
-      "impressions": 58,
-      "position": 11
+      "impressions": 63,
+      "position": 11.365079365079366
     },
     "https://www.maui.co.za/motorhome-hire-johannesburg/": {
       "clicks": 1,
       "impressions": 178,
-      "position": 16.117977528089888
+      "position": 16.07865168539326
     },
     "https://www.maui.co.za/motorhome-hire-knysna/": {
       "clicks": 2,
-      "impressions": 69,
-      "position": 11.797101449275363
+      "impressions": 66,
+      "position": 12.242424242424242
     },
     "https://www.maui.co.za/motorhome-hire-nelspruit/": {
       "clicks": 8,
-      "impressions": 193,
-      "position": 8.632124352331605
+      "impressions": 194,
+      "position": 8.541237113402062
     },
     "https://www.maui.co.za/motorhome-hire-port-elizabeth/": {
       "clicks": 7,
-      "impressions": 154,
-      "position": 12.142857142857142
+      "impressions": 157,
+      "position": 12.146496815286625
     },
     "https://www.maui.co.za/travel-info/": {
       "clicks": 0,
-      "impressions": 45,
-      "position": 24.4
+      "impressions": 47,
+      "position": 23.851063829787233
     },
     "https://www.maui.co.za/travel-info/cape-town/": {
       "clicks": 0,
-      "impressions": 186,
-      "position": 6.241935483870968
+      "impressions": 179,
+      "position": 6.206703910614525
     },
     "https://www.maui.co.za/travel-info/cape-town/cape-point/": {
       "clicks": 0,
@@ -305,18 +305,18 @@
     },
     "https://www.maui.co.za/travel-info/cape-town/chapmans-peak/": {
       "clicks": 0,
-      "impressions": 12,
-      "position": 19.416666666666668
+      "impressions": 10,
+      "position": 11.8
     },
     "https://www.maui.co.za/travel-info/cape-town/franschhoek/": {
       "clicks": 0,
-      "impressions": 3,
-      "position": 27.666666666666668
+      "impressions": 2,
+      "position": 23.5
     },
     "https://www.maui.co.za/travel-info/cape-town/hermanus/": {
       "clicks": 0,
-      "impressions": 5,
-      "position": 17.8
+      "impressions": 4,
+      "position": 13
     },
     "https://www.maui.co.za/travel-info/cape-town/paarl/": {
       "clicks": 3,
@@ -325,8 +325,8 @@
     },
     "https://www.maui.co.za/travel-info/cape-town/stellenbosch/": {
       "clicks": 0,
-      "impressions": 14,
-      "position": 7.714285714285714
+      "impressions": 13,
+      "position": 8.538461538461538
     },
     "https://www.maui.co.za/travel-info/eswatini/": {
       "clicks": 0,
@@ -345,23 +345,18 @@
     },
     "https://www.maui.co.za/travel-info/kruger-national-park/": {
       "clicks": 4,
-      "impressions": 109,
-      "position": 8.495412844036696
+      "impressions": 104,
+      "position": 8.826923076923077
     },
     "https://www.maui.co.za/travel-info/kwazulu-natal/": {
       "clicks": 0,
-      "impressions": 8,
-      "position": 15.125
+      "impressions": 9,
+      "position": 14
     },
     "https://www.maui.co.za/travel-info/kwazulu-natal/durban/": {
       "clicks": 0,
-      "impressions": 31,
-      "position": 24.129032258064516
-    },
-    "https://www.maui.co.za/travel-info/kwazulu-natal/st-lucia/": {
-      "clicks": 0,
-      "impressions": 2,
-      "position": 2.5
+      "impressions": 30,
+      "position": 24.866666666666667
     },
     "https://www.maui.co.za/travel-info/kwazulu-natal/zululand/": {
       "clicks": 0,
@@ -375,8 +370,8 @@
     },
     "https://www.maui.co.za/travel-info/lesotho/katse-dam/": {
       "clicks": 0,
-      "impressions": 22,
-      "position": 9.136363636363637
+      "impressions": 19,
+      "position": 9.526315789473685
     },
     "https://www.maui.co.za/travel-info/lesotho/maseru/": {
       "clicks": 0,
@@ -385,23 +380,23 @@
     },
     "https://www.maui.co.za/travel-info/south-africa/": {
       "clicks": 2,
-      "impressions": 28,
-      "position": 17.357142857142858
+      "impressions": 29,
+      "position": 17.06896551724138
     },
     "https://www.maui.co.za/travel-info/south-africa/cape-winelands/": {
       "clicks": 0,
-      "impressions": 4,
-      "position": 10.5
+      "impressions": 2,
+      "position": 1
     },
     "https://www.maui.co.za/travel-info/south-africa/drakensberg/": {
       "clicks": 0,
-      "impressions": 11,
-      "position": 25.181818181818183
+      "impressions": 13,
+      "position": 21.46153846153846
     },
     "https://www.maui.co.za/travel-info/south-africa/garden-route/": {
       "clicks": 0,
-      "impressions": 28,
-      "position": 8.821428571428571
+      "impressions": 25,
+      "position": 8.52
     },
     "https://www.maui.co.za/travel-info/south-africa/panorama-route/": {
       "clicks": 1,
@@ -410,120 +405,120 @@
     },
     "https://www.maui.co.za/travel-info/south-africa/wild-coast/": {
       "clicks": 0,
-      "impressions": 4,
-      "position": 23.25
+      "impressions": 2,
+      "position": 21.5
     },
     "https://www.maui.co.za/vehicles/": {
-      "clicks": 10,
-      "impressions": 2387,
-      "position": 16.098449937159614
+      "clicks": 11,
+      "impressions": 2359,
+      "position": 16.187791437049597
     },
     "https://www.maui.co.za/waiver/": {
       "clicks": 2,
-      "impressions": 42,
-      "position": 15.476190476190476
+      "impressions": 44,
+      "position": 15.090909090909092
     },
     "https://www.maui.co.za/wp-content/uploads/2020/05/specifications_and_equipment_m6b.pdf": {
-      "clicks": 1,
-      "impressions": 46,
-      "position": 7.413043478260869
+      "clicks": 0,
+      "impressions": 43,
+      "position": 7.72093023255814
     },
     "https://www.maui.co.za/wp-content/uploads/2026/02/THRSA-Rental-Terms-Conditions-May-2025.pdf": {
       "clicks": 2,
-      "impressions": 87,
-      "position": 11.505747126436782
+      "impressions": 86,
+      "position": 11.63953488372093
     }
   },
   "pages_current": {
     "https://www.maui.co.za/": {
-      "clicks": 116,
-      "impressions": 4014,
-      "position": 7.380169407075237
+      "clicks": 120,
+      "impressions": 4227,
+      "position": 7.453276555476697
     },
     "https://www.maui.co.za/2-sleeper-navi/": {
       "clicks": 0,
-      "impressions": 29,
-      "position": 7.689655172413793
+      "impressions": 33,
+      "position": 7.0606060606060606
     },
     "https://www.maui.co.za/4-sleeper-motorhome/": {
-      "clicks": 8,
-      "impressions": 146,
-      "position": 7.623287671232877
+      "clicks": 6,
+      "impressions": 153,
+      "position": 7.26797385620915
     },
     "https://www.maui.co.za/6-sleeper-motorhome/": {
       "clicks": 5,
-      "impressions": 112,
-      "position": 5.803571428571429
+      "impressions": 113,
+      "position": 5.79646017699115
     },
     "https://www.maui.co.za/branches/": {
       "clicks": 0,
-      "impressions": 149,
-      "position": 4.328859060402685
+      "impressions": 140,
+      "position": 4.292857142857143
     },
     "https://www.maui.co.za/contact-us/": {
       "clicks": 1,
-      "impressions": 108,
-      "position": 6.953703703703703
+      "impressions": 106,
+      "position": 6.566037735849057
     },
     "https://www.maui.co.za/faqs/": {
       "clicks": 1,
-      "impressions": 83,
-      "position": 10.939759036144578
+      "impressions": 79,
+      "position": 11.620253164556962
     },
     "https://www.maui.co.za/get-a-quote/": {
       "clicks": 1,
-      "impressions": 30,
-      "position": 9.966666666666667
+      "impressions": 28,
+      "position": 11.071428571428571
     },
     "https://www.maui.co.za/motorhome-hire-cape-town/": {
       "clicks": 0,
-      "impressions": 43,
-      "position": 7.790697674418604
+      "impressions": 46,
+      "position": 7.630434782608695
     },
     "https://www.maui.co.za/motorhome-hire-durban/": {
       "clicks": 0,
-      "impressions": 44,
-      "position": 9.659090909090908
+      "impressions": 38,
+      "position": 10.18421052631579
     },
     "https://www.maui.co.za/motorhome-hire-east-london/": {
       "clicks": 0,
-      "impressions": 4,
-      "position": 8.25
+      "impressions": 5,
+      "position": 10.2
     },
     "https://www.maui.co.za/motorhome-hire-george/": {
       "clicks": 1,
-      "impressions": 22,
-      "position": 14.045454545454545
+      "impressions": 16,
+      "position": 14
     },
     "https://www.maui.co.za/motorhome-hire-johannesburg/": {
       "clicks": 0,
-      "impressions": 46,
-      "position": 9.26086956521739
+      "impressions": 43,
+      "position": 9.395348837209303
     },
     "https://www.maui.co.za/motorhome-hire-knysna/": {
       "clicks": 0,
       "impressions": 15,
-      "position": 4.666666666666666
+      "position": 4.333333333333334
     },
     "https://www.maui.co.za/motorhome-hire-nelspruit/": {
       "clicks": 1,
-      "impressions": 54,
-      "position": 4.333333333333334
+      "impressions": 56,
+      "position": 4.375
     },
     "https://www.maui.co.za/motorhome-hire-port-elizabeth/": {
       "clicks": 5,
-      "impressions": 61,
-      "position": 7.032786885245901
+      "impressions": 60,
+      "position": 7.016666666666667
     },
     "https://www.maui.co.za/travel-info/": {
       "clicks": 0,
-      "impressions": 10,
-      "position": 8.5
+      "impressions": 9,
+      "position": 8
     },
     "https://www.maui.co.za/travel-info/cape-town/": {
       "clicks": 0,
-      "impressions": 63,
-      "position": 3.873015873015873
+      "impressions": 72,
+      "position": 3.9166666666666665
     },
     "https://www.maui.co.za/travel-info/cape-town/cape-point/": {
       "clicks": 0,
@@ -552,8 +547,8 @@
     },
     "https://www.maui.co.za/travel-info/cape-town/stellenbosch/": {
       "clicks": 0,
-      "impressions": 3,
-      "position": 11.666666666666666
+      "impressions": 2,
+      "position": 12.5
     },
     "https://www.maui.co.za/travel-info/eswatini/": {
       "clicks": 0,
@@ -562,18 +557,18 @@
     },
     "https://www.maui.co.za/travel-info/kruger-national-park/": {
       "clicks": 0,
-      "impressions": 24,
-      "position": 8.25
+      "impressions": 31,
+      "position": 8.451612903225806
     },
     "https://www.maui.co.za/travel-info/kwazulu-natal/": {
       "clicks": 0,
-      "impressions": 2,
-      "position": 7
+      "impressions": 3,
+      "position": 11.333333333333334
     },
     "https://www.maui.co.za/travel-info/kwazulu-natal/durban/": {
       "clicks": 0,
       "impressions": 2,
-      "position": 6
+      "position": 4
     },
     "https://www.maui.co.za/travel-info/kwazulu-natal/st-lucia/": {
       "clicks": 1,
@@ -593,12 +588,12 @@
     "https://www.maui.co.za/travel-info/south-africa/": {
       "clicks": 0,
       "impressions": 8,
-      "position": 5.5
+      "position": 5.75
     },
     "https://www.maui.co.za/travel-info/south-africa/drakensberg/": {
       "clicks": 0,
-      "impressions": 7,
-      "position": 17.857142857142858
+      "impressions": 5,
+      "position": 24.6
     },
     "https://www.maui.co.za/travel-info/south-africa/garden-route/": {
       "clicks": 0,
@@ -612,26 +607,25 @@
     },
     "https://www.maui.co.za/vehicles/": {
       "clicks": 6,
-      "impressions": 479,
-      "position": 7.903966597077244
+      "impressions": 494,
+      "position": 8.046558704453442
     },
     "https://www.maui.co.za/waiver/": {
       "clicks": 1,
-      "impressions": 8,
-      "position": 5.75
-    },
-    "https://www.maui.co.za/wp-content/uploads/2020/05/specifications_and_equipment_m6b.pdf": {
-      "clicks": 0,
-      "impressions": 1,
-      "position": 1
+      "impressions": 7,
+      "position": 4.857142857142858
     },
     "https://www.maui.co.za/wp-content/uploads/2026/02/THRSA-Rental-Terms-Conditions-May-2025.pdf": {
       "clicks": 0,
-      "impressions": 17,
-      "position": 3.9411764705882355
+      "impressions": 21,
+      "position": 4.238095238095238
     }
   },
   "source_status": {
+    "crux": {
+      "ok": true,
+      "targets": 4
+    },
     "ga4": {
       "days_pulled": 43,
       "ok": true

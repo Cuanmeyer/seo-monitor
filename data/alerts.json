@@ -640,7 +640,7 @@
     "summary": "CTR down 20% while impressions ran +33.7% and clicks +6.9%"
   },
   {
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "baseline_value": 0,
     "client": "travelstar",
     "client_name": "Travelstar Motorhomes",
@@ -651,9 +651,9 @@
     ],
     "detected_at": "2026-12-14T22:00:54+00:00",
     "hint": "Indexation changed in the same run. Check coverage before looking anywhere else.",
-    "last_seen": "2027-01-01T13:27:37+00:00",
+    "last_seen": "2027-01-02T12:00:18+00:00",
     "link": "https://search.google.com/search-console/index?resource_id=https%3A%2F%2Ftravelstar.co.za%2F",
-    "occurrences": 19,
+    "occurrences": 20,
     "pct_change": null,
     "severity": "critical",
     "signal": "indexation_priority",
@@ -703,73 +703,73 @@
     "summary": "Indexed rate on the sample fell 10.0 points to 80.0%"
   },
   {
-    "as_of": "2026-12-29",
-    "baseline_value": 11086,
+    "as_of": "2026-12-30",
+    "baseline_value": 10786,
     "client": "greyhound",
     "client_name": "Greyhound",
-    "current_value": 5626,
+    "current_value": 5649,
     "detail": [
-      "/: 3988 -> 2193 (-45%)",
-      "/book-tickets/: 1426 -> 686 (-52%)",
-      "/bus-tickets/johannesburg-to-durban/: 424 -> 177 (-58%)",
-      "/bus-tickets/johannesburg-to-eastern-cape/: 301 -> 90 (-70%)",
-      "/bus-tickets/cape-town-to-johannesburg/: 244 -> 85 (-65%)"
+      "/: 3911 -> 2217 (-43%)",
+      "/book-tickets/: 1372 -> 721 (-48%)",
+      "/bus-tickets/johannesburg-to-durban/: 409 -> 183 (-55%)",
+      "/bus-tickets/johannesburg-to-eastern-cape/: 297 -> 78 (-74%)",
+      "/bus-tickets/cape-town-to-johannesburg/: 234 -> 86 (-63%)"
     ],
     "detected_at": "2026-12-26T11:26:23+00:00",
     "hint": "Clicks and impressions fell together, which is visibility loss rather than a CTR problem. Check indexation and rankings on the affected pages.",
-    "last_seen": "2027-01-01T13:24:11+00:00",
+    "last_seen": "2027-01-02T11:56:48+00:00",
     "link": "https://search.google.com/search-console/performance/search-analytics?resource_id=https%3A%2F%2Fgreyhound.co.za%2F",
-    "occurrences": 7,
-    "pct_change": -49.3,
+    "occurrences": 8,
+    "pct_change": -47.6,
     "severity": "critical",
     "signal": "organic_clicks",
     "status": "open",
-    "summary": "Organic clicks -49.3% against a 28-day baseline"
+    "summary": "Organic clicks -47.6% against a 28-day baseline"
   },
   {
-    "as_of": "2026-12-29",
-    "baseline_value": 923,
+    "as_of": "2026-12-30",
+    "baseline_value": 910,
     "client": "nfc",
     "client_name": "NFC",
-    "current_value": 614,
+    "current_value": 627,
     "detail": [
-      "/: 454 -> 293 (-36%)",
-      "/contact/: 55 -> 35 (-37%)",
-      "/vehicles/: 73 -> 54 (-26%)",
-      "/rent-to-own-cars/boksburg/: 44 -> 27 (-39%)",
-      "/no-credit-no-problem-how-rent-to-own-cars-help-people-without-a-credit-history/: 11 -> 1 (-91%)"
+      "/: 451 -> 302 (-33%)",
+      "/contact/: 53 -> 32 (-40%)",
+      "/rent-to-own-cars/boksburg/: 44 -> 28 (-37%)",
+      "/vehicles/: 72 -> 60 (-17%)",
+      "/rent-to-own-vehicles/lepas-amur/: 13 -> 3 (-77%)"
     ],
     "detected_at": "2026-12-27T11:37:19+00:00",
     "hint": "Clicks and impressions fell together, which is visibility loss rather than a CTR problem. Check indexation and rankings on the affected pages.",
-    "last_seen": "2027-01-01T13:26:30+00:00",
+    "last_seen": "2027-01-02T11:59:07+00:00",
     "link": "https://search.google.com/search-console/performance/search-analytics?resource_id=https%3A%2F%2Fnfc.co.za%2F",
-    "occurrences": 6,
-    "pct_change": -33.5,
+    "occurrences": 7,
+    "pct_change": -31.1,
     "severity": "critical",
     "signal": "organic_clicks",
     "status": "open",
-    "summary": "Organic clicks -33.5% against a 28-day baseline"
+    "summary": "Organic clicks -31.1% against a 28-day baseline"
   },
   {
-    "as_of": "2026-12-29",
-    "baseline_value": 554,
+    "as_of": "2026-12-30",
+    "baseline_value": 538,
     "client": "arcstore",
     "client_name": "ArcStore",
-    "current_value": 372,
+    "current_value": 368,
     "detail": [
-      "chatgpt.com: 3271",
+      "chatgpt.com: 3238",
       "gemini.google.com: 35",
       "claude.ai: 3"
     ],
     "detected_at": "2026-12-28T13:51:42+00:00",
     "hint": "No single cause stands out. Open the GSC performance view and segment by page and query.",
-    "last_seen": "2027-01-01T13:22:51+00:00",
+    "last_seen": "2027-01-02T11:55:29+00:00",
     "link": null,
-    "occurrences": 5,
-    "pct_change": -32.9,
+    "occurrences": 6,
+    "pct_change": -31.7,
     "severity": "warning",
     "signal": "llm_referrals",
     "status": "open",
-    "summary": "Sessions from LLM surfaces -32.9% against baseline"
+    "summary": "Sessions from LLM surfaces -31.7% against baseline"
   }
 ]

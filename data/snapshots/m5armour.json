@@ -1,26 +1,26 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "baseline_scale": 4.0,
   "cwv": {
     "home": {
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 91.3,
+          "good_pct": 91.9,
           "p75": 0.0,
-          "poor_pct": 2.1,
+          "poor_pct": 2.0,
           "rating": "good"
         },
         "INP": {
-          "good_pct": 69.7,
-          "p75": 228.0,
-          "poor_pct": 7.8,
+          "good_pct": 67.5,
+          "p75": 249.0,
+          "poor_pct": 8.1,
           "rating": "needs_improvement"
         },
         "LCP": {
-          "good_pct": 28.9,
-          "p75": 6021.0,
-          "poor_pct": 46.7,
+          "good_pct": 29.6,
+          "p75": 5997.0,
+          "poor_pct": 45.3,
           "rating": "poor"
         }
       },
@@ -30,21 +30,21 @@
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 94.6,
+          "good_pct": 94.9,
           "p75": 0.01,
-          "poor_pct": 1.7,
+          "poor_pct": 1.1,
           "rating": "good"
         },
         "INP": {
-          "good_pct": 74.1,
-          "p75": 206.0,
-          "poor_pct": 5.4,
+          "good_pct": 72.8,
+          "p75": 209.0,
+          "poor_pct": 5.1,
           "rating": "needs_improvement"
         },
         "LCP": {
-          "good_pct": 70.7,
-          "p75": 2816.0,
-          "poor_pct": 12.7,
+          "good_pct": 75.0,
+          "p75": 2528.0,
+          "poor_pct": 11.2,
           "rating": "needs_improvement"
         }
       },
@@ -54,21 +54,21 @@
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 92.9,
+          "good_pct": 93.3,
           "p75": 0.0,
-          "poor_pct": 2.1,
+          "poor_pct": 1.8,
           "rating": "good"
         },
         "INP": {
-          "good_pct": 67.4,
-          "p75": 247.0,
+          "good_pct": 65.5,
+          "p75": 260.0,
           "poor_pct": 7.9,
           "rating": "needs_improvement"
         },
         "LCP": {
-          "good_pct": 50.7,
-          "p75": 4488.0,
-          "poor_pct": 29.6,
+          "good_pct": 52.6,
+          "p75": 4331.0,
+          "poor_pct": 28.5,
           "rating": "poor"
         }
       },
@@ -150,28 +150,28 @@
     }
   },
   "llm_by_source": {
-    "chatgpt.com": 10
+    "chatgpt.com": 11
   },
   "pages_baseline": {
     "https://m5armour.co.za/": {
-      "clicks": 128,
-      "impressions": 2954,
-      "position": 11.167230873392011
+      "clicks": 129,
+      "impressions": 2962,
+      "position": 11.100270087778528
     },
     "https://m5armour.co.za/about-m5-armour/": {
       "clicks": 0,
-      "impressions": 180,
-      "position": 13.472222222222221
+      "impressions": 186,
+      "position": 12.763440860215054
     },
     "https://m5armour.co.za/armoured-toyota-hilux-guide/": {
-      "clicks": 1,
-      "impressions": 19,
-      "position": 9.578947368421053
+      "clicks": 2,
+      "impressions": 21,
+      "position": 8.904761904761905
     },
     "https://m5armour.co.za/armoured-vehicles/2025-toyota-landcruiser-300-v6-3-3d-zx-white-1691933/": {
       "clicks": 0,
-      "impressions": 15,
-      "position": 7.266666666666667
+      "impressions": 17,
+      "position": 7.0588235294117645
     },
     "https://m5armour.co.za/armoured-vehicles/2026-toyota-fortuner-2-8-gd-6-4x4-vx-a-t-white-1269289/": {
       "clicks": 0,
@@ -185,8 +185,8 @@
     },
     "https://m5armour.co.za/armoured-vehicles/2026-toyota-fortuner-2-8-gd-6-4x4-vx-a-t-white-1354332/": {
       "clicks": 1,
-      "impressions": 16,
-      "position": 3.5625
+      "impressions": 18,
+      "position": 3.611111111111111
     },
     "https://m5armour.co.za/armoured-vehicles/2026-toyota-hilux-2-8-gd-6-rb-legend-4x4-a-t-p-u-d-c-white-1688679/": {
       "clicks": 0,
@@ -195,43 +195,43 @@
     },
     "https://m5armour.co.za/armoured-vehicles/2026-toyota-hilux-2-8-gd-6-rb-legend-55-4x4-a-t-p-u-d-c-white-1777282/": {
       "clicks": 0,
-      "impressions": 22,
-      "position": 5.181818181818182
+      "impressions": 23,
+      "position": 5.086956521739131
     },
     "https://m5armour.co.za/b4-armoured-vehicles/": {
       "clicks": 7,
-      "impressions": 143,
-      "position": 30.013986013986013
+      "impressions": 148,
+      "position": 27.094594594594593
     },
     "https://m5armour.co.za/b6-armour-ak-47/": {
       "clicks": 1,
-      "impressions": 86,
-      "position": 11.162790697674419
+      "impressions": 88,
+      "position": 11.147727272727273
     },
     "https://m5armour.co.za/b6-armoured-vehicles/": {
-      "clicks": 22,
-      "impressions": 747,
-      "position": 14.938420348058902
+      "clicks": 25,
+      "impressions": 746,
+      "position": 14.343163538873995
     },
     "https://m5armour.co.za/buy-vehicles/": {
-      "clicks": 86,
-      "impressions": 1642,
-      "position": 14.007917174177832
+      "clicks": 85,
+      "impressions": 1625,
+      "position": 13.884923076923076
     },
     "https://m5armour.co.za/contact-us/": {
       "clicks": 0,
       "impressions": 119,
-      "position": 6.957983193277311
+      "position": 7.588235294117647
     },
     "https://m5armour.co.za/cost-to-armour-a-vehicle/": {
       "clicks": 6,
-      "impressions": 553,
-      "position": 7.182640144665461
+      "impressions": 577,
+      "position": 7.121317157712305
     },
     "https://m5armour.co.za/faqs/": {
       "clicks": 1,
-      "impressions": 45,
-      "position": 9.6
+      "impressions": 50,
+      "position": 9.02
     },
     "https://m5armour.co.za/ford-ranger-armoured-bakkies/": {
       "clicks": 2,
@@ -240,13 +240,13 @@
     },
     "https://m5armour.co.za/new-builds-in-progress/": {
       "clicks": 0,
-      "impressions": 37,
-      "position": 13.135135135135135
+      "impressions": 36,
+      "position": 13.36111111111111
     },
     "https://m5armour.co.za/new-vs-second-hand-armoured-vehicles/": {
       "clicks": 0,
-      "impressions": 110,
-      "position": 3.1272727272727274
+      "impressions": 109,
+      "position": 3.165137614678899
     },
     "https://m5armour.co.za/privacy-policy/": {
       "clicks": 0,
@@ -260,30 +260,30 @@
     },
     "https://m5armour.co.za/toyota-armoured-cars/": {
       "clicks": 5,
-      "impressions": 133,
-      "position": 25.18045112781955
+      "impressions": 128,
+      "position": 23.0625
     }
   },
   "pages_current": {
     "https://m5armour.co.za/": {
-      "clicks": 41,
-      "impressions": 842,
-      "position": 9.147268408551069
+      "clicks": 40,
+      "impressions": 859,
+      "position": 9.020954598370198
     },
     "https://m5armour.co.za/about-m5-armour/": {
       "clicks": 1,
-      "impressions": 52,
-      "position": 6.25
+      "impressions": 42,
+      "position": 6.5476190476190474
     },
     "https://m5armour.co.za/armoured-toyota-hilux-guide/": {
-      "clicks": 1,
-      "impressions": 6,
-      "position": 6.333333333333333
+      "clicks": 0,
+      "impressions": 7,
+      "position": 7.428571428571429
     },
     "https://m5armour.co.za/armoured-vehicles/2025-toyota-landcruiser-300-v6-3-3d-zx-white-1691933/": {
       "clicks": 0,
-      "impressions": 5,
-      "position": 4.4
+      "impressions": 4,
+      "position": 3
     },
     "https://m5armour.co.za/armoured-vehicles/2026-toyota-fortuner-2-8-gd-6-4x4-vx-a-t-white-1269900/": {
       "clicks": 0,
@@ -292,76 +292,80 @@
     },
     "https://m5armour.co.za/armoured-vehicles/2026-toyota-fortuner-2-8-gd-6-4x4-vx-a-t-white-1269905/": {
       "clicks": 0,
-      "impressions": 1,
-      "position": 8
+      "impressions": 2,
+      "position": 4.5
     },
     "https://m5armour.co.za/armoured-vehicles/2026-toyota-fortuner-2-8-gd-6-4x4-vx-a-t-white-1354332/": {
       "clicks": 0,
-      "impressions": 12,
-      "position": 4.5
+      "impressions": 14,
+      "position": 4
     },
     "https://m5armour.co.za/armoured-vehicles/2026-toyota-hilux-2-8-gd-6-rb-legend-55-4x4-a-t-p-u-d-c-white-1777282/": {
       "clicks": 0,
-      "impressions": 6,
-      "position": 4.666666666666666
+      "impressions": 7,
+      "position": 5.428571428571429
     },
     "https://m5armour.co.za/b4-armoured-vehicles/": {
-      "clicks": 0,
-      "impressions": 55,
-      "position": 20.70909090909091
+      "clicks": 1,
+      "impressions": 50,
+      "position": 21.8
     },
     "https://m5armour.co.za/b6-armour-ak-47/": {
       "clicks": 0,
       "impressions": 27,
-      "position": 5.074074074074074
+      "position": 5.148148148148148
     },
     "https://m5armour.co.za/b6-armoured-vehicles/": {
-      "clicks": 15,
-      "impressions": 227,
-      "position": 7.60352422907489
+      "clicks": 14,
+      "impressions": 238,
+      "position": 7.794117647058823
     },
     "https://m5armour.co.za/buy-vehicles/": {
-      "clicks": 26,
-      "impressions": 355,
-      "position": 10.073239436619719
+      "clicks": 25,
+      "impressions": 347,
+      "position": 10.285302593659942
     },
     "https://m5armour.co.za/contact-us/": {
       "clicks": 0,
-      "impressions": 23,
-      "position": 10.26086956521739
+      "impressions": 16,
+      "position": 8.125
     },
     "https://m5armour.co.za/cost-to-armour-a-vehicle/": {
       "clicks": 1,
-      "impressions": 175,
-      "position": 6.982857142857143
+      "impressions": 170,
+      "position": 7.288235294117647
     },
     "https://m5armour.co.za/faqs/": {
       "clicks": 0,
       "impressions": 21,
-      "position": 2.571428571428571
+      "position": 3.238095238095238
     },
     "https://m5armour.co.za/ford-ranger-armoured-bakkies/": {
       "clicks": 0,
-      "impressions": 16,
-      "position": 7.5
+      "impressions": 17,
+      "position": 7.529411764705882
     },
     "https://m5armour.co.za/new-builds-in-progress/": {
       "clicks": 0,
-      "impressions": 7,
-      "position": 8.571428571428571
+      "impressions": 6,
+      "position": 9.833333333333334
     },
     "https://m5armour.co.za/new-vs-second-hand-armoured-vehicles/": {
       "clicks": 0,
-      "impressions": 28,
-      "position": 3.0357142857142856
+      "impressions": 25,
+      "position": 3
     },
     "https://m5armour.co.za/toyota-armoured-cars/": {
       "clicks": 0,
-      "impressions": 15,
-      "position": 4.533333333333333
+      "impressions": 11,
+      "position": 4.909090909090909
     }
   },
   "source_status": {
+    "crux": {
+      "ok": true,
+      "targets": 3
+    },
     "ga4": {
       "days_pulled": 43,
       "ok": true

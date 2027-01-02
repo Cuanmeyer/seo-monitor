@@ -1,32 +1,8 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "baseline_scale": 4.0,
   "cwv": {
     "home": {
-      "form_factor": "PHONE",
-      "metrics": {
-        "CLS": {
-          "good_pct": 99.7,
-          "p75": 0.0,
-          "poor_pct": 0.2,
-          "rating": "good"
-        },
-        "INP": {
-          "good_pct": 59.0,
-          "p75": 271.0,
-          "poor_pct": 9.0,
-          "rating": "needs_improvement"
-        },
-        "LCP": {
-          "good_pct": 48.6,
-          "p75": 3775.0,
-          "poor_pct": 22.0,
-          "rating": "needs_improvement"
-        }
-      },
-      "ok": true
-    },
-    "listing": {
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
@@ -36,14 +12,38 @@
           "rating": "good"
         },
         "INP": {
-          "good_pct": 70.0,
-          "p75": 219.0,
-          "poor_pct": 3.8,
+          "good_pct": 60.2,
+          "p75": 264.0,
+          "poor_pct": 9.0,
           "rating": "needs_improvement"
         },
         "LCP": {
-          "good_pct": 82.8,
-          "p75": 2082.0,
+          "good_pct": 50.6,
+          "p75": 3702.0,
+          "poor_pct": 20.8,
+          "rating": "needs_improvement"
+        }
+      },
+      "ok": true
+    },
+    "listing": {
+      "form_factor": "PHONE",
+      "metrics": {
+        "CLS": {
+          "good_pct": 99.9,
+          "p75": 0.0,
+          "poor_pct": 0.0,
+          "rating": "good"
+        },
+        "INP": {
+          "good_pct": 69.7,
+          "p75": 220.0,
+          "poor_pct": 3.6,
+          "rating": "needs_improvement"
+        },
+        "LCP": {
+          "good_pct": 84.3,
+          "p75": 2022.0,
           "poor_pct": 4.4,
           "rating": "good"
         }
@@ -54,21 +54,21 @@
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 93.9,
+          "good_pct": 94.1,
           "p75": 0.0,
           "poor_pct": 1.0,
           "rating": "good"
         },
         "INP": {
-          "good_pct": 61.9,
+          "good_pct": 62.0,
           "p75": 253.0,
-          "poor_pct": 6.3,
+          "poor_pct": 6.6,
           "rating": "needs_improvement"
         },
         "LCP": {
-          "good_pct": 76.6,
-          "p75": 2398.0,
-          "poor_pct": 8.2,
+          "good_pct": 77.8,
+          "p75": 2304.0,
+          "poor_pct": 8.0,
           "rating": "good"
         }
       },
@@ -82,7 +82,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://travelstar.co.za/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2027-01-01T10:08:02Z",
+      "last_crawl": "2027-01-02T07:05:30Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://travelstar.co.za/",
@@ -92,7 +92,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://travelstar.co.za/all-motorhomes/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2027-01-01T11:48:05Z",
+      "last_crawl": "2027-01-02T06:47:54Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://travelstar.co.za/all-motorhomes/",
@@ -112,7 +112,7 @@
       "coverage_state": "Page with redirect",
       "google_canonical": "https://travelstar.co.za/contact-travelstar-motorhomes-cape-town/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2027-01-01T09:18:03Z",
+      "last_crawl": "2027-01-02T04:17:54Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://travelstar.co.za/contact-travelstar-motorhomes-cape-town/",
@@ -142,7 +142,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://travelstar.co.za/used-motorhomes/iveco/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-31T06:48:48Z",
+      "last_crawl": "2027-01-02T03:36:55Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://travelstar.co.za/used-motorhomes/iveco/",
@@ -162,7 +162,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://travelstar.co.za/used-motorhomes/motorhomes/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2027-01-01T05:19:16Z",
+      "last_crawl": "2027-01-01T17:17:22Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://travelstar.co.za/used-motorhomes/motorhomes/",
@@ -180,34 +180,34 @@
     }
   },
   "llm_by_source": {
-    "chatgpt.com": 98,
+    "chatgpt.com": 100,
     "gemini.google.com": 1
   },
   "pages_baseline": {
     "https://travelstar.co.za/": {
-      "clicks": 954,
-      "impressions": 23974,
-      "position": 11.626762325853008
+      "clicks": 944,
+      "impressions": 23852,
+      "position": 11.635502263961094
     },
     "https://travelstar.co.za/about-us/": {
       "clicks": 1,
       "impressions": 451,
-      "position": 4.7560975609756095
+      "position": 4.886917960088692
     },
     "https://travelstar.co.za/all-motorhomes/": {
       "clicks": 36,
-      "impressions": 2577,
-      "position": 22.750097012029492
+      "impressions": 2564,
+      "position": 22.903276131045242
     },
     "https://travelstar.co.za/blog/bakkie-campers-vs-motorhomes/": {
       "clicks": 15,
-      "impressions": 969,
-      "position": 8.155830753353973
+      "impressions": 962,
+      "position": 8.130977130977131
     },
     "https://travelstar.co.za/blog/best-motorhome-campsites-western-cape/": {
       "clicks": 27,
-      "impressions": 2439,
-      "position": 11.514145141451415
+      "impressions": 2376,
+      "position": 11.762626262626263
     },
     "https://travelstar.co.za/blog/buying-motorhome-privately-vs-dealer/": {
       "clicks": 2,
@@ -216,8 +216,8 @@
     },
     "https://travelstar.co.za/blog/cape-town-garden-route-motorhome-itinerary/": {
       "clicks": 1,
-      "impressions": 182,
-      "position": 8.675824175824175
+      "impressions": 178,
+      "position": 8.702247191011235
     },
     "https://travelstar.co.za/blog/category/ownership-maintenance/": {
       "clicks": 0,
@@ -231,43 +231,43 @@
     },
     "https://travelstar.co.za/blog/motorhome-insurance-south-africa/": {
       "clicks": 4,
-      "impressions": 1926,
-      "position": 14.711318795430945
+      "impressions": 1833,
+      "position": 14.903982542280415
     },
     "https://travelstar.co.za/blog/motorhome-packing-checklist/": {
       "clicks": 1,
-      "impressions": 67,
-      "position": 8.014925373134329
+      "impressions": 70,
+      "position": 8.257142857142856
     },
     "https://travelstar.co.za/blog/new-vs-used-motorhome/": {
       "clicks": 2,
-      "impressions": 90,
-      "position": 11.844444444444445
+      "impressions": 92,
+      "position": 12.217391304347826
     },
     "https://travelstar.co.za/contact-lifestyle-motorhomes-boksburg/": {
-      "clicks": 102,
-      "impressions": 2757,
-      "position": 6.20348204570185
+      "clicks": 101,
+      "impressions": 2707,
+      "position": 6.208348725526413
     },
     "https://travelstar.co.za/contact-lifestyle-motorhomes-cape-town/": {
       "clicks": 12,
-      "impressions": 847,
-      "position": 9.62809917355372
+      "impressions": 817,
+      "position": 9.771113831089352
     },
     "https://travelstar.co.za/contact-travelstar-motorhomes-boksburg/": {
-      "clicks": 3,
-      "impressions": 176,
-      "position": 6.784090909090909
+      "clicks": 4,
+      "impressions": 215,
+      "position": 6.813953488372093
     },
     "https://travelstar.co.za/contact-travelstar-motorhomes-cape-town/": {
       "clicks": 1,
-      "impressions": 87,
-      "position": 6.505747126436781
+      "impressions": 103,
+      "position": 6.572815533980583
     },
     "https://travelstar.co.za/contact-us/": {
       "clicks": 2,
-      "impressions": 250,
-      "position": 5.364
+      "impressions": 254,
+      "position": 5.393700787401575
     },
     "https://travelstar.co.za/disclaimer/": {
       "clicks": 1,
@@ -275,14 +275,14 @@
       "position": 11.217391304347826
     },
     "https://travelstar.co.za/new-motorhomes/": {
-      "clicks": 118,
-      "impressions": 3228,
-      "position": 12.379801734820322
+      "clicks": 119,
+      "impressions": 3260,
+      "position": 12.498466257668712
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2018-iveco-4-berth-motorhome-white-1695899/": {
       "clicks": 0,
-      "impressions": 19,
-      "position": 10.526315789473685
+      "impressions": 20,
+      "position": 10.05
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2018-iveco-daily-4-berth-motorhome-white-1214179/": {
       "clicks": 0,
@@ -291,8 +291,8 @@
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2018-iveco-daily-4-berth-motorhome-white-924993/": {
       "clicks": 0,
-      "impressions": 134,
-      "position": 9.029850746268657
+      "impressions": 138,
+      "position": 9
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2018-iveco-daily-4-berth-motorhome-white-924995/": {
       "clicks": 0,
@@ -301,13 +301,13 @@
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2018-iveco-daily-4-berth-motorhome-white-925018/": {
       "clicks": 1,
-      "impressions": 20,
-      "position": 7.8
+      "impressions": 22,
+      "position": 7.590909090909091
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2018-iveco-daily-4-berth-motorhome-white-935492/": {
       "clicks": 0,
       "impressions": 56,
-      "position": 7.392857142857143
+      "position": 7.410714285714286
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2018-iveco-daily-4-berth-motorhome-white-935495/": {
       "clicks": 0,
@@ -316,38 +316,38 @@
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2019-iveco-daily-4-berth-motorhome-white-925013/": {
       "clicks": 0,
-      "impressions": 30,
-      "position": 12.366666666666667
+      "impressions": 27,
+      "position": 12.814814814814815
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2019-iveco-daily-4-berth-motorhome-white-935489/": {
       "clicks": 0,
-      "impressions": 39,
-      "position": 8.461538461538462
+      "impressions": 42,
+      "position": 8.404761904761905
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2019-toyota-hilux-2-4-gd-6-srx-4x4-p-u-s-c-equipped-white-924874/": {
       "clicks": 2,
-      "impressions": 3,
-      "position": 9
+      "impressions": 4,
+      "position": 9.25
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2019-toyota-land-cruiser-orion-79-4-2d-p-u-s-c-white-1082729/": {
       "clicks": 2,
       "impressions": 34,
-      "position": 4.617647058823529
+      "position": 6.0588235294117645
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2020-iveco-daily-4-berth-motorhome-white-1339362/": {
       "clicks": 0,
       "impressions": 19,
-      "position": 15.105263157894736
+      "position": 14.947368421052632
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2020-iveco-daily-6-berth-motorhome-white-1221728/": {
       "clicks": 0,
-      "impressions": 34,
-      "position": 6.588235294117647
+      "impressions": 37,
+      "position": 6.405405405405405
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2020-iveco-daily-6-berth-motorhome-white-1374949/": {
-      "clicks": 1,
-      "impressions": 90,
-      "position": 16.133333333333333
+      "clicks": 2,
+      "impressions": 92,
+      "position": 15.826086956521738
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2020-toyota-land-cruiser-orion-79-4-2d-p-u-s-c-white-1082724/": {
       "clicks": 0,
@@ -361,8 +361,8 @@
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2021-iveco-6-berth-motorhome-white-1693857/": {
       "clicks": 0,
-      "impressions": 7,
-      "position": 5.571428571428571
+      "impressions": 4,
+      "position": 6
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2022-iveco-daily-4-berth-motorhome-white-1666761/": {
       "clicks": 0,
@@ -371,43 +371,38 @@
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2022-mercedes-benz-316-cdi-6b-motorhome-white-1709393/": {
       "clicks": 1,
-      "impressions": 12,
-      "position": 4.583333333333334
+      "impressions": 11,
+      "position": 4.818181818181818
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2022-mercedes-benz-6-berth-motorhome-white-1743317/": {
       "clicks": 2,
-      "impressions": 22,
-      "position": 11.090909090909092
+      "impressions": 23,
+      "position": 10.652173913043478
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2022-mercedes-benz-6-berth-motorhome-white-1743319/": {
       "clicks": 0,
-      "impressions": 4,
-      "position": 3.5
-    },
-    "https://travelstar.co.za/pre-owned-motorhomes/2022-mercedes-benz-sprinter-316-cdi-lwb-6b-white-1693222/": {
-      "clicks": 0,
-      "impressions": 1,
-      "position": 4
+      "impressions": 2,
+      "position": 6
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2023-toyota-hilux-dc-2-4-4x4-raider-d-cab-white-1527089/": {
       "clicks": 0,
-      "impressions": 2,
-      "position": 15.5
+      "impressions": 1,
+      "position": 22
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2026-mercedes-benz-317-cid-sprinter-lwb-white-1398100/": {
       "clicks": 1,
-      "impressions": 46,
-      "position": 7.173913043478261
+      "impressions": 49,
+      "position": 7.142857142857143
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2026-mercedes-benz-sprinter-319-2-0-cdi-awd-6b-a-t-white-1693223/": {
-      "clicks": 1,
-      "impressions": 48,
-      "position": 6.583333333333333
+      "clicks": 2,
+      "impressions": 47,
+      "position": 6.531914893617022
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2026-mercedes-benz-sprinter-319-2-0-cdi-awd-6b-a-t-white-1693224/": {
       "clicks": 1,
-      "impressions": 73,
-      "position": 4.1506849315068495
+      "impressions": 74,
+      "position": 4.135135135135135
     },
     "https://travelstar.co.za/pre-owned-motorhomes/mercedes-benz-316-cdi-6b-motorhome-white-1709393/": {
       "clicks": 0,
@@ -426,70 +421,70 @@
     },
     "https://travelstar.co.za/used-motorhomes/caravans/": {
       "clicks": 1,
-      "impressions": 171,
-      "position": 14.035087719298245
+      "impressions": 175,
+      "position": 14.062857142857142
     },
     "https://travelstar.co.za/used-motorhomes/equipped-vehicles/": {
-      "clicks": 134,
-      "impressions": 2261,
-      "position": 13.285272003538257
+      "clicks": 133,
+      "impressions": 2282,
+      "position": 13.402716914986854
     },
     "https://travelstar.co.za/used-motorhomes/iveco/": {
-      "clicks": 90,
-      "impressions": 2555,
-      "position": 7.541682974559687
+      "clicks": 94,
+      "impressions": 2558,
+      "position": 7.593432369038311
     },
     "https://travelstar.co.za/used-motorhomes/mercedes-benz/": {
-      "clicks": 64,
-      "impressions": 2487,
-      "position": 10.668677121029353
+      "clicks": 61,
+      "impressions": 2457,
+      "position": 10.715506715506715
     },
     "https://travelstar.co.za/used-motorhomes/motorhomes/": {
       "clicks": 1922,
-      "impressions": 19045,
-      "position": 7.095668154371226
+      "impressions": 19096,
+      "position": 7.110284876413909
     },
     "https://travelstar.co.za/used-motorhomes/nissan/": {
       "clicks": 6,
-      "impressions": 73,
-      "position": 8.191780821917808
+      "impressions": 70,
+      "position": 8.5
     },
     "https://travelstar.co.za/used-motorhomes/specialty/": {
       "clicks": 0,
-      "impressions": 27,
-      "position": 8.666666666666668
+      "impressions": 29,
+      "position": 7.896551724137931
     },
     "https://travelstar.co.za/used-motorhomes/toyota/": {
       "clicks": 113,
-      "impressions": 2010,
-      "position": 9.882089552238806
+      "impressions": 1963,
+      "position": 10.096281202241467
     }
   },
   "pages_current": {
     "https://travelstar.co.za/": {
-      "clicks": 230,
-      "impressions": 4819,
-      "position": 6.97613612782735
+      "clicks": 235,
+      "impressions": 4887,
+      "position": 6.958461223654594
     },
     "https://travelstar.co.za/about-us/": {
       "clicks": 0,
-      "impressions": 62,
-      "position": 4.629032258064516
+      "impressions": 51,
+      "position": 4.235294117647059
     },
     "https://travelstar.co.za/all-motorhomes/": {
       "clicks": 10,
-      "impressions": 374,
-      "position": 11.975935828877006
+      "impressions": 372,
+      "position": 12.209677419354838
     },
     "https://travelstar.co.za/blog/bakkie-campers-vs-motorhomes/": {
-      "clicks": 3,
+      "clicks": 2,
       "impressions": 152,
-      "position": 7.368421052631579
+      "position": 7.421052631578948
     },
     "https://travelstar.co.za/blog/best-motorhome-campsites-western-cape/": {
-      "clicks": 3,
-      "impressions": 255,
-      "position": 16.694117647058825
+      "clicks": 2,
+      "impressions": 238,
+      "position": 16.61764705882353
     },
     "https://travelstar.co.za/blog/buying-motorhome-privately-vs-dealer/": {
       "clicks": 0,
@@ -498,8 +493,8 @@
     },
     "https://travelstar.co.za/blog/cape-town-garden-route-motorhome-itinerary/": {
       "clicks": 1,
-      "impressions": 29,
-      "position": 8.172413793103448
+      "impressions": 30,
+      "position": 8.833333333333332
     },
     "https://travelstar.co.za/blog/category/ownership-maintenance/": {
       "clicks": 0,
@@ -513,53 +508,53 @@
     },
     "https://travelstar.co.za/blog/motorhome-insurance-south-africa/": {
       "clicks": 0,
-      "impressions": 297,
-      "position": 16.383838383838384
+      "impressions": 288,
+      "position": 16.43402777777778
     },
     "https://travelstar.co.za/blog/motorhome-packing-checklist/": {
       "clicks": 0,
-      "impressions": 11,
-      "position": 8.727272727272727
+      "impressions": 8,
+      "position": 6.875
     },
     "https://travelstar.co.za/blog/new-vs-used-motorhome/": {
       "clicks": 0,
-      "impressions": 23,
-      "position": 16.17391304347826
+      "impressions": 25,
+      "position": 15.88
     },
     "https://travelstar.co.za/contact-lifestyle-motorhomes-boksburg/": {
-      "clicks": 23,
-      "impressions": 370,
-      "position": 3.1432432432432433
+      "clicks": 21,
+      "impressions": 364,
+      "position": 3.269230769230769
     },
     "https://travelstar.co.za/contact-travelstar-motorhomes-boksburg/": {
-      "clicks": 2,
-      "impressions": 199,
-      "position": 7.015075376884422
+      "clicks": 1,
+      "impressions": 200,
+      "position": 7.165
     },
     "https://travelstar.co.za/contact-travelstar-motorhomes-cape-town/": {
-      "clicks": 1,
-      "impressions": 143,
-      "position": 7.13986013986014
+      "clicks": 2,
+      "impressions": 157,
+      "position": 7.777070063694268
     },
     "https://travelstar.co.za/contact-us/": {
       "clicks": 1,
-      "impressions": 53,
-      "position": 5.716981132075472
+      "impressions": 45,
+      "position": 5.933333333333334
     },
     "https://travelstar.co.za/disclaimer/": {
       "clicks": 0,
-      "impressions": 3,
-      "position": 8.666666666666668
+      "impressions": 4,
+      "position": 6.75
     },
     "https://travelstar.co.za/new-motorhomes/": {
-      "clicks": 29,
-      "impressions": 724,
-      "position": 8.029005524861878
+      "clicks": 30,
+      "impressions": 683,
+      "position": 7.528550512445095
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2018-iveco-4-berth-motorhome-white-1695899/": {
       "clicks": 0,
-      "impressions": 7,
-      "position": 2.7142857142857144
+      "impressions": 6,
+      "position": 3
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2018-iveco-daily-4-berth-motorhome-white-1214179/": {
       "clicks": 0,
@@ -568,43 +563,38 @@
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2018-iveco-daily-4-berth-motorhome-white-924993/": {
       "clicks": 1,
-      "impressions": 44,
-      "position": 5.636363636363637
+      "impressions": 40,
+      "position": 5.15
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2018-iveco-daily-4-berth-motorhome-white-925018/": {
       "clicks": 0,
-      "impressions": 7,
-      "position": 2.2857142857142856
+      "impressions": 5,
+      "position": 1
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2018-iveco-daily-4-berth-motorhome-white-935492/": {
       "clicks": 0,
-      "impressions": 18,
-      "position": 6.444444444444445
+      "impressions": 17,
+      "position": 6.529411764705882
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2018-iveco-daily-4-berth-motorhome-white-935495/": {
       "clicks": 0,
-      "impressions": 4,
-      "position": 1.5
+      "impressions": 5,
+      "position": 2.6
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2019-iveco-daily-4-berth-motorhome-white-925013/": {
       "clicks": 0,
-      "impressions": 9,
-      "position": 4.666666666666666
+      "impressions": 11,
+      "position": 4.272727272727273
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2019-iveco-daily-4-berth-motorhome-white-935489/": {
       "clicks": 0,
-      "impressions": 9,
-      "position": 6.111111111111111
-    },
-    "https://travelstar.co.za/pre-owned-motorhomes/2019-toyota-hilux-2-4-gd-6-srx-4x4-p-u-s-c-equipped-white-924874/": {
-      "clicks": 0,
-      "impressions": 1,
-      "position": 10
+      "impressions": 5,
+      "position": 6.2
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2019-toyota-land-cruiser-orion-79-4-2d-p-u-s-c-white-1082729/": {
       "clicks": 0,
-      "impressions": 12,
-      "position": 9.083333333333334
+      "impressions": 15,
+      "position": 5.066666666666666
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2020-iveco-daily-4-berth-motorhome-white-1339362/": {
       "clicks": 0,
@@ -613,13 +603,13 @@
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2020-iveco-daily-6-berth-motorhome-white-1221728/": {
       "clicks": 0,
-      "impressions": 19,
-      "position": 4.105263157894736
+      "impressions": 18,
+      "position": 4.166666666666666
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2020-iveco-daily-6-berth-motorhome-white-1374949/": {
-      "clicks": 1,
-      "impressions": 14,
-      "position": 4.5
+      "clicks": 0,
+      "impressions": 13,
+      "position": 4.3076923076923075
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2022-iveco-daily-4-berth-motorhome-white-1666761/": {
       "clicks": 0,
@@ -633,23 +623,23 @@
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2022-mercedes-benz-6-berth-motorhome-white-1743317/": {
       "clicks": 0,
-      "impressions": 4,
-      "position": 4
+      "impressions": 5,
+      "position": 10
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2026-mercedes-benz-317-cid-sprinter-lwb-white-1398100/": {
       "clicks": 0,
-      "impressions": 11,
-      "position": 3.8181818181818183
+      "impressions": 8,
+      "position": 2.875
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2026-mercedes-benz-sprinter-319-2-0-cdi-awd-6b-a-t-white-1693223/": {
-      "clicks": 1,
+      "clicks": 0,
       "impressions": 10,
-      "position": 2.2
+      "position": 2.8
     },
     "https://travelstar.co.za/pre-owned-motorhomes/2026-mercedes-benz-sprinter-319-2-0-cdi-awd-6b-a-t-white-1693224/": {
       "clicks": 2,
-      "impressions": 12,
-      "position": 3.1666666666666665
+      "impressions": 11,
+      "position": 3.1818181818181817
     },
     "https://travelstar.co.za/privacy-policy/": {
       "clicks": 0,
@@ -663,41 +653,45 @@
     },
     "https://travelstar.co.za/used-motorhomes/caravans/": {
       "clicks": 1,
-      "impressions": 39,
-      "position": 12.743589743589743
+      "impressions": 31,
+      "position": 13.67741935483871
     },
     "https://travelstar.co.za/used-motorhomes/equipped-vehicles/": {
-      "clicks": 24,
-      "impressions": 463,
-      "position": 11.496760259179265
+      "clicks": 23,
+      "impressions": 427,
+      "position": 11.597189695550352
     },
     "https://travelstar.co.za/used-motorhomes/iveco/": {
-      "clicks": 18,
-      "impressions": 567,
-      "position": 7.682539682539683
+      "clicks": 13,
+      "impressions": 616,
+      "position": 7.266233766233766
     },
     "https://travelstar.co.za/used-motorhomes/mercedes-benz/": {
-      "clicks": 16,
-      "impressions": 432,
-      "position": 6.851851851851852
+      "clicks": 17,
+      "impressions": 438,
+      "position": 6.981735159817352
     },
     "https://travelstar.co.za/used-motorhomes/motorhomes/": {
-      "clicks": 509,
-      "impressions": 4670,
-      "position": 4.848822269807281
+      "clicks": 513,
+      "impressions": 4663,
+      "position": 4.844091786403602
     },
     "https://travelstar.co.za/used-motorhomes/specialty/": {
       "clicks": 0,
-      "impressions": 17,
-      "position": 50.94117647058823
+      "impressions": 16,
+      "position": 54.25
     },
     "https://travelstar.co.za/used-motorhomes/toyota/": {
-      "clicks": 24,
-      "impressions": 393,
-      "position": 8.15267175572519
+      "clicks": 23,
+      "impressions": 405,
+      "position": 7.809876543209876
     }
   },
   "source_status": {
+    "crux": {
+      "ok": true,
+      "targets": 3
+    },
     "ga4": {
       "days_pulled": 43,
       "ok": true

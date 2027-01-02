@@ -1,26 +1,26 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "baseline_scale": 4.0,
   "cwv": {
     "home": {
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 54.7,
+          "good_pct": 54.8,
           "p75": 0.64,
-          "poor_pct": 45.2,
+          "poor_pct": 45.1,
           "rating": "poor"
         },
         "INP": {
-          "good_pct": 52.5,
-          "p75": 302.0,
-          "poor_pct": 9.2,
+          "good_pct": 53.6,
+          "p75": 295.0,
+          "poor_pct": 8.9,
           "rating": "needs_improvement"
         },
         "LCP": {
           "good_pct": 72.0,
-          "p75": 2637.0,
-          "poor_pct": 10.8,
+          "p75": 2659.0,
+          "poor_pct": 10.7,
           "rating": "needs_improvement"
         }
       },
@@ -30,21 +30,21 @@
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 87.2,
+          "good_pct": 87.0,
           "p75": 0.0,
           "poor_pct": 0.7,
           "rating": "good"
         },
         "INP": {
-          "good_pct": 49.7,
-          "p75": 311.0,
-          "poor_pct": 10.3,
+          "good_pct": 48.4,
+          "p75": 315.0,
+          "poor_pct": 11.0,
           "rating": "needs_improvement"
         },
         "LCP": {
-          "good_pct": 86.3,
-          "p75": 1787.0,
-          "poor_pct": 5.3,
+          "good_pct": 85.9,
+          "p75": 1837.0,
+          "poor_pct": 5.7,
           "rating": "good"
         }
       },
@@ -54,21 +54,21 @@
       "form_factor": "PHONE",
       "metrics": {
         "CLS": {
-          "good_pct": 80.8,
+          "good_pct": 83.7,
           "p75": 0.0,
-          "poor_pct": 1.4,
+          "poor_pct": 0.9,
           "rating": "good"
         },
         "INP": {
-          "good_pct": 54.7,
-          "p75": 289.0,
-          "poor_pct": 7.8,
+          "good_pct": 55.5,
+          "p75": 255.0,
+          "poor_pct": 6.2,
           "rating": "needs_improvement"
         },
         "LCP": {
-          "good_pct": 81.2,
-          "p75": 2178.0,
-          "poor_pct": 7.8,
+          "good_pct": 83.0,
+          "p75": 2054.0,
+          "poor_pct": 6.9,
           "rating": "good"
         }
       },
@@ -80,19 +80,19 @@
         "CLS": {
           "good_pct": 90.8,
           "p75": 0.0,
-          "poor_pct": 6.9,
+          "poor_pct": 6.8,
           "rating": "good"
         },
         "INP": {
-          "good_pct": 54.7,
-          "p75": 306.0,
-          "poor_pct": 10.4,
+          "good_pct": 54.6,
+          "p75": 305.0,
+          "poor_pct": 10.3,
           "rating": "needs_improvement"
         },
         "LCP": {
-          "good_pct": 83.1,
-          "p75": 2003.0,
-          "poor_pct": 7.0,
+          "good_pct": 83.6,
+          "p75": 1985.0,
+          "poor_pct": 6.7,
           "rating": "good"
         }
       },
@@ -116,7 +116,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://nfc.co.za/contact/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2027-01-01T12:46:39Z",
+      "last_crawl": "2027-01-02T09:34:57Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://nfc.co.za/contact/",
@@ -146,7 +146,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://nfc.co.za/rent-to-own-cars/cape-town/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-20T17:42:51Z",
+      "last_crawl": "2026-12-27T12:10:25Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://nfc.co.za/rent-to-own-cars/cape-town/",
@@ -196,7 +196,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://nfc.co.za/vehicles/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-31T04:13:11Z",
+      "last_crawl": "2027-01-01T21:12:13Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://nfc.co.za/vehicles/",
@@ -206,7 +206,7 @@
       "coverage_state": "Submitted and indexed",
       "google_canonical": "https://nfc.co.za/vehicles/pre-owned-vehicles/",
       "indexing_state": "INDEXING_ALLOWED",
-      "last_crawl": "2026-12-31T05:28:13Z",
+      "last_crawl": "2027-01-02T09:53:37Z",
       "ok": true,
       "robots_state": "ALLOWED",
       "user_canonical": "https://nfc.co.za/vehicles/pre-owned-vehicles/",
@@ -214,39 +214,39 @@
     }
   },
   "llm_by_source": {
-    "chatgpt.com": 492,
-    "gemini.google.com": 37
+    "chatgpt.com": 496,
+    "gemini.google.com": 33
   },
   "pages_baseline": {
     "https://nfc.co.za/": {
-      "clicks": 1816,
-      "impressions": 76058,
-      "position": 10.19059139078072
+      "clicks": 1804,
+      "impressions": 75494,
+      "position": 10.150634487508942
     },
     "https://nfc.co.za/5-common-myths-about-rent-to-own-cars-debunked/": {
       "clicks": 1,
-      "impressions": 91,
-      "position": 25.67032967032967
+      "impressions": 90,
+      "position": 25.42222222222222
     },
     "https://nfc.co.za/a-second-chance-on-the-road-rent-to-own-cars-for-blacklisted-individuals/": {
       "clicks": 1,
-      "impressions": 385,
-      "position": 40.29090909090909
+      "impressions": 379,
+      "position": 39.894459102902374
     },
     "https://nfc.co.za/about-us/": {
       "clicks": 7,
-      "impressions": 834,
-      "position": 7.9352517985611515
+      "impressions": 814,
+      "position": 8.08968058968059
     },
     "https://nfc.co.za/apply/": {
       "clicks": 32,
-      "impressions": 2577,
-      "position": 6.064804035700427
+      "impressions": 2616,
+      "position": 5.917048929663609
     },
     "https://nfc.co.za/avoiding-rent-to-own-scams-red-flags-to-watch-out-for/": {
       "clicks": 7,
-      "impressions": 259,
-      "position": 6.795366795366795
+      "impressions": 257,
+      "position": 6.972762645914397
     },
     "https://nfc.co.za/beware-of-festive-season-scams-fraudsters-posing-as-no-finance-cars-representatives/": {
       "clicks": 0,
@@ -255,18 +255,18 @@
     },
     "https://nfc.co.za/book-a-service/": {
       "clicks": 16,
-      "impressions": 1566,
-      "position": 5.798212005108557
+      "impressions": 1550,
+      "position": 5.804516129032258
     },
     "https://nfc.co.za/careers/": {
-      "clicks": 21,
-      "impressions": 798,
-      "position": 9.857142857142858
+      "clicks": 18,
+      "impressions": 803,
+      "position": 9.97011207970112
     },
     "https://nfc.co.za/contact/": {
-      "clicks": 221,
-      "impressions": 14374,
-      "position": 4.2942813413107
+      "clicks": 215,
+      "impressions": 14312,
+      "position": 4.36815259921744
     },
     "https://nfc.co.za/disclaimer/": {
       "clicks": 0,
@@ -274,9 +274,9 @@
       "position": 31
     },
     "https://nfc.co.za/frequently-asked-questions/": {
-      "clicks": 33,
-      "impressions": 958,
-      "position": 4.918580375782881
+      "clicks": 32,
+      "impressions": 961,
+      "position": 4.960457856399584
     },
     "https://nfc.co.za/from-dreams-to-driveways-how-rent-to-own-makes-car-ownership-possible-for-everyday-south-africans/": {
       "clicks": 0,
@@ -290,13 +290,13 @@
     },
     "https://nfc.co.za/how-does-rent-to-own-work-a-complete-guide-for-south-african-drivers/": {
       "clicks": 10,
-      "impressions": 2248,
-      "position": 10.48532028469751
+      "impressions": 2205,
+      "position": 10.676643990929705
     },
     "https://nfc.co.za/how-it-works/": {
       "clicks": 51,
-      "impressions": 8020,
-      "position": 4.073940149625935
+      "impressions": 7955,
+      "position": 4.0950345694531745
     },
     "https://nfc.co.za/how-rent-to-buy-helps-south-africans-take-control-of-their-daily-commute/": {
       "clicks": 0,
@@ -311,37 +311,37 @@
     "https://nfc.co.za/how-to-choose-the-right-vehicle-for-your-stage-of-life/": {
       "clicks": 0,
       "impressions": 38,
-      "position": 8.105263157894736
+      "position": 7.973684210526316
     },
     "https://nfc.co.za/how-to-get-back-on-track-with-rent-to-own-car-solutions-after-being-blacklisted/": {
       "clicks": 1,
-      "impressions": 104,
-      "position": 13.75
+      "impressions": 98,
+      "position": 14.224489795918368
     },
     "https://nfc.co.za/how-to-get-the-most-out-of-your-rent-to-own-car-agreement/": {
       "clicks": 3,
-      "impressions": 192,
-      "position": 8.109375
+      "impressions": 189,
+      "position": 7.767195767195767
     },
     "https://nfc.co.za/how-to-upgrade-your-rent-to-own-car-without-breaking-the-bank/": {
       "clicks": 2,
-      "impressions": 144,
-      "position": 7.722222222222222
+      "impressions": 141,
+      "position": 7.75177304964539
     },
     "https://nfc.co.za/in-house-car-finance-vs-rent-to-own-whats-the-difference/": {
       "clicks": 2,
-      "impressions": 60,
-      "position": 5.516666666666667
+      "impressions": 61,
+      "position": 5.60655737704918
     },
     "https://nfc.co.za/job/used-car-sales-executive-brackenfell-cape-town/": {
       "clicks": 1,
-      "impressions": 137,
-      "position": 4.927007299270073
+      "impressions": 141,
+      "position": 4.787234042553191
     },
     "https://nfc.co.za/job/used-car-sales-executive-durban/": {
       "clicks": 1,
-      "impressions": 327,
-      "position": 10.749235474006117
+      "impressions": 326,
+      "position": 10.671779141104295
     },
     "https://nfc.co.za/job/used-car-sales-executive-johannesburg/": {
       "clicks": 0,
@@ -350,178 +350,178 @@
     },
     "https://nfc.co.za/job/used-car-sales-executive-milnerton/": {
       "clicks": 0,
-      "impressions": 268,
-      "position": 3.0186567164179103
+      "impressions": 272,
+      "position": 2.9963235294117645
     },
     "https://nfc.co.za/job/used-car-sales-executive-springs/": {
       "clicks": 0,
-      "impressions": 33,
-      "position": 7.151515151515151
+      "impressions": 32,
+      "position": 7.1875
     },
     "https://nfc.co.za/market-leader/": {
       "clicks": 2,
-      "impressions": 254,
-      "position": 25.37007874015748
+      "impressions": 259,
+      "position": 25.382239382239383
     },
     "https://nfc.co.za/no-credit-no-problem-how-rent-to-own-cars-help-people-without-a-credit-history/": {
-      "clicks": 45,
-      "impressions": 1684,
-      "position": 13.293349168646081
+      "clicks": 42,
+      "impressions": 1641,
+      "position": 13.501523461304084
     },
     "https://nfc.co.za/no-finance-cars-blog/": {
       "clicks": 1,
-      "impressions": 110,
-      "position": 19.336363636363636
+      "impressions": 113,
+      "position": 18.920353982300885
     },
     "https://nfc.co.za/our-areas/": {
-      "clicks": 11,
-      "impressions": 4174,
-      "position": 5.634643028270244
+      "clicks": 12,
+      "impressions": 4102,
+      "position": 5.713798147245246
     },
     "https://nfc.co.za/planning-for-the-future-tax-considerations-for-owning-a-car-after-rent-to-own/": {
       "clicks": 0,
       "impressions": 49,
-      "position": 13
+      "position": 13.040816326530612
     },
     "https://nfc.co.za/privacy-policy/": {
       "clicks": 0,
-      "impressions": 72,
-      "position": 5.166666666666667
+      "impressions": 70,
+      "position": 5
     },
     "https://nfc.co.za/referrals/": {
-      "clicks": 7,
-      "impressions": 225,
-      "position": 10.671111111111111
+      "clicks": 6,
+      "impressions": 228,
+      "position": 11.56140350877193
     },
     "https://nfc.co.za/rent-to-own-a-bakkie-in-south-africa/": {
       "clicks": 0,
-      "impressions": 78,
-      "position": 7.256410256410256
+      "impressions": 81,
+      "position": 7.172839506172839
     },
     "https://nfc.co.za/rent-to-own-cars-for-self-employed-south-africans-how-to-qualify-without-payslips/": {
       "clicks": 2,
-      "impressions": 51,
-      "position": 6.745098039215686
+      "impressions": 50,
+      "position": 6.76
     },
     "https://nfc.co.za/rent-to-own-cars-under-debt-review-what-you-need-to-know-before-you-apply/": {
       "clicks": 21,
-      "impressions": 482,
-      "position": 12.093360995850622
+      "impressions": 489,
+      "position": 11.781186094069529
     },
     "https://nfc.co.za/rent-to-own-cars-vs-leasing-key-differences-explained/": {
       "clicks": 3,
-      "impressions": 424,
-      "position": 30.233490566037737
+      "impressions": 409,
+      "position": 29.43276283618582
     },
     "https://nfc.co.za/rent-to-own-cars/benoni/": {
       "clicks": 14,
-      "impressions": 485,
-      "position": 8.653608247422682
+      "impressions": 486,
+      "position": 8.746913580246915
     },
     "https://nfc.co.za/rent-to-own-cars/boksburg/": {
       "clicks": 177,
-      "impressions": 5469,
-      "position": 7.229475223989761
+      "impressions": 5421,
+      "position": 7.183729939125622
     },
     "https://nfc.co.za/rent-to-own-cars/cape-town/": {
-      "clicks": 62,
-      "impressions": 4956,
-      "position": 27.984866828087167
+      "clicks": 63,
+      "impressions": 4792,
+      "position": 26.97516694490818
     },
     "https://nfc.co.za/rent-to-own-cars/centurion/": {
-      "clicks": 13,
-      "impressions": 554,
-      "position": 17.407942238267147
+      "clicks": 12,
+      "impressions": 557,
+      "position": 17.888689407540394
     },
     "https://nfc.co.za/rent-to-own-cars/durban/": {
-      "clicks": 101,
-      "impressions": 3142,
-      "position": 12.424570337364736
+      "clicks": 99,
+      "impressions": 3103,
+      "position": 11.59619722848856
     },
     "https://nfc.co.za/rent-to-own-cars/george/": {
       "clicks": 10,
-      "impressions": 294,
-      "position": 17.887755102040817
+      "impressions": 275,
+      "position": 17.08
     },
     "https://nfc.co.za/rent-to-own-cars/germiston/": {
-      "clicks": 7,
-      "impressions": 332,
-      "position": 13.771084337349398
+      "clicks": 6,
+      "impressions": 314,
+      "position": 13.872611464968152
     },
     "https://nfc.co.za/rent-to-own-cars/johannesburg/": {
-      "clicks": 14,
-      "impressions": 1738,
-      "position": 50.32738780207135
+      "clicks": 16,
+      "impressions": 1691,
+      "position": 49.745712596096986
     },
     "https://nfc.co.za/rent-to-own-cars/kempton-park/": {
-      "clicks": 21,
-      "impressions": 394,
-      "position": 9.390862944162437
+      "clicks": 19,
+      "impressions": 384,
+      "position": 9.731770833333334
     },
     "https://nfc.co.za/rent-to-own-cars/krugersdorp/": {
       "clicks": 7,
-      "impressions": 263,
-      "position": 23.745247148288975
+      "impressions": 262,
+      "position": 25.984732824427482
     },
     "https://nfc.co.za/rent-to-own-cars/midrand/": {
-      "clicks": 15,
-      "impressions": 490,
-      "position": 26.97142857142857
+      "clicks": 13,
+      "impressions": 476,
+      "position": 26.441176470588236
     },
     "https://nfc.co.za/rent-to-own-cars/paarl/": {
-      "clicks": 12,
-      "impressions": 227,
-      "position": 6.493392070484582
+      "clicks": 11,
+      "impressions": 226,
+      "position": 6.566371681415929
     },
     "https://nfc.co.za/rent-to-own-cars/pietermaritzburg/": {
-      "clicks": 37,
-      "impressions": 747,
-      "position": 14.92235609103079
+      "clicks": 38,
+      "impressions": 745,
+      "position": 13.253691275167785
     },
     "https://nfc.co.za/rent-to-own-cars/pinetown/": {
       "clicks": 23,
-      "impressions": 1217,
-      "position": 11.969597370583402
+      "impressions": 1202,
+      "position": 11.71630615640599
     },
     "https://nfc.co.za/rent-to-own-cars/pretoria/": {
-      "clicks": 79,
-      "impressions": 3857,
-      "position": 15.985221674876847
+      "clicks": 74,
+      "impressions": 3859,
+      "position": 15.38896087069189
     },
     "https://nfc.co.za/rent-to-own-cars/randfontein/": {
-      "clicks": 3,
-      "impressions": 195,
-      "position": 11.707692307692307
+      "clicks": 4,
+      "impressions": 208,
+      "position": 11.04326923076923
     },
     "https://nfc.co.za/rent-to-own-cars/roodepoort/": {
-      "clicks": 10,
-      "impressions": 478,
-      "position": 14.144351464435147
+      "clicks": 9,
+      "impressions": 468,
+      "position": 13.916666666666666
     },
     "https://nfc.co.za/rent-to-own-cars/springs/": {
-      "clicks": 30,
-      "impressions": 1003,
-      "position": 14.996011964107677
+      "clicks": 29,
+      "impressions": 974,
+      "position": 13.892197125256674
     },
     "https://nfc.co.za/rent-to-own-cars/vanderbijlpark/": {
-      "clicks": 16,
-      "impressions": 213,
-      "position": 8.535211267605634
+      "clicks": 14,
+      "impressions": 210,
+      "position": 8.719047619047618
     },
     "https://nfc.co.za/rent-to-own-cars/vereeniging/": {
-      "clicks": 15,
-      "impressions": 364,
-      "position": 9.714285714285714
+      "clicks": 14,
+      "impressions": 359,
+      "position": 9.651810584958218
     },
     "https://nfc.co.za/rent-to-own-cars/witbank/": {
-      "clicks": 20,
-      "impressions": 503,
-      "position": 8.353876739562624
+      "clicks": 17,
+      "impressions": 495,
+      "position": 8.480808080808082
     },
     "https://nfc.co.za/rent-to-own-vehicles/2023-toyota-corolla-cross/": {
-      "clicks": 12,
-      "impressions": 433,
-      "position": 6.422632794457275
+      "clicks": 11,
+      "impressions": 427,
+      "position": 6.459016393442623
     },
     "https://nfc.co.za/rent-to-own-vehicles/2025-toyota-corolla-cross/": {
       "clicks": 0,
@@ -536,182 +536,182 @@
     "https://nfc.co.za/rent-to-own-vehicles/2026-changan-alsvin-1-4-cs-mt/": {
       "clicks": 2,
       "impressions": 145,
-      "position": 6.744827586206896
+      "position": 6.606896551724138
     },
     "https://nfc.co.za/rent-to-own-vehicles/chery-tiggo-7-pro/": {
       "clicks": 16,
-      "impressions": 234,
-      "position": 6.0085470085470085
+      "impressions": 233,
+      "position": 5.987124463519313
     },
     "https://nfc.co.za/rent-to-own-vehicles/citroen-c3-aircross-max/": {
       "clicks": 0,
-      "impressions": 22,
-      "position": 10.227272727272727
+      "impressions": 21,
+      "position": 10.666666666666666
     },
     "https://nfc.co.za/rent-to-own-vehicles/citroen-c3-aircross-plus/": {
       "clicks": 1,
-      "impressions": 62,
-      "position": 6.693548387096774
+      "impressions": 60,
+      "position": 6.8
     },
     "https://nfc.co.za/rent-to-own-vehicles/citroen-c3/": {
-      "clicks": 4,
-      "impressions": 96,
-      "position": 9.15625
+      "clicks": 3,
+      "impressions": 95,
+      "position": 9.147368421052631
     },
     "https://nfc.co.za/rent-to-own-vehicles/gwm-steed-5-diesel/": {
       "clicks": 1,
       "impressions": 63,
-      "position": 9.015873015873016
+      "position": 9.142857142857142
     },
     "https://nfc.co.za/rent-to-own-vehicles/gwm-steed-5/": {
       "clicks": 7,
-      "impressions": 332,
-      "position": 19.129518072289155
+      "impressions": 335,
+      "position": 19.997014925373133
     },
     "https://nfc.co.za/rent-to-own-vehicles/honda-ballade/": {
       "clicks": 1,
-      "impressions": 37,
-      "position": 7.702702702702703
+      "impressions": 38,
+      "position": 8.052631578947368
     },
     "https://nfc.co.za/rent-to-own-vehicles/honda-br-v-trendline/": {
       "clicks": 4,
-      "impressions": 1904,
-      "position": 4.465336134453782
+      "impressions": 1927,
+      "position": 4.404774260508562
     },
     "https://nfc.co.za/rent-to-own-vehicles/honda-br-v/": {
       "clicks": 1,
-      "impressions": 144,
-      "position": 8.5
+      "impressions": 146,
+      "position": 8.493150684931507
     },
     "https://nfc.co.za/rent-to-own-vehicles/honda-wrv-1-2-comfort/": {
       "clicks": 2,
-      "impressions": 615,
-      "position": 5.492682926829269
+      "impressions": 610,
+      "position": 5.454098360655737
     },
     "https://nfc.co.za/rent-to-own-vehicles/honda-wrv-1-2-elegance/": {
       "clicks": 0,
-      "impressions": 133,
-      "position": 12.285714285714286
+      "impressions": 134,
+      "position": 12.194029850746269
     },
     "https://nfc.co.za/rent-to-own-vehicles/lepas-amur/": {
-      "clicks": 51,
-      "impressions": 519,
-      "position": 5.8747591522158
+      "clicks": 53,
+      "impressions": 517,
+      "position": 5.951644100580271
     },
     "https://nfc.co.za/rent-to-own-vehicles/mahindra-pik-up/": {
       "clicks": 7,
-      "impressions": 133,
-      "position": 7.984962406015038
+      "impressions": 136,
+      "position": 7.977941176470588
     },
     "https://nfc.co.za/rent-to-own-vehicles/nissan-almera/": {
       "clicks": 1,
-      "impressions": 231,
-      "position": 6.32034632034632
+      "impressions": 223,
+      "position": 6.573991031390134
     },
     "https://nfc.co.za/rent-to-own-vehicles/nissan-magnite-acenta/": {
       "clicks": 0,
       "impressions": 30,
-      "position": 9.633333333333333
+      "position": 9.5
     },
     "https://nfc.co.za/rent-to-own-vehicles/nissan-magnite-panel-van/": {
       "clicks": 4,
-      "impressions": 406,
-      "position": 2.529556650246305
+      "impressions": 388,
+      "position": 2.592783505154639
     },
     "https://nfc.co.za/rent-to-own-vehicles/nissan-magnite-visia/": {
       "clicks": 9,
       "impressions": 210,
-      "position": 11.352380952380953
+      "position": 11.780952380952382
     },
     "https://nfc.co.za/rent-to-own-vehicles/nissan-np200/": {
-      "clicks": 18,
-      "impressions": 348,
-      "position": 8.813218390804597
+      "clicks": 20,
+      "impressions": 346,
+      "position": 8.80635838150289
     },
     "https://nfc.co.za/rent-to-own-vehicles/renault-kiger/": {
-      "clicks": 11,
-      "impressions": 551,
-      "position": 5.952813067150635
+      "clicks": 13,
+      "impressions": 592,
+      "position": 5.518581081081081
     },
     "https://nfc.co.za/rent-to-own-vehicles/renault-kwid-climber/": {
       "clicks": 7,
-      "impressions": 4081,
-      "position": 3.5006125949522175
+      "impressions": 3961,
+      "position": 3.5071951527392073
     },
     "https://nfc.co.za/rent-to-own-vehicles/renault-kwid/": {
       "clicks": 10,
-      "impressions": 441,
-      "position": 13.709750566893424
+      "impressions": 429,
+      "position": 13.797202797202797
     },
     "https://nfc.co.za/rent-to-own-vehicles/suzuki-celerio/": {
       "clicks": 4,
-      "impressions": 120,
-      "position": 10.075
+      "impressions": 121,
+      "position": 10.363636363636363
     },
     "https://nfc.co.za/rent-to-own-vehicles/suzuki-s-presso/": {
       "clicks": 7,
-      "impressions": 125,
-      "position": 8.424
+      "impressions": 122,
+      "position": 8.434426229508198
     },
     "https://nfc.co.za/rent-to-own-vehicles/suzuki-swift/": {
-      "clicks": 32,
-      "impressions": 675,
-      "position": 11.583703703703703
+      "clicks": 33,
+      "impressions": 665,
+      "position": 11.581954887218044
     },
     "https://nfc.co.za/rent-to-own-vehicles/tata-punch/": {
       "clicks": 5,
-      "impressions": 104,
-      "position": 8.086538461538462
+      "impressions": 105,
+      "position": 7.942857142857143
     },
     "https://nfc.co.za/rent-to-own-vehicles/tata-tiago/": {
       "clicks": 7,
-      "impressions": 361,
-      "position": 7.590027700831025
+      "impressions": 352,
+      "position": 7.6022727272727275
     },
     "https://nfc.co.za/rent-to-own-vehicles/toyota-corolla-quest/": {
       "clicks": 9,
-      "impressions": 464,
-      "position": 6.631465517241379
+      "impressions": 463,
+      "position": 6.971922246220302
     },
     "https://nfc.co.za/rent-to-own-vehicles/toyota-hilux-single-cab/": {
       "clicks": 16,
-      "impressions": 251,
-      "position": 7.203187250996016
+      "impressions": 252,
+      "position": 7.174603174603175
     },
     "https://nfc.co.za/rent-to-own-vehicles/toyota-starlet-cross/": {
-      "clicks": 15,
-      "impressions": 392,
-      "position": 8.13265306122449
+      "clicks": 14,
+      "impressions": 373,
+      "position": 8.171581769436997
     },
     "https://nfc.co.za/rent-to-own-vehicles/toyota-starlet/": {
-      "clicks": 9,
-      "impressions": 282,
-      "position": 9.00354609929078
+      "clicks": 8,
+      "impressions": 283,
+      "position": 8.86572438162544
     },
     "https://nfc.co.za/rent-to-own-vehicles/toyota-urban-cruiser/": {
       "clicks": 1,
-      "impressions": 51,
-      "position": 8.607843137254902
+      "impressions": 50,
+      "position": 9.3
     },
     "https://nfc.co.za/rent-to-own-vehicles/toyota-vitz/": {
       "clicks": 6,
-      "impressions": 4330,
-      "position": 3.6427251732101618
+      "impressions": 4166,
+      "position": 3.7385981757081135
     },
     "https://nfc.co.za/rent-to-own-vehicles/vw-polo-sedan/": {
       "clicks": 4,
-      "impressions": 1794,
-      "position": 4.811036789297659
+      "impressions": 1730,
+      "position": 4.740462427745665
     },
     "https://nfc.co.za/rent-to-own-vehicles/vw-polo-vivo-comfortline/": {
       "clicks": 2,
-      "impressions": 493,
-      "position": 5.198782961460446
+      "impressions": 488,
+      "position": 5.325819672131147
     },
     "https://nfc.co.za/rent-to-own-vehicles/vw-polo-vivo-trendline/": {
-      "clicks": 23,
-      "impressions": 590,
-      "position": 10.033898305084746
+      "clicks": 21,
+      "impressions": 568,
+      "position": 10.153169014084508
     },
     "https://nfc.co.za/rent-to-own-vs-public-transport-the-freedom-and-advantages-of-owning-your-ride/": {
       "clicks": 0,
@@ -720,23 +720,23 @@
     },
     "https://nfc.co.za/rent-to-own-vs-traditional-financing-for-blacklisted-customers/": {
       "clicks": 1,
-      "impressions": 98,
-      "position": 13.489795918367347
+      "impressions": 105,
+      "position": 12.733333333333333
     },
     "https://nfc.co.za/responsible-ownership-and-implications-of-owning-a-car-when-blacklisted/": {
       "clicks": 5,
-      "impressions": 261,
-      "position": 6.934865900383142
+      "impressions": 249,
+      "position": 7.0120481927710845
     },
     "https://nfc.co.za/tax-saver-deals/": {
       "clicks": 0,
-      "impressions": 44,
-      "position": 32.79545454545455
+      "impressions": 45,
+      "position": 32.15555555555555
     },
     "https://nfc.co.za/terms-of-use/": {
       "clicks": 4,
-      "impressions": 35,
-      "position": 15.085714285714285
+      "impressions": 36,
+      "position": 14.694444444444445
     },
     "https://nfc.co.za/the-future-of-rent-to-own-vehicles-in-south-africa/": {
       "clicks": 0,
@@ -745,43 +745,43 @@
     },
     "https://nfc.co.za/the-practical-path-to-car-ownership-how-rent-to-buy-helps-south-africans-budget-smarter/": {
       "clicks": 0,
-      "impressions": 1,
-      "position": 4
+      "impressions": 2,
+      "position": 2.5
     },
     "https://nfc.co.za/understanding-your-rights-and-responsibilities-in-a-rent-to-own-agreement/": {
       "clicks": 0,
       "impressions": 10,
-      "position": 6.2
+      "position": 6.5
     },
     "https://nfc.co.za/vehicle-upgrade/": {
-      "clicks": 12,
-      "impressions": 585,
-      "position": 6.683760683760684
+      "clicks": 11,
+      "impressions": 588,
+      "position": 6.712585034013605
     },
     "https://nfc.co.za/vehicles/": {
-      "clicks": 294,
-      "impressions": 21114,
-      "position": 14.864781661456853
+      "clicks": 288,
+      "impressions": 20621,
+      "position": 14.627758110663887
     },
     "https://nfc.co.za/vehicles/new-vehicles/": {
-      "clicks": 35,
-      "impressions": 8442,
-      "position": 5.447642738687515
+      "clicks": 31,
+      "impressions": 8292,
+      "position": 5.289917993246503
     },
     "https://nfc.co.za/vehicles/pre-owned-vehicles/": {
-      "clicks": 109,
-      "impressions": 14370,
-      "position": 12.82240779401531
+      "clicks": 107,
+      "impressions": 14145,
+      "position": 12.753411099328385
     },
     "https://nfc.co.za/what-happens-if-you-miss-a-payment-on-a-rent-to-own-car/": {
-      "clicks": 56,
-      "impressions": 606,
-      "position": 7.516501650165017
+      "clicks": 51,
+      "impressions": 597,
+      "position": 7.850921273031826
     },
     "https://nfc.co.za/what-it-actually-means-to-get-a-car-without-going-through-a-bank/": {
       "clicks": 4,
-      "impressions": 264,
-      "position": 16.83712121212121
+      "impressions": 257,
+      "position": 16.94941634241245
     },
     "https://nfc.co.za/when-owning-a-car-starts-making-everyday-life-easier/": {
       "clicks": 0,
@@ -790,310 +790,305 @@
     },
     "https://nfc.co.za/who-qualifies-for-a-rent-to-own-vehicle-in-south-africa/": {
       "clicks": 10,
-      "impressions": 432,
-      "position": 13.3125
+      "impressions": 433,
+      "position": 13.272517321016167
     },
     "https://nfc.co.za/why-rent-to-buy/": {
       "clicks": 0,
-      "impressions": 266,
-      "position": 8.868421052631579
+      "impressions": 278,
+      "position": 8.471223021582734
     }
   },
   "pages_current": {
     "https://nfc.co.za/": {
-      "clicks": 293,
-      "impressions": 15074,
-      "position": 9.24061297598514
+      "clicks": 302,
+      "impressions": 14980,
+      "position": 8.971028037383178
     },
     "https://nfc.co.za/5-common-myths-about-rent-to-own-cars-debunked/": {
       "clicks": 0,
       "impressions": 2,
-      "position": 30
+      "position": 28.5
     },
     "https://nfc.co.za/a-second-chance-on-the-road-rent-to-own-cars-for-blacklisted-individuals/": {
       "clicks": 0,
-      "impressions": 57,
-      "position": 35.24561403508772
+      "impressions": 59,
+      "position": 36.28813559322034
     },
     "https://nfc.co.za/about-us/": {
       "clicks": 0,
-      "impressions": 98,
-      "position": 6.408163265306122
+      "impressions": 84,
+      "position": 6.083333333333333
     },
     "https://nfc.co.za/apply/": {
       "clicks": 6,
-      "impressions": 669,
-      "position": 4.512705530642751
+      "impressions": 650,
+      "position": 4.923076923076923
     },
     "https://nfc.co.za/avoiding-rent-to-own-scams-red-flags-to-watch-out-for/": {
       "clicks": 0,
       "impressions": 51,
-      "position": 7.2745098039215685
+      "position": 8.274509803921568
     },
     "https://nfc.co.za/beware-of-festive-season-scams-fraudsters-posing-as-no-finance-cars-representatives/": {
       "clicks": 0,
-      "impressions": 3,
-      "position": 5
+      "impressions": 4,
+      "position": 6
     },
     "https://nfc.co.za/book-a-service/": {
       "clicks": 1,
-      "impressions": 244,
-      "position": 6.122950819672131
+      "impressions": 228,
+      "position": 6.381578947368421
     },
     "https://nfc.co.za/careers/": {
       "clicks": 3,
-      "impressions": 106,
-      "position": 12.5
+      "impressions": 88,
+      "position": 13.034090909090908
     },
     "https://nfc.co.za/contact/": {
-      "clicks": 35,
-      "impressions": 2320,
-      "position": 5.649137931034483
+      "clicks": 32,
+      "impressions": 2170,
+      "position": 5.914746543778802
     },
     "https://nfc.co.za/frequently-asked-questions/": {
-      "clicks": 1,
-      "impressions": 168,
-      "position": 4.178571428571429
+      "clicks": 3,
+      "impressions": 171,
+      "position": 3.9883040935672516
     },
     "https://nfc.co.za/how-a-rent-to-buy-car-can-unlock-more-income-opportunities-in-south-africa/": {
       "clicks": 0,
-      "impressions": 8,
-      "position": 12.875
+      "impressions": 11,
+      "position": 19.181818181818183
     },
     "https://nfc.co.za/how-does-rent-to-own-work-a-complete-guide-for-south-african-drivers/": {
       "clicks": 3,
-      "impressions": 469,
-      "position": 13.686567164179104
+      "impressions": 502,
+      "position": 13.344621513944222
     },
     "https://nfc.co.za/how-it-works/": {
-      "clicks": 8,
-      "impressions": 1405,
-      "position": 3.4313167259786477
+      "clicks": 11,
+      "impressions": 1403,
+      "position": 3.5431218816821097
     },
     "https://nfc.co.za/how-to-choose-the-right-vehicle-for-your-stage-of-life/": {
       "clicks": 0,
       "impressions": 4,
-      "position": 6.25
+      "position": 8.5
     },
     "https://nfc.co.za/how-to-get-back-on-track-with-rent-to-own-car-solutions-after-being-blacklisted/": {
       "clicks": 0,
-      "impressions": 17,
-      "position": 46.35294117647059
+      "impressions": 18,
+      "position": 43.888888888888886
     },
     "https://nfc.co.za/how-to-get-the-most-out-of-your-rent-to-own-car-agreement/": {
       "clicks": 0,
-      "impressions": 15,
-      "position": 7
+      "impressions": 22,
+      "position": 6.454545454545454
     },
     "https://nfc.co.za/how-to-upgrade-your-rent-to-own-car-without-breaking-the-bank/": {
       "clicks": 0,
-      "impressions": 31,
-      "position": 7.064516129032258
+      "impressions": 36,
+      "position": 7.444444444444445
     },
     "https://nfc.co.za/in-house-car-finance-vs-rent-to-own-whats-the-difference/": {
       "clicks": 0,
-      "impressions": 11,
-      "position": 7.636363636363637
+      "impressions": 14,
+      "position": 6.928571428571429
     },
     "https://nfc.co.za/is-rent-to-own-the-best-option-for-first-time-car-buyers/": {
       "clicks": 0,
-      "impressions": 1,
-      "position": 8
+      "impressions": 2,
+      "position": 6
     },
     "https://nfc.co.za/job/used-car-sales-executive-brackenfell-cape-town/": {
       "clicks": 0,
-      "impressions": 18,
-      "position": 3.3333333333333335
+      "impressions": 12,
+      "position": 4.25
     },
     "https://nfc.co.za/job/used-car-sales-executive-durban/": {
       "clicks": 0,
-      "impressions": 46,
-      "position": 9.869565217391305
+      "impressions": 47,
+      "position": 10.085106382978724
     },
     "https://nfc.co.za/job/used-car-sales-executive-milnerton/": {
       "clicks": 0,
-      "impressions": 34,
+      "impressions": 28,
       "position": 3
-    },
-    "https://nfc.co.za/job/used-car-sales-executive-springs/": {
-      "clicks": 0,
-      "impressions": 1,
-      "position": 1
     },
     "https://nfc.co.za/market-leader/": {
       "clicks": 1,
-      "impressions": 76,
-      "position": 13.776315789473685
+      "impressions": 85,
+      "position": 16.223529411764705
     },
     "https://nfc.co.za/no-credit-no-problem-how-rent-to-own-cars-help-people-without-a-credit-history/": {
-      "clicks": 1,
-      "impressions": 289,
-      "position": 19.480968858131487
+      "clicks": 2,
+      "impressions": 284,
+      "position": 19
     },
     "https://nfc.co.za/no-finance-cars-blog/": {
       "clicks": 1,
-      "impressions": 41,
-      "position": 9.512195121951219
+      "impressions": 42,
+      "position": 11.095238095238095
     },
     "https://nfc.co.za/our-areas/": {
       "clicks": 6,
-      "impressions": 421,
-      "position": 6
+      "impressions": 368,
+      "position": 5.644021739130435
     },
     "https://nfc.co.za/planning-for-the-future-tax-considerations-for-owning-a-car-after-rent-to-own/": {
       "clicks": 0,
       "impressions": 5,
-      "position": 6.6
+      "position": 10.2
     },
     "https://nfc.co.za/privacy-policy/": {
       "clicks": 0,
-      "impressions": 8,
-      "position": 3.5
+      "impressions": 11,
+      "position": 3.5454545454545454
     },
     "https://nfc.co.za/referrals/": {
       "clicks": 1,
-      "impressions": 46,
-      "position": 12.76086956521739
+      "impressions": 45,
+      "position": 7.977777777777778
     },
     "https://nfc.co.za/rent-to-own-a-bakkie-in-south-africa/": {
       "clicks": 1,
-      "impressions": 66,
-      "position": 8.575757575757576
+      "impressions": 69,
+      "position": 10.202898550724637
     },
     "https://nfc.co.za/rent-to-own-cars-for-self-employed-south-africans-how-to-qualify-without-payslips/": {
       "clicks": 0,
-      "impressions": 5,
-      "position": 5.8
+      "impressions": 4,
+      "position": 5
     },
     "https://nfc.co.za/rent-to-own-cars-under-debt-review-what-you-need-to-know-before-you-apply/": {
       "clicks": 5,
-      "impressions": 143,
-      "position": 8.72027972027972
+      "impressions": 149,
+      "position": 9.416107382550335
     },
     "https://nfc.co.za/rent-to-own-cars-vs-leasing-key-differences-explained/": {
       "clicks": 0,
-      "impressions": 29,
-      "position": 20.689655172413794
+      "impressions": 36,
+      "position": 23.833333333333332
     },
     "https://nfc.co.za/rent-to-own-cars/benoni/": {
       "clicks": 1,
-      "impressions": 85,
-      "position": 9.176470588235293
+      "impressions": 87,
+      "position": 9.908045977011493
     },
     "https://nfc.co.za/rent-to-own-cars/boksburg/": {
-      "clicks": 27,
-      "impressions": 817,
-      "position": 6.445532435740514
+      "clicks": 28,
+      "impressions": 759,
+      "position": 6.839262187088274
     },
     "https://nfc.co.za/rent-to-own-cars/cape-town/": {
-      "clicks": 15,
-      "impressions": 843,
-      "position": 20.79240806642942
+      "clicks": 13,
+      "impressions": 862,
+      "position": 20.250580046403712
     },
     "https://nfc.co.za/rent-to-own-cars/centurion/": {
       "clicks": 1,
-      "impressions": 97,
-      "position": 30.051546391752577
+      "impressions": 90,
+      "position": 31.244444444444444
     },
     "https://nfc.co.za/rent-to-own-cars/durban/": {
-      "clicks": 28,
+      "clicks": 30,
       "impressions": 725,
-      "position": 7.09103448275862
+      "position": 6.732413793103448
     },
     "https://nfc.co.za/rent-to-own-cars/george/": {
       "clicks": 0,
-      "impressions": 26,
-      "position": 7.384615384615385
+      "impressions": 40,
+      "position": 8.075
     },
     "https://nfc.co.za/rent-to-own-cars/germiston/": {
-      "clicks": 1,
-      "impressions": 28,
-      "position": 11.214285714285714
+      "clicks": 2,
+      "impressions": 30,
+      "position": 10.7
     },
     "https://nfc.co.za/rent-to-own-cars/johannesburg/": {
-      "clicks": 6,
-      "impressions": 288,
-      "position": 47.55555555555556
+      "clicks": 4,
+      "impressions": 285,
+      "position": 46.473684210526315
     },
     "https://nfc.co.za/rent-to-own-cars/kempton-park/": {
       "clicks": 1,
-      "impressions": 65,
-      "position": 28.630769230769232
+      "impressions": 77,
+      "position": 25.01298701298701
     },
     "https://nfc.co.za/rent-to-own-cars/krugersdorp/": {
       "clicks": 1,
-      "impressions": 88,
-      "position": 44.67045454545455
+      "impressions": 95,
+      "position": 35.410526315789475
     },
     "https://nfc.co.za/rent-to-own-cars/midrand/": {
       "clicks": 1,
-      "impressions": 106,
-      "position": 35.339622641509436
+      "impressions": 99,
+      "position": 28.80808080808081
     },
     "https://nfc.co.za/rent-to-own-cars/paarl/": {
       "clicks": 1,
-      "impressions": 36,
-      "position": 3.638888888888889
+      "impressions": 38,
+      "position": 6.657894736842105
     },
     "https://nfc.co.za/rent-to-own-cars/pietermaritzburg/": {
-      "clicks": 10,
-      "impressions": 148,
-      "position": 6.094594594594595
+      "clicks": 9,
+      "impressions": 140,
+      "position": 6.05
     },
     "https://nfc.co.za/rent-to-own-cars/pinetown/": {
       "clicks": 2,
-      "impressions": 166,
-      "position": 10.77710843373494
+      "impressions": 159,
+      "position": 11.440251572327044
     },
     "https://nfc.co.za/rent-to-own-cars/pretoria/": {
-      "clicks": 12,
-      "impressions": 911,
-      "position": 10.29198682766191
+      "clicks": 13,
+      "impressions": 849,
+      "position": 10.354534746760896
     },
     "https://nfc.co.za/rent-to-own-cars/randfontein/": {
-      "clicks": 2,
-      "impressions": 79,
-      "position": 6.417721518987341
+      "clicks": 1,
+      "impressions": 66,
+      "position": 5.378787878787879
     },
     "https://nfc.co.za/rent-to-own-cars/roodepoort/": {
-      "clicks": 4,
-      "impressions": 67,
-      "position": 17.880597014925375
+      "clicks": 5,
+      "impressions": 75,
+      "position": 16.10666666666667
     },
     "https://nfc.co.za/rent-to-own-cars/springs/": {
       "clicks": 6,
-      "impressions": 139,
-      "position": 6.453237410071942
+      "impressions": 134,
+      "position": 7.41044776119403
     },
     "https://nfc.co.za/rent-to-own-cars/vanderbijlpark/": {
-      "clicks": 4,
-      "impressions": 36,
-      "position": 5.583333333333333
+      "clicks": 3,
+      "impressions": 37,
+      "position": 5.351351351351352
     },
     "https://nfc.co.za/rent-to-own-cars/vereeniging/": {
       "clicks": 2,
-      "impressions": 70,
-      "position": 7.671428571428572
+      "impressions": 69,
+      "position": 7.231884057971015
     },
     "https://nfc.co.za/rent-to-own-cars/witbank/": {
-      "clicks": 6,
-      "impressions": 76,
-      "position": 7.105263157894737
+      "clicks": 7,
+      "impressions": 69,
+      "position": 6.565217391304348
     },
     "https://nfc.co.za/rent-to-own-vehicles/2023-toyota-corolla-cross/": {
-      "clicks": 2,
-      "impressions": 76,
-      "position": 7.052631578947368
+      "clicks": 1,
+      "impressions": 75,
+      "position": 7.066666666666666
     },
     "https://nfc.co.za/rent-to-own-vehicles/2026-changan-alsvin-1-4-cs-mt/": {
       "clicks": 1,
-      "impressions": 27,
-      "position": 6.814814814814815
+      "impressions": 22,
+      "position": 6
     },
     "https://nfc.co.za/rent-to-own-vehicles/chery-tiggo-7-pro/": {
       "clicks": 2,
-      "impressions": 40,
-      "position": 5.325
+      "impressions": 39,
+      "position": 5.358974358974359
     },
     "https://nfc.co.za/rent-to-own-vehicles/citroen-c3-aircross-max/": {
       "clicks": 0,
@@ -1107,233 +1102,228 @@
     },
     "https://nfc.co.za/rent-to-own-vehicles/citroen-c3/": {
       "clicks": 1,
-      "impressions": 9,
-      "position": 5
+      "impressions": 10,
+      "position": 8.8
     },
     "https://nfc.co.za/rent-to-own-vehicles/gwm-steed-5-diesel/": {
       "clicks": 0,
-      "impressions": 20,
-      "position": 9
+      "impressions": 19,
+      "position": 8.894736842105264
     },
     "https://nfc.co.za/rent-to-own-vehicles/gwm-steed-5/": {
       "clicks": 1,
-      "impressions": 98,
-      "position": 28.918367346938776
+      "impressions": 99,
+      "position": 27.8989898989899
     },
     "https://nfc.co.za/rent-to-own-vehicles/honda-ballade/": {
       "clicks": 0,
       "impressions": 8,
-      "position": 8.5
+      "position": 5.375
     },
     "https://nfc.co.za/rent-to-own-vehicles/honda-br-v-trendline/": {
       "clicks": 0,
-      "impressions": 424,
-      "position": 3.4457547169811322
+      "impressions": 437,
+      "position": 3.654462242562929
     },
     "https://nfc.co.za/rent-to-own-vehicles/honda-br-v/": {
       "clicks": 2,
-      "impressions": 30,
-      "position": 4.633333333333333
+      "impressions": 27,
+      "position": 4.481481481481481
     },
     "https://nfc.co.za/rent-to-own-vehicles/honda-wrv-1-2-comfort/": {
       "clicks": 0,
-      "impressions": 85,
-      "position": 6.447058823529412
+      "impressions": 88,
+      "position": 5.9772727272727275
     },
     "https://nfc.co.za/rent-to-own-vehicles/honda-wrv-1-2-elegance/": {
       "clicks": 1,
-      "impressions": 17,
-      "position": 14.882352941176471
+      "impressions": 14,
+      "position": 17.285714285714285
     },
     "https://nfc.co.za/rent-to-own-vehicles/lepas-amur/": {
-      "clicks": 5,
-      "impressions": 81,
-      "position": 8.987654320987655
+      "clicks": 3,
+      "impressions": 79,
+      "position": 9.430379746835444
     },
     "https://nfc.co.za/rent-to-own-vehicles/mahindra-pik-up/": {
-      "clicks": 3,
-      "impressions": 32,
-      "position": 4.9375
+      "clicks": 2,
+      "impressions": 28,
+      "position": 5.214285714285714
     },
     "https://nfc.co.za/rent-to-own-vehicles/nissan-almera/": {
       "clicks": 0,
-      "impressions": 42,
-      "position": 4.833333333333334
+      "impressions": 48,
+      "position": 4.8125
     },
     "https://nfc.co.za/rent-to-own-vehicles/nissan-magnite-acenta/": {
       "clicks": 0,
       "impressions": 9,
-      "position": 5.666666666666667
+      "position": 7.777777777777778
     },
     "https://nfc.co.za/rent-to-own-vehicles/nissan-magnite-panel-van/": {
       "clicks": 0,
-      "impressions": 52,
-      "position": 2.7115384615384617
+      "impressions": 51,
+      "position": 2.607843137254902
     },
     "https://nfc.co.za/rent-to-own-vehicles/nissan-magnite-visia/": {
       "clicks": 0,
-      "impressions": 39,
-      "position": 8.384615384615385
+      "impressions": 38,
+      "position": 5.552631578947368
     },
     "https://nfc.co.za/rent-to-own-vehicles/nissan-np200/": {
-      "clicks": 3,
-      "impressions": 67,
-      "position": 6.358208955223881
+      "clicks": 2,
+      "impressions": 66,
+      "position": 6.606060606060606
     },
     "https://nfc.co.za/rent-to-own-vehicles/renault-kiger/": {
-      "clicks": 6,
-      "impressions": 167,
-      "position": 4.808383233532934
+      "clicks": 4,
+      "impressions": 122,
+      "position": 6.131147540983607
     },
     "https://nfc.co.za/rent-to-own-vehicles/renault-kwid-climber/": {
       "clicks": 0,
-      "impressions": 269,
-      "position": 3.680297397769517
+      "impressions": 283,
+      "position": 3.4487632508833923
     },
     "https://nfc.co.za/rent-to-own-vehicles/renault-kwid/": {
       "clicks": 0,
-      "impressions": 95,
-      "position": 10.010526315789473
+      "impressions": 96,
+      "position": 9.239583333333334
     },
     "https://nfc.co.za/rent-to-own-vehicles/suzuki-celerio/": {
-      "clicks": 0,
-      "impressions": 12,
-      "position": 19.916666666666668
+      "clicks": 1,
+      "impressions": 14,
+      "position": 17.357142857142858
     },
     "https://nfc.co.za/rent-to-own-vehicles/suzuki-s-presso/": {
       "clicks": 1,
-      "impressions": 34,
-      "position": 7.117647058823529
+      "impressions": 32,
+      "position": 7.0625
     },
     "https://nfc.co.za/rent-to-own-vehicles/suzuki-swift/": {
-      "clicks": 5,
-      "impressions": 104,
-      "position": 8.298076923076923
+      "clicks": 2,
+      "impressions": 102,
+      "position": 8.254901960784313
     },
     "https://nfc.co.za/rent-to-own-vehicles/tata-punch/": {
       "clicks": 1,
-      "impressions": 25,
-      "position": 4.04
+      "impressions": 23,
+      "position": 4.434782608695652
     },
     "https://nfc.co.za/rent-to-own-vehicles/tata-tiago/": {
       "clicks": 0,
-      "impressions": 81,
-      "position": 7.098765432098766
+      "impressions": 77,
+      "position": 7.1558441558441555
     },
     "https://nfc.co.za/rent-to-own-vehicles/toyota-corolla-quest/": {
       "clicks": 1,
-      "impressions": 118,
-      "position": 9.14406779661017
+      "impressions": 121,
+      "position": 9.190082644628099
     },
     "https://nfc.co.za/rent-to-own-vehicles/toyota-hilux-single-cab/": {
       "clicks": 2,
-      "impressions": 60,
-      "position": 4.65
+      "impressions": 64,
+      "position": 4.4375
     },
     "https://nfc.co.za/rent-to-own-vehicles/toyota-starlet-cross/": {
       "clicks": 3,
-      "impressions": 75,
-      "position": 7.173333333333333
+      "impressions": 73,
+      "position": 8.452054794520548
     },
     "https://nfc.co.za/rent-to-own-vehicles/toyota-starlet/": {
       "clicks": 1,
-      "impressions": 42,
-      "position": 6.690476190476191
+      "impressions": 38,
+      "position": 7
     },
     "https://nfc.co.za/rent-to-own-vehicles/toyota-urban-cruiser/": {
       "clicks": 0,
       "impressions": 13,
-      "position": 9.615384615384615
+      "position": 6.615384615384615
     },
     "https://nfc.co.za/rent-to-own-vehicles/toyota-vitz/": {
       "clicks": 1,
-      "impressions": 103,
-      "position": 6.165048543689321
+      "impressions": 94,
+      "position": 6.25531914893617
     },
     "https://nfc.co.za/rent-to-own-vehicles/vw-polo-sedan/": {
       "clicks": 2,
       "impressions": 238,
-      "position": 3.9873949579831933
+      "position": 3.9243697478991595
     },
     "https://nfc.co.za/rent-to-own-vehicles/vw-polo-vivo-comfortline/": {
       "clicks": 0,
-      "impressions": 130,
-      "position": 5.1923076923076925
+      "impressions": 121,
+      "position": 5.033057851239669
     },
     "https://nfc.co.za/rent-to-own-vehicles/vw-polo-vivo-trendline/": {
-      "clicks": 4,
-      "impressions": 123,
-      "position": 10.764227642276422
+      "clicks": 5,
+      "impressions": 120,
+      "position": 10.508333333333333
     },
     "https://nfc.co.za/rent-to-own-vs-public-transport-the-freedom-and-advantages-of-owning-your-ride/": {
       "clicks": 0,
-      "impressions": 5,
-      "position": 6.2
+      "impressions": 6,
+      "position": 6
     },
     "https://nfc.co.za/rent-to-own-vs-traditional-financing-for-blacklisted-customers/": {
       "clicks": 0,
-      "impressions": 34,
-      "position": 5.852941176470588
+      "impressions": 27,
+      "position": 7.333333333333333
     },
     "https://nfc.co.za/responsible-ownership-and-implications-of-owning-a-car-when-blacklisted/": {
       "clicks": 1,
-      "impressions": 39,
-      "position": 7.435897435897436
+      "impressions": 45,
+      "position": 7.5777777777777775
     },
     "https://nfc.co.za/tax-saver-deals/": {
       "clicks": 0,
-      "impressions": 5,
-      "position": 5.2
+      "impressions": 6,
+      "position": 8
     },
     "https://nfc.co.za/terms-of-use/": {
       "clicks": 0,
       "impressions": 4,
-      "position": 3.25
+      "position": 4.5
     },
     "https://nfc.co.za/the-future-of-rent-to-own-vehicles-in-south-africa/": {
       "clicks": 0,
       "impressions": 7,
-      "position": 18.714285714285715
-    },
-    "https://nfc.co.za/the-practical-path-to-car-ownership-how-rent-to-buy-helps-south-africans-budget-smarter/": {
-      "clicks": 0,
-      "impressions": 1,
-      "position": 1
+      "position": 18.428571428571427
     },
     "https://nfc.co.za/understanding-your-rights-and-responsibilities-in-a-rent-to-own-agreement/": {
       "clicks": 0,
       "impressions": 2,
-      "position": 10
+      "position": 8
     },
     "https://nfc.co.za/vehicle-upgrade/": {
       "clicks": 1,
-      "impressions": 127,
-      "position": 6.118110236220472
+      "impressions": 113,
+      "position": 6.061946902654867
     },
     "https://nfc.co.za/vehicles/": {
-      "clicks": 54,
-      "impressions": 3042,
-      "position": 12.44345825115056
+      "clicks": 60,
+      "impressions": 2978,
+      "position": 12.348556077904634
     },
     "https://nfc.co.za/vehicles/new-vehicles/": {
       "clicks": 4,
-      "impressions": 1485,
-      "position": 3.6760942760942763
+      "impressions": 1441,
+      "position": 3.7258848022206803
     },
     "https://nfc.co.za/vehicles/pre-owned-vehicles/": {
       "clicks": 19,
-      "impressions": 2383,
-      "position": 13.73268988669744
+      "impressions": 2346,
+      "position": 14.066069906223358
     },
     "https://nfc.co.za/what-happens-if-you-miss-a-payment-on-a-rent-to-own-car/": {
-      "clicks": 11,
-      "impressions": 106,
-      "position": 9.066037735849056
+      "clicks": 12,
+      "impressions": 105,
+      "position": 8.104761904761904
     },
     "https://nfc.co.za/what-it-actually-means-to-get-a-car-without-going-through-a-bank/": {
       "clicks": 0,
-      "impressions": 25,
-      "position": 8.08
+      "impressions": 24,
+      "position": 7.375
     },
     "https://nfc.co.za/when-owning-a-car-starts-making-everyday-life-easier/": {
       "clicks": 0,
@@ -1342,16 +1332,20 @@
     },
     "https://nfc.co.za/who-qualifies-for-a-rent-to-own-vehicle-in-south-africa/": {
       "clicks": 0,
-      "impressions": 112,
-      "position": 7.982142857142857
+      "impressions": 114,
+      "position": 7.87719298245614
     },
     "https://nfc.co.za/why-rent-to-buy/": {
       "clicks": 0,
-      "impressions": 72,
-      "position": 5.375
+      "impressions": 66,
+      "position": 6.575757575757576
     }
   },
   "source_status": {
+    "crux": {
+      "ok": true,
+      "targets": 4
+    },
     "ga4": {
       "days_pulled": 43,
       "ok": true
